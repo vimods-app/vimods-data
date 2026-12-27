@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.27-viral-24",
+  "version": "2026.12.27-viral-25",
   "updatedAt": "2026-12-27T19:22:00Z",
   "counts": {
     "videos": 707,
     "models": 885,
     "artists": 362,
-    "viral": 24,
+    "viral": 25,
     "requested": 2
   },
   "files": {
