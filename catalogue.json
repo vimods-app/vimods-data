@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.27-daily-adds",
-  "generatedAt": "2026-12-27T19:10:00Z",
+  "version": "2026.12.27-daily-adds-2",
+  "generatedAt": "2026-12-27T19:22:00Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -29697,13 +29697,13 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://www.k4fashion.com/wp-content/uploads/2022/12/Ginni-Kapoor-Look-Hot-In-Single-Strip-Green-Slit-Cut-Dress.jpg",
+        "url": "https://colonianarinense.com/wp-content/uploads/2024/03/15.ginni-kapoor-dp-640-ghaintpunjab-e1710850710859.jpg",
         "verified": true,
-        "zoom": 1.8,
+        "zoom": 1.4,
         "horizontal": 50,
         "vertical": 20,
         "focalPoint": "50% 20%",
-        "portraitZoom": 1.8,
+        "portraitZoom": 1.4,
         "portraitX": 50,
         "portraitY": 20,
         "avatarX": 50,

@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.27-viral-14",
-  "updatedAt": "2026-12-27T19:10:00Z",
+  "version": "2026.12.27-daily-adds-2",
+  "updatedAt": "2026-12-27T19:22:00Z",
   "counts": {
     "videos": 707,
     "models": 885,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1305053,
-      "sha256": "b9d4c36b3aa4996f70bd43c1075ad2bb72dad80587bf05a37e483951de776182"
+      "bytes": 1305050,
+      "sha256": "7ab44ac05cd6ccb857a48beb145e4275d02c0a53bb7ac71ad8f305ccd613624a"
     },
     "viral.json": {
       "bytes": 7821,
