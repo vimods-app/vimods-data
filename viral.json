@@ -80,6 +80,22 @@
       ],
       "note": "Marzan approved exception.",
       "xPostUrl": "https://x.com/iracemawaiapi/status/2136842219449430202"
+    },
+    {
+      "id": "x-2135120281303736557",
+      "title": "Sherry Foreign",
+      "event": "Viral on X",
+      "category": "Reality",
+      "sourceUrl": "https://x.com/ninobro100200/status/2135120281303736557",
+      "platform": "X",
+      "cast": [
+        {
+          "name": "Sherry Foreign",
+          "instagram": null
+        }
+      ],
+      "note": "Users asked who she is.",
+      "xPostUrl": "https://x.com/ninobro100200/status/2135120281303736557"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.27-iracema",
+  "version": "2026.12.27-sherry-foreign",
   "updatedAt": "2026-12-27T06:40:00Z",
   "counts": {
     "videos": 699,
     "models": 878,
     "artists": 352,
-    "viral": 5,
+    "viral": 6,
     "requested": 2
   },
   "files": {
