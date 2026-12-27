@@ -176,6 +176,38 @@
       ],
       "note": "Users asked who she is.",
       "xPostUrl": "https://x.com/Tokyo_Nairobi_M/status/2121121209505218617"
+    },
+    {
+      "id": "x-2136842037756363182",
+      "title": "Amyrah Dyme",
+      "event": "Viral on X",
+      "category": "Reality",
+      "sourceUrl": "https://x.com/nando_crevi/status/2136842037756363182",
+      "platform": "X",
+      "cast": [
+        {
+          "name": "Amyrah Dyme",
+          "instagram": null
+        }
+      ],
+      "note": "Users asked who she is.",
+      "xPostUrl": "https://x.com/nando_crevi/status/2136842037756363182"
+    },
+    {
+      "id": "x-2027043147285499937",
+      "title": "Erika Saraceni",
+      "event": "Viral on X",
+      "category": "Reality",
+      "sourceUrl": "https://x.com/milk_speech/status/2027043147285499937",
+      "platform": "X",
+      "cast": [
+        {
+          "name": "Erika Saraceni",
+          "instagram": null
+        }
+      ],
+      "note": "Users asked who she is.",
+      "xPostUrl": "https://x.com/milk_speech/status/2027043147285499937"
     }
   ]
 }
