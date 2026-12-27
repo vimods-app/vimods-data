@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.27-viral-no-runway",
+  "version": "2026.12.27-trending-photos",
   "updatedAt": "2026-12-27T06:40:00Z",
   "counts": {
     "videos": 699,
@@ -10,12 +10,12 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1291431,
-      "sha256": "6c28b5c4c88765b1e66de70abb844b5673ef426ef616bf009850dbad1a52f774"
+      "bytes": 1291606,
+      "sha256": "14f5f5142850a01bc8f3e7e3d08a98ecebb2b0579854a7620492b530283f2c43"
     },
     "viral.json": {
-      "bytes": 53816,
-      "sha256": "0095693a245e65e6751d4fd2191fa3a46e7611717101c67ae1eef48b518322bf"
+      "bytes": 7821,
+      "sha256": "a6a066e53489eb9de884760d1eee867c357a7b0fc5852eff63e84534f0de73f8"
     },
     "requested.json": {
       "bytes": 578,
