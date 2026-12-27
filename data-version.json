@@ -1,0 +1,25 @@
+{
+  "version": "2026.12.27-hybrid",
+  "updatedAt": "2026-12-27T00:00:00Z",
+  "counts": {
+    "videos": 698,
+    "models": 873,
+    "artists": 350,
+    "viral": 104,
+    "requested": 2
+  },
+  "files": {
+    "catalogue.json": {
+      "bytes": 829353,
+      "sha256": "8295aadc73d1258935f05c1b7045384f1ec799170ba2c22bab91bcbc9ee29b1f"
+    },
+    "viral.json": {
+      "bytes": 53816,
+      "sha256": "0095693a245e65e6751d4fd2191fa3a46e7611717101c67ae1eef48b518322bf"
+    },
+    "requested.json": {
+      "bytes": 578,
+      "sha256": "5b491c0ef3f0a8507c8d1547cc63228ea31ee8251785a11ce13987992e40b778"
+    }
+  }
+}
