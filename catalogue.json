@@ -1261,7 +1261,7 @@
     {
       "id": "art-258",
       "slug": "sebastian-yatra",
-      "name": "SEBASTIÁN YATRA",
+      "name": "SEBASTI\u00c1N YATRA",
       "primaryCategory": "Latin",
       "addedAt": "2026-12-22"
     },
@@ -1282,7 +1282,7 @@
     {
       "id": "art-261",
       "slug": "pedro-capo",
-      "name": "PEDRO CAPÓ",
+      "name": "PEDRO CAP\u00d3",
       "primaryCategory": "Latin",
       "addedAt": "2026-12-22"
     },
@@ -1303,7 +1303,7 @@
     {
       "id": "art-264",
       "slug": "kevin-roldan",
-      "name": "KEVIN ROLDÁN",
+      "name": "KEVIN ROLD\u00c1N",
       "primaryCategory": "Latin",
       "addedAt": "2026-12-22"
     },
@@ -1401,7 +1401,7 @@
     {
       "id": "art-278",
       "slug": "alvaro-diaz",
-      "name": "ÁLVARO DÍAZ",
+      "name": "\u00c1LVARO D\u00cdAZ",
       "primaryCategory": "Latin",
       "addedAt": "2026-12-22"
     },
@@ -4214,7 +4214,7 @@
     {
       "id": "mod-391",
       "slug": "jazmin-valladolid",
-      "name": "Jazmín Valladolid",
+      "name": "Jazm\u00edn Valladolid",
       "initials": "JV",
       "label": "Confirmed",
       "claimed": false,
@@ -17484,7 +17484,7 @@
     {
       "id": "mod-2103",
       "slug": "ana-karla-suarez",
-      "name": "Ana Karla Suárez",
+      "name": "Ana Karla Su\u00e1rez",
       "initials": "AK",
       "label": "Confirmed",
       "claimed": false,
@@ -17508,7 +17508,7 @@
     {
       "id": "mod-2104",
       "slug": "eiza-gonzalez",
-      "name": "Eiza González",
+      "name": "Eiza Gonz\u00e1lez",
       "initials": "EG",
       "label": "Confirmed",
       "claimed": false,
@@ -17539,7 +17539,7 @@
     {
       "id": "mod-2105",
       "slug": "ursula-corbero",
-      "name": "Úrsula Corberó",
+      "name": "\u00darsula Corber\u00f3",
       "initials": "RC",
       "label": "Confirmed",
       "claimed": false,
@@ -17737,7 +17737,7 @@
     {
       "id": "mod-2111",
       "slug": "karolina-kurkova",
-      "name": "Karolína Kurková",
+      "name": "Karol\u00edna Kurkov\u00e1",
       "initials": "KN",
       "label": "Confirmed",
       "claimed": false,
@@ -17867,7 +17867,7 @@
     {
       "id": "mod-2115",
       "slug": "juliana-nalu",
-      "name": "Juliana Nalú",
+      "name": "Juliana Nal\u00fa",
       "initials": "JN",
       "label": "Confirmed",
       "claimed": false,
@@ -18065,7 +18065,7 @@
     {
       "id": "mod-2121",
       "slug": "maria-pedraza",
-      "name": "María Pedraza",
+      "name": "Mar\u00eda Pedraza",
       "initials": "MA",
       "label": "Confirmed",
       "claimed": false,
@@ -18192,7 +18192,7 @@
     {
       "id": "mod-2125",
       "slug": "ariadna-gutierrez",
-      "name": "Ariadna Gutiérrez",
+      "name": "Ariadna Guti\u00e9rrez",
       "initials": "AG",
       "label": "Confirmed",
       "claimed": false,
@@ -18264,7 +18264,7 @@
     {
       "id": "mod-2127",
       "slug": "daniela-duran",
-      "name": "Daniela Durán",
+      "name": "Daniela Dur\u00e1n",
       "initials": "DD",
       "label": "Confirmed",
       "claimed": false,
@@ -18571,7 +18571,7 @@
     {
       "id": "mod-2137",
       "slug": "sofia-garcia",
-      "name": "Sofía García",
+      "name": "Sof\u00eda Garc\u00eda",
       "initials": "SA",
       "label": "Confirmed",
       "claimed": false,
@@ -18667,7 +18667,7 @@
     {
       "id": "mod-2140",
       "slug": "ana-martin",
-      "name": "Ana Martín",
+      "name": "Ana Mart\u00edn",
       "initials": "AM",
       "label": "Confirmed",
       "claimed": false,
@@ -18691,7 +18691,7 @@
     {
       "id": "mod-2141",
       "slug": "gara-bejar",
-      "name": "Gara Béjar",
+      "name": "Gara B\u00e9jar",
       "initials": "GB",
       "label": "Confirmed",
       "claimed": false,
@@ -19741,7 +19741,7 @@
     {
       "id": "mod-2177",
       "slug": "rosalia",
-      "name": "Rosalía",
+      "name": "Rosal\u00eda",
       "initials": "RA",
       "label": "Confirmed",
       "claimed": false,
@@ -20009,7 +20009,7 @@
     {
       "id": "mod-2186",
       "slug": "marena-sofia",
-      "name": "Marena Sofía",
+      "name": "Marena Sof\u00eda",
       "initials": "MS",
       "label": "Confirmed",
       "claimed": false,
@@ -20454,7 +20454,7 @@
     {
       "id": "mod-2201",
       "slug": "geraldine-pinzon",
-      "name": "Geraldine Pinzón",
+      "name": "Geraldine Pinz\u00f3n",
       "initials": "GP",
       "label": "Confirmed",
       "claimed": false,
@@ -20473,7 +20473,7 @@
     {
       "id": "mod-2202",
       "slug": "monic-perez",
-      "name": "Monic Pérez",
+      "name": "Monic P\u00e9rez",
       "initials": "MP",
       "label": "Confirmed",
       "claimed": false,
@@ -20532,7 +20532,7 @@
     {
       "id": "mod-2204",
       "slug": "saira-pelaez",
-      "name": "Saira Peláez",
+      "name": "Saira Pel\u00e1ez",
       "initials": "SP",
       "label": "Confirmed",
       "claimed": false,
@@ -20768,7 +20768,7 @@
     {
       "id": "mod-2212",
       "slug": "kimberly-jimenez",
-      "name": "Kimberly Jiménez",
+      "name": "Kimberly Jim\u00e9nez",
       "initials": "KJ",
       "label": "Confirmed",
       "claimed": false,
@@ -20824,7 +20824,7 @@
     {
       "id": "mod-2214",
       "slug": "aleska-genesis",
-      "name": "Aleska Génesis",
+      "name": "Aleska G\u00e9nesis",
       "initials": "AG",
       "label": "Confirmed",
       "claimed": false,
@@ -20864,7 +20864,7 @@
     {
       "id": "mod-2215",
       "slug": "genesis-davila",
-      "name": "Génesis Dávila",
+      "name": "G\u00e9nesis D\u00e1vila",
       "initials": "GN",
       "label": "Confirmed",
       "claimed": false,
@@ -20895,7 +20895,7 @@
     {
       "id": "mod-2216",
       "slug": "britney-diaz",
-      "name": "Britney Díaz",
+      "name": "Britney D\u00edaz",
       "initials": "BD",
       "label": "Confirmed",
       "claimed": false,
@@ -20946,7 +20946,7 @@
     {
       "id": "mod-2218",
       "slug": "juana-valentina-varon",
-      "name": "Juana Valentina Varón",
+      "name": "Juana Valentina Var\u00f3n",
       "initials": "JV",
       "label": "Confirmed",
       "claimed": false,
@@ -21064,7 +21064,7 @@
     {
       "id": "mod-2222",
       "slug": "michelle-lopez",
-      "name": "Michelle López",
+      "name": "Michelle L\u00f3pez",
       "initials": "ML",
       "label": "Confirmed",
       "claimed": false,
@@ -21197,7 +21197,7 @@
     {
       "id": "mod-2227",
       "slug": "barbara-ramirez",
-      "name": "Bárbara Ramírez",
+      "name": "B\u00e1rbara Ram\u00edrez",
       "initials": "BR",
       "label": "Confirmed",
       "claimed": false,
@@ -21358,7 +21358,7 @@
     {
       "id": "mod-2233",
       "slug": "sofia-vergara",
-      "name": "Sofía Vergara",
+      "name": "Sof\u00eda Vergara",
       "initials": "SA",
       "label": "Confirmed",
       "claimed": false,
@@ -21581,7 +21581,7 @@
     {
       "id": "mod-2240",
       "slug": "alyssa-sanchez",
-      "name": "Alyssa Sánchez",
+      "name": "Alyssa S\u00e1nchez",
       "initials": "AS",
       "label": "Confirmed",
       "claimed": false,
@@ -21671,7 +21671,7 @@
     {
       "id": "mod-2243",
       "slug": "georgina-rodriguez",
-      "name": "Georgina Rodríguez",
+      "name": "Georgina Rodr\u00edguez",
       "initials": "GR",
       "label": "Confirmed",
       "claimed": false,
@@ -21765,7 +21765,7 @@
     {
       "id": "mod-2246",
       "slug": "sofia-castro",
-      "name": "Sofía Castro",
+      "name": "Sof\u00eda Castro",
       "initials": "SA",
       "label": "Confirmed",
       "claimed": false,
@@ -21958,7 +21958,7 @@
     {
       "id": "mod-2253",
       "slug": "dania-mendez",
-      "name": "Dania Méndez",
+      "name": "Dania M\u00e9ndez",
       "initials": "DM",
       "label": "Confirmed",
       "claimed": false,
@@ -21989,7 +21989,7 @@
     {
       "id": "mod-2254",
       "slug": "yenifer-hernandez",
-      "name": "Yenifer Hernández",
+      "name": "Yenifer Hern\u00e1ndez",
       "initials": "YH",
       "label": "Confirmed",
       "claimed": false,
@@ -22013,7 +22013,7 @@
     {
       "id": "mod-2255",
       "slug": "maria-alejandra-jara",
-      "name": "María Alejandra Jara",
+      "name": "Mar\u00eda Alejandra Jara",
       "initials": "MA",
       "label": "Confirmed",
       "claimed": false,
@@ -22076,7 +22076,7 @@
     {
       "id": "mod-2257",
       "slug": "lali-esposito",
-      "name": "Lali Espósito",
+      "name": "Lali Esp\u00f3sito",
       "initials": "LE",
       "label": "Confirmed",
       "claimed": false,
@@ -22108,7 +22108,7 @@
     {
       "id": "mod-2258",
       "slug": "greta-fernandez",
-      "name": "Greta Fernández",
+      "name": "Greta Fern\u00e1ndez",
       "initials": "GF",
       "label": "Confirmed",
       "claimed": false,
@@ -22310,7 +22310,7 @@
     {
       "id": "mod-2265",
       "slug": "karla-alvarez",
-      "name": "Karla Álvarez",
+      "name": "Karla \u00c1lvarez",
       "initials": "KL",
       "label": "Confirmed",
       "claimed": false,
@@ -22329,7 +22329,7 @@
     {
       "id": "mod-2266",
       "slug": "anita-beleno",
-      "name": "Anita Beleño",
+      "name": "Anita Bele\u00f1o",
       "initials": "AB",
       "label": "Confirmed",
       "claimed": false,
@@ -22399,7 +22399,7 @@
     {
       "id": "mod-2269",
       "slug": "soledad-fandino",
-      "name": "Soledad Fandiño",
+      "name": "Soledad Fandi\u00f1o",
       "initials": "SF",
       "label": "Confirmed",
       "claimed": false,
@@ -22568,7 +22568,7 @@
     {
       "id": "mod-2275",
       "slug": "nayla-perez",
-      "name": "Nayla Pérez",
+      "name": "Nayla P\u00e9rez",
       "initials": "NP",
       "label": "Confirmed",
       "claimed": false,
@@ -29101,7 +29101,7 @@
     {
       "id": "mod-elizabeth-lejonhjarta",
       "slug": "elizabeth-lejonhjarta",
-      "name": "Elizabeth Lejonhjärta",
+      "name": "Elizabeth Lejonhj\u00e4rta",
       "initials": "EL",
       "label": "Confirmed",
       "claimed": false,
@@ -29132,7 +29132,7 @@
     {
       "id": "mod-victoria-lejonhjarta",
       "slug": "victoria-lejonhjarta",
-      "name": "Victoria Lejonhjärta",
+      "name": "Victoria Lejonhj\u00e4rta",
       "initials": "VL",
       "label": "Confirmed",
       "claimed": false,
@@ -29730,13 +29730,13 @@
       "photo": {
         "url": "https://biographymakers.com/wp-content/uploads/2023/11/Ananya-Panday-.jpg",
         "verified": true,
-        "zoom": 1.6,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 25,
-        "focalPoint": "50% 25%",
-        "portraitZoom": 1.6,
+        "vertical": 35,
+        "focalPoint": "50% 35%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 25,
+        "portraitY": 35,
         "avatarX": 50,
         "avatarY": 25,
         "avatarZoom": 2
@@ -29823,13 +29823,13 @@
       "photo": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Manni_L._Perez_accepting_Best_Performance_at_the_Game_Awards_2026_%28cropped%29.jpg/500px-Manni_L._Perez_accepting_Best_Performance_at_the_Game_Awards_2026_%28cropped%29.jpg",
         "verified": true,
-        "zoom": 1.6,
+        "zoom": 2.4,
         "horizontal": 50,
-        "vertical": 25,
-        "focalPoint": "50% 25%",
-        "portraitZoom": 1.6,
+        "vertical": 22,
+        "focalPoint": "50% 22%",
+        "portraitZoom": 2.4,
         "portraitX": 50,
-        "portraitY": 25,
+        "portraitY": 22,
         "avatarX": 50,
         "avatarY": 25,
         "avatarZoom": 2
@@ -29936,7 +29936,7 @@
     {
       "id": "vid-dany-ome-kevincito-el-13-sazon",
       "slug": "dany-ome-kevincito-el-13-sazon",
-      "title": "Sazón",
+      "title": "Saz\u00f3n",
       "youtubeId": "FPl3OLmWLCY",
       "category": "Latin",
       "artistIds": [
@@ -37770,7 +37770,7 @@
     {
       "id": "vid-1105",
       "slug": "j-balvin-dua-lipa-bad-bunny-tainy-un-dia-one-day",
-      "title": "UN DÍA (ONE DAY)",
+      "title": "UN D\u00cdA (ONE DAY)",
       "youtubeId": "BjhW3vBA1QU",
       "category": "Latin",
       "artistIds": [
@@ -37800,7 +37800,7 @@
     {
       "id": "vid-1106",
       "slug": "maluma-hawai",
-      "title": "Hawái",
+      "title": "Haw\u00e1i",
       "youtubeId": "pK060iUFWXg",
       "category": "Latin",
       "artistIds": [
@@ -37980,7 +37980,7 @@
     {
       "id": "vid-1111",
       "slug": "j-balvin-sigo-extranandote",
-      "title": "Sigo Extrañándote",
+      "title": "Sigo Extra\u00f1\u00e1ndote",
       "youtubeId": "nZ0zbsZOdwg",
       "category": "Latin",
       "artistIds": [
@@ -38104,7 +38104,7 @@
     {
       "id": "vid-1115",
       "slug": "maluma-el-prestamo",
-      "title": "El Préstamo",
+      "title": "El Pr\u00e9stamo",
       "youtubeId": "-BQJo3vK8O8",
       "category": "Latin",
       "artistIds": [
@@ -38191,7 +38191,7 @@
     {
       "id": "vid-1118",
       "slug": "bad-bunny-titi-me-pregunto",
-      "title": "Tití Me Preguntó",
+      "title": "Tit\u00ed Me Pregunt\u00f3",
       "youtubeId": "Cr8K88UcO0s",
       "category": "Latin",
       "artistIds": [
@@ -38886,7 +38886,7 @@
     {
       "id": "vid-1140",
       "slug": "ozuna-dile-que-tu-me-quieres",
-      "title": "Dile Que Tú Me Quieres",
+      "title": "Dile Que T\u00fa Me Quieres",
       "youtubeId": "WAcnWtZjDWE",
       "category": "Latin",
       "artistIds": [
@@ -39871,7 +39871,7 @@
     {
       "id": "vid-1181",
       "slug": "maluma-borro-cassette",
-      "title": "Borró Cassette",
+      "title": "Borr\u00f3 Cassette",
       "youtubeId": "Xk0wdDTTPA0",
       "category": "Latin",
       "artistIds": [
@@ -40226,7 +40226,7 @@
     {
       "id": "vid-1193",
       "slug": "wisin-ft-ozuna-escapate-conmigo",
-      "title": "Escápate Conmigo",
+      "title": "Esc\u00e1pate Conmigo",
       "youtubeId": "3X9wEwulYhk",
       "category": "Latin",
       "artistIds": [
@@ -40407,7 +40407,7 @@
     {
       "id": "vid-1200",
       "slug": "chyno-miranda-ft-mau-ricky-carino-mio",
-      "title": "Cariño Mío",
+      "title": "Cari\u00f1o M\u00edo",
       "youtubeId": "JwVFgfRVNdY",
       "category": "Latin",
       "artistIds": [
@@ -40995,7 +40995,7 @@
     {
       "id": "vid-1220",
       "slug": "rauw-alejandro-romeo-santos-khe",
-      "title": "Khé?",
+      "title": "Kh\u00e9?",
       "youtubeId": "J8U9czVT7tM",
       "category": "Latin",
       "artistIds": [
@@ -41176,7 +41176,7 @@
     {
       "id": "vid-1226",
       "slug": "bad-bunny-yo-visto-asi",
-      "title": "Yo Visto Así",
+      "title": "Yo Visto As\u00ed",
       "youtubeId": "7pynaH-PPCA",
       "category": "Latin",
       "artistIds": [
@@ -41514,7 +41514,7 @@
     {
       "id": "vid-1237",
       "slug": "sebastian-yatra-energia-bacana",
-      "title": "Energía Bacana",
+      "title": "Energ\u00eda Bacana",
       "youtubeId": "Tcby67uLQKM",
       "category": "Latin",
       "artistIds": [
@@ -41807,7 +41807,7 @@
     {
       "id": "vid-1248",
       "slug": "yng-lvcas-peso-pluma-la-bebe-remix",
-      "title": "La Bebé (Remix)",
+      "title": "La Beb\u00e9 (Remix)",
       "youtubeId": "3mchJ-EW9rM",
       "category": "Latin",
       "artistIds": [
@@ -41954,7 +41954,7 @@
     {
       "id": "vid-1253",
       "slug": "rels-b-como-dormiste",
-      "title": "¿Cómo Dormiste?",
+      "title": "\u00bfC\u00f3mo Dormiste?",
       "youtubeId": "PSjeJrDI4a4",
       "category": "Latin",
       "artistIds": [
@@ -41983,7 +41983,7 @@
     {
       "id": "vid-1254",
       "slug": "c-tangana-persiguiendonos",
-      "title": "Persiguiéndonos",
+      "title": "Persigui\u00e9ndonos",
       "youtubeId": "TS1bFEE-EoE",
       "category": "Latin",
       "artistIds": [
@@ -42216,7 +42216,7 @@
     {
       "id": "vid-1263",
       "slug": "plan-b-fanatica-sensual",
-      "title": "Fanática Sensual",
+      "title": "Fan\u00e1tica Sensual",
       "youtubeId": "QvypZSdjO8M",
       "category": "Latin",
       "artistIds": [
@@ -42274,7 +42274,7 @@
     {
       "id": "vid-1266",
       "slug": "bad-bunny-si-estuviesemos-juntos",
-      "title": "Si Estuviésemos Juntos",
+      "title": "Si Estuvi\u00e9semos Juntos",
       "youtubeId": "EB7G3fUUaeA",
       "category": "Latin",
       "artistIds": [
@@ -42362,7 +42362,7 @@
     {
       "id": "vid-1269",
       "slug": "bad-bunny-la-dificil",
-      "title": "La Difícil",
+      "title": "La Dif\u00edcil",
       "youtubeId": "fEYUoBgYKzw",
       "category": "Latin",
       "artistIds": [
@@ -42391,7 +42391,7 @@
     {
       "id": "vid-1270",
       "slug": "bad-bunny-ketu-tecre",
-      "title": "KETU TeCRÉ",
+      "title": "KETU TeCR\u00c9",
       "youtubeId": "aoXDGMZhdJk",
       "category": "Latin",
       "artistIds": [
@@ -42596,7 +42596,7 @@
     {
       "id": "vid-1277",
       "slug": "wisin-young-miko-senorita",
-      "title": "Señorita",
+      "title": "Se\u00f1orita",
       "youtubeId": "uhqFMesRAzw",
       "category": "Latin",
       "artistIds": [
