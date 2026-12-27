@@ -221,6 +221,22 @@
       "note": "Users asked who she is.",
       "xPostUrl": "https://x.com/milk_speech/status/2027043147285499937",
       "publishedAt": "2026-02-26T15:28:41.610000Z"
+    },
+    {
+      "id": "x-2137241074506588401",
+      "title": "Athena Kami",
+      "event": "Viral on X",
+      "category": "Reality",
+      "sourceUrl": "https://x.com/athenagothicc/status/2137241074506588401",
+      "platform": "X",
+      "cast": [
+        {
+          "name": "Athena Kami",
+          "instagram": null
+        }
+      ],
+      "note": "Marzan approved exception.",
+      "xPostUrl": "https://x.com/athenagothicc/status/2137241074506588401"
     }
   ]
 }
