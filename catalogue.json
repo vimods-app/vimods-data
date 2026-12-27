@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.27-colby-odonis",
-  "generatedAt": "2026-12-27T06:40:00Z",
+  "version": "2026.12.27-daily-adds",
+  "generatedAt": "2026-12-27T19:10:00Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -1261,7 +1261,7 @@
     {
       "id": "art-258",
       "slug": "sebastian-yatra",
-      "name": "SEBASTI\u00c1N YATRA",
+      "name": "SEBASTIÁN YATRA",
       "primaryCategory": "Latin",
       "addedAt": "2026-12-22"
     },
@@ -1282,7 +1282,7 @@
     {
       "id": "art-261",
       "slug": "pedro-capo",
-      "name": "PEDRO CAP\u00d3",
+      "name": "PEDRO CAPÓ",
       "primaryCategory": "Latin",
       "addedAt": "2026-12-22"
     },
@@ -1303,7 +1303,7 @@
     {
       "id": "art-264",
       "slug": "kevin-roldan",
-      "name": "KEVIN ROLD\u00c1N",
+      "name": "KEVIN ROLDÁN",
       "primaryCategory": "Latin",
       "addedAt": "2026-12-22"
     },
@@ -1401,7 +1401,7 @@
     {
       "id": "art-278",
       "slug": "alvaro-diaz",
-      "name": "\u00c1LVARO D\u00cdAZ",
+      "name": "ÁLVARO DÍAZ",
       "primaryCategory": "Latin",
       "addedAt": "2026-12-22"
     },
@@ -2463,6 +2463,76 @@
       "slug": "kardinal-offishall",
       "name": "Kardinal Offishall",
       "primaryCategory": "Hip-Hop & R&B",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-goldie-sohel",
+      "slug": "goldie-sohel",
+      "name": "Goldie Sohel",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-nawab",
+      "slug": "nawab",
+      "name": "NAWAB",
+      "primaryCategory": "Punjabi",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-gurlez-akhtar",
+      "slug": "gurlez-akhtar",
+      "name": "Gurlez Akhtar",
+      "primaryCategory": "Punjabi",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-shree-brar",
+      "slug": "shree-brar",
+      "name": "Shree Brar",
+      "primaryCategory": "Punjabi",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-jonita-gandhi",
+      "slug": "jonita-gandhi",
+      "name": "Jonita Gandhi",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-dany-ome",
+      "slug": "dany-ome",
+      "name": "Dany Ome",
+      "primaryCategory": "Latin",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-kevincito-el-13",
+      "slug": "kevincito-el-13",
+      "name": "Kevincito El 13",
+      "primaryCategory": "Latin",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-zurdo-mc",
+      "slug": "zurdo-mc",
+      "name": "Zurdo MC",
+      "primaryCategory": "Latin",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-ryan-castro",
+      "slug": "ryan-castro",
+      "name": "Ryan Castro",
+      "primaryCategory": "Latin",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-sog",
+      "slug": "sog",
+      "name": "SOG",
+      "primaryCategory": "Latin",
       "addedAt": "2026-12-27"
     }
   ],
@@ -4144,7 +4214,7 @@
     {
       "id": "mod-391",
       "slug": "jazmin-valladolid",
-      "name": "Jazm\u00edn Valladolid",
+      "name": "Jazmín Valladolid",
       "initials": "JV",
       "label": "Confirmed",
       "claimed": false,
@@ -10283,19 +10353,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-195.jpg",
+        "url": "https://ilarge.lisimg.com/image/11488767/902full-damaris-lopez.jpg",
         "verified": true,
-        "zoom": 1.2,
-        "horizontal": 55,
-        "vertical": 30,
-        "focalPoint": "55% 30%",
-        "portraitZoom": 1.2,
-        "portraitX": 55,
-        "portraitY": 30,
-        "portraitLocked": true,
-        "avatarX": 0.0,
-        "avatarY": 18.1,
-        "avatarZoom": 1.32
+        "zoom": 1.8,
+        "horizontal": 50,
+        "vertical": 22,
+        "focalPoint": "50% 22%",
+        "portraitZoom": 1.8,
+        "portraitX": 50,
+        "portraitY": 22,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 2
       },
       "handles": {
         "instagram": {
@@ -10304,7 +10373,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "mod-194",
@@ -17415,7 +17484,7 @@
     {
       "id": "mod-2103",
       "slug": "ana-karla-suarez",
-      "name": "Ana Karla Su\u00e1rez",
+      "name": "Ana Karla Suárez",
       "initials": "AK",
       "label": "Confirmed",
       "claimed": false,
@@ -17439,7 +17508,7 @@
     {
       "id": "mod-2104",
       "slug": "eiza-gonzalez",
-      "name": "Eiza Gonz\u00e1lez",
+      "name": "Eiza González",
       "initials": "EG",
       "label": "Confirmed",
       "claimed": false,
@@ -17470,7 +17539,7 @@
     {
       "id": "mod-2105",
       "slug": "ursula-corbero",
-      "name": "\u00darsula Corber\u00f3",
+      "name": "Úrsula Corberó",
       "initials": "RC",
       "label": "Confirmed",
       "claimed": false,
@@ -17668,7 +17737,7 @@
     {
       "id": "mod-2111",
       "slug": "karolina-kurkova",
-      "name": "Karol\u00edna Kurkov\u00e1",
+      "name": "Karolína Kurková",
       "initials": "KN",
       "label": "Confirmed",
       "claimed": false,
@@ -17798,7 +17867,7 @@
     {
       "id": "mod-2115",
       "slug": "juliana-nalu",
-      "name": "Juliana Nal\u00fa",
+      "name": "Juliana Nalú",
       "initials": "JN",
       "label": "Confirmed",
       "claimed": false,
@@ -17996,7 +18065,7 @@
     {
       "id": "mod-2121",
       "slug": "maria-pedraza",
-      "name": "Mar\u00eda Pedraza",
+      "name": "María Pedraza",
       "initials": "MA",
       "label": "Confirmed",
       "claimed": false,
@@ -18123,7 +18192,7 @@
     {
       "id": "mod-2125",
       "slug": "ariadna-gutierrez",
-      "name": "Ariadna Guti\u00e9rrez",
+      "name": "Ariadna Gutiérrez",
       "initials": "AG",
       "label": "Confirmed",
       "claimed": false,
@@ -18195,7 +18264,7 @@
     {
       "id": "mod-2127",
       "slug": "daniela-duran",
-      "name": "Daniela Dur\u00e1n",
+      "name": "Daniela Durán",
       "initials": "DD",
       "label": "Confirmed",
       "claimed": false,
@@ -18502,7 +18571,7 @@
     {
       "id": "mod-2137",
       "slug": "sofia-garcia",
-      "name": "Sof\u00eda Garc\u00eda",
+      "name": "Sofía García",
       "initials": "SA",
       "label": "Confirmed",
       "claimed": false,
@@ -18598,7 +18667,7 @@
     {
       "id": "mod-2140",
       "slug": "ana-martin",
-      "name": "Ana Mart\u00edn",
+      "name": "Ana Martín",
       "initials": "AM",
       "label": "Confirmed",
       "claimed": false,
@@ -18622,7 +18691,7 @@
     {
       "id": "mod-2141",
       "slug": "gara-bejar",
-      "name": "Gara B\u00e9jar",
+      "name": "Gara Béjar",
       "initials": "GB",
       "label": "Confirmed",
       "claimed": false,
@@ -19672,7 +19741,7 @@
     {
       "id": "mod-2177",
       "slug": "rosalia",
-      "name": "Rosal\u00eda",
+      "name": "Rosalía",
       "initials": "RA",
       "label": "Confirmed",
       "claimed": false,
@@ -19940,7 +20009,7 @@
     {
       "id": "mod-2186",
       "slug": "marena-sofia",
-      "name": "Marena Sof\u00eda",
+      "name": "Marena Sofía",
       "initials": "MS",
       "label": "Confirmed",
       "claimed": false,
@@ -20385,7 +20454,7 @@
     {
       "id": "mod-2201",
       "slug": "geraldine-pinzon",
-      "name": "Geraldine Pinz\u00f3n",
+      "name": "Geraldine Pinzón",
       "initials": "GP",
       "label": "Confirmed",
       "claimed": false,
@@ -20404,7 +20473,7 @@
     {
       "id": "mod-2202",
       "slug": "monic-perez",
-      "name": "Monic P\u00e9rez",
+      "name": "Monic Pérez",
       "initials": "MP",
       "label": "Confirmed",
       "claimed": false,
@@ -20463,7 +20532,7 @@
     {
       "id": "mod-2204",
       "slug": "saira-pelaez",
-      "name": "Saira Pel\u00e1ez",
+      "name": "Saira Peláez",
       "initials": "SP",
       "label": "Confirmed",
       "claimed": false,
@@ -20699,7 +20768,7 @@
     {
       "id": "mod-2212",
       "slug": "kimberly-jimenez",
-      "name": "Kimberly Jim\u00e9nez",
+      "name": "Kimberly Jiménez",
       "initials": "KJ",
       "label": "Confirmed",
       "claimed": false,
@@ -20755,7 +20824,7 @@
     {
       "id": "mod-2214",
       "slug": "aleska-genesis",
-      "name": "Aleska G\u00e9nesis",
+      "name": "Aleska Génesis",
       "initials": "AG",
       "label": "Confirmed",
       "claimed": false,
@@ -20795,7 +20864,7 @@
     {
       "id": "mod-2215",
       "slug": "genesis-davila",
-      "name": "G\u00e9nesis D\u00e1vila",
+      "name": "Génesis Dávila",
       "initials": "GN",
       "label": "Confirmed",
       "claimed": false,
@@ -20826,7 +20895,7 @@
     {
       "id": "mod-2216",
       "slug": "britney-diaz",
-      "name": "Britney D\u00edaz",
+      "name": "Britney Díaz",
       "initials": "BD",
       "label": "Confirmed",
       "claimed": false,
@@ -20877,7 +20946,7 @@
     {
       "id": "mod-2218",
       "slug": "juana-valentina-varon",
-      "name": "Juana Valentina Var\u00f3n",
+      "name": "Juana Valentina Varón",
       "initials": "JV",
       "label": "Confirmed",
       "claimed": false,
@@ -20995,7 +21064,7 @@
     {
       "id": "mod-2222",
       "slug": "michelle-lopez",
-      "name": "Michelle L\u00f3pez",
+      "name": "Michelle López",
       "initials": "ML",
       "label": "Confirmed",
       "claimed": false,
@@ -21128,7 +21197,7 @@
     {
       "id": "mod-2227",
       "slug": "barbara-ramirez",
-      "name": "B\u00e1rbara Ram\u00edrez",
+      "name": "Bárbara Ramírez",
       "initials": "BR",
       "label": "Confirmed",
       "claimed": false,
@@ -21289,7 +21358,7 @@
     {
       "id": "mod-2233",
       "slug": "sofia-vergara",
-      "name": "Sof\u00eda Vergara",
+      "name": "Sofía Vergara",
       "initials": "SA",
       "label": "Confirmed",
       "claimed": false,
@@ -21419,18 +21488,18 @@
       "claimed": false,
       "primaryCategory": "Latin",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-2237.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Lina_Tejeiro%2C_La_Tob%C3%B3n_Show%2C_31_Aug_2026.jpg/500px-Lina_Tejeiro%2C_La_Tob%C3%B3n_Show%2C_31_Aug_2026.jpg",
         "verified": true,
-        "zoom": 1.0,
-        "horizontal": 50.0,
-        "vertical": 50.0,
-        "avatarX": 100.0,
-        "avatarY": 30.7,
-        "avatarZoom": 1.16,
-        "focalPoint": "50.0% 50.0%",
-        "portraitZoom": 1.0,
-        "portraitX": 50.0,
-        "portraitY": 50.0
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 25,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 2
       },
       "handles": {
         "instagram": {
@@ -21439,7 +21508,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "mod-2238",
@@ -21512,7 +21581,7 @@
     {
       "id": "mod-2240",
       "slug": "alyssa-sanchez",
-      "name": "Alyssa S\u00e1nchez",
+      "name": "Alyssa Sánchez",
       "initials": "AS",
       "label": "Confirmed",
       "claimed": false,
@@ -21602,7 +21671,7 @@
     {
       "id": "mod-2243",
       "slug": "georgina-rodriguez",
-      "name": "Georgina Rodr\u00edguez",
+      "name": "Georgina Rodríguez",
       "initials": "GR",
       "label": "Confirmed",
       "claimed": false,
@@ -21696,7 +21765,7 @@
     {
       "id": "mod-2246",
       "slug": "sofia-castro",
-      "name": "Sof\u00eda Castro",
+      "name": "Sofía Castro",
       "initials": "SA",
       "label": "Confirmed",
       "claimed": false,
@@ -21889,7 +21958,7 @@
     {
       "id": "mod-2253",
       "slug": "dania-mendez",
-      "name": "Dania M\u00e9ndez",
+      "name": "Dania Méndez",
       "initials": "DM",
       "label": "Confirmed",
       "claimed": false,
@@ -21920,7 +21989,7 @@
     {
       "id": "mod-2254",
       "slug": "yenifer-hernandez",
-      "name": "Yenifer Hern\u00e1ndez",
+      "name": "Yenifer Hernández",
       "initials": "YH",
       "label": "Confirmed",
       "claimed": false,
@@ -21944,7 +22013,7 @@
     {
       "id": "mod-2255",
       "slug": "maria-alejandra-jara",
-      "name": "Mar\u00eda Alejandra Jara",
+      "name": "María Alejandra Jara",
       "initials": "MA",
       "label": "Confirmed",
       "claimed": false,
@@ -22007,7 +22076,7 @@
     {
       "id": "mod-2257",
       "slug": "lali-esposito",
-      "name": "Lali Esp\u00f3sito",
+      "name": "Lali Espósito",
       "initials": "LE",
       "label": "Confirmed",
       "claimed": false,
@@ -22039,7 +22108,7 @@
     {
       "id": "mod-2258",
       "slug": "greta-fernandez",
-      "name": "Greta Fern\u00e1ndez",
+      "name": "Greta Fernández",
       "initials": "GF",
       "label": "Confirmed",
       "claimed": false,
@@ -22241,7 +22310,7 @@
     {
       "id": "mod-2265",
       "slug": "karla-alvarez",
-      "name": "Karla \u00c1lvarez",
+      "name": "Karla Álvarez",
       "initials": "KL",
       "label": "Confirmed",
       "claimed": false,
@@ -22260,7 +22329,7 @@
     {
       "id": "mod-2266",
       "slug": "anita-beleno",
-      "name": "Anita Bele\u00f1o",
+      "name": "Anita Beleño",
       "initials": "AB",
       "label": "Confirmed",
       "claimed": false,
@@ -22330,7 +22399,7 @@
     {
       "id": "mod-2269",
       "slug": "soledad-fandino",
-      "name": "Soledad Fandi\u00f1o",
+      "name": "Soledad Fandiño",
       "initials": "SF",
       "label": "Confirmed",
       "claimed": false,
@@ -22499,7 +22568,7 @@
     {
       "id": "mod-2275",
       "slug": "nayla-perez",
-      "name": "Nayla P\u00e9rez",
+      "name": "Nayla Pérez",
       "initials": "NP",
       "label": "Confirmed",
       "claimed": false,
@@ -29032,7 +29101,7 @@
     {
       "id": "mod-elizabeth-lejonhjarta",
       "slug": "elizabeth-lejonhjarta",
-      "name": "Elizabeth Lejonhj\u00e4rta",
+      "name": "Elizabeth Lejonhjärta",
       "initials": "EL",
       "label": "Confirmed",
       "claimed": false,
@@ -29063,7 +29132,7 @@
     {
       "id": "mod-victoria-lejonhjarta",
       "slug": "victoria-lejonhjarta",
-      "name": "Victoria Lejonhj\u00e4rta",
+      "name": "Victoria Lejonhjärta",
       "initials": "VL",
       "label": "Confirmed",
       "claimed": false,
@@ -29556,9 +29625,468 @@
       },
       "addedAt": "2026-12-27",
       "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "mod-shreya-kalra",
+      "slug": "shreya-kalra",
+      "name": "Shreya Kalra",
+      "initials": "SK",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://c.ndtvimg.com/gws/ms/shreya-kalra-oozes-oomph-in-a-dazzling-mint-mini-dress/assets/1.jpeg?1785930590",
+        "verified": true,
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 25,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 2
+      },
+      "handles": {
+        "instagram": {
+          "handle": "shreyakalraa",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-27",
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "mod-samridhi-puri",
+      "slug": "samridhi-puri",
+      "name": "Samridhi Puri",
+      "initials": "SP",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Punjabi",
+      "photo": {
+        "url": "https://www.neustarz.com/wp-content/uploads/2026/02/Samridhi-Puri.webp",
+        "verified": true,
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 25,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 2
+      },
+      "handles": {
+        "instagram": {
+          "handle": "samridhipuriiii",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-27",
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "mod-ginni-kapoor",
+      "slug": "ginni-kapoor",
+      "name": "Ginni Kapoor",
+      "initials": "GK",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Punjabi",
+      "photo": {
+        "url": "https://www.k4fashion.com/wp-content/uploads/2022/12/Ginni-Kapoor-Look-Hot-In-Single-Strip-Green-Slit-Cut-Dress.jpg",
+        "verified": true,
+        "zoom": 1.8,
+        "horizontal": 50,
+        "vertical": 20,
+        "focalPoint": "50% 20%",
+        "portraitZoom": 1.8,
+        "portraitX": 50,
+        "portraitY": 20,
+        "avatarX": 50,
+        "avatarY": 20,
+        "avatarZoom": 2
+      },
+      "handles": {
+        "instagram": {
+          "handle": "ginni.kapoor.7",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-27",
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "mod-ananya-panday",
+      "slug": "ananya-panday",
+      "name": "Ananya Panday",
+      "initials": "AP",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://biographymakers.com/wp-content/uploads/2023/11/Ananya-Panday-.jpg",
+        "verified": true,
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 25,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 2
+      },
+      "handles": {
+        "instagram": {
+          "handle": "ananyapanday",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-27",
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "mod-imaray-ulloa",
+      "slug": "imaray-ulloa",
+      "name": "Imaray Ulloa",
+      "initials": "IU",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Latin",
+      "photo": {
+        "url": "https://www.dimecuba.com/revista/wp-content/uploads/2022/04/imaray-ulloa.jpg",
+        "verified": true,
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 25,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 2
+      },
+      "handles": {
+        "instagram": {
+          "handle": "imarayulloa",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-27",
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "mod-jodie-turner-smith",
+      "slug": "jodie-turner-smith",
+      "name": "Jodie Turner-Smith",
+      "initials": "JT",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jodie_Turner-Smith_by_Gage_Skidmore.jpg/500px-Jodie_Turner-Smith_by_Gage_Skidmore.jpg",
+        "verified": true,
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 25,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 2
+      },
+      "handles": {
+        "instagram": {
+          "handle": "jodiesmith",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-27",
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "mod-manni-l-perez",
+      "slug": "manni-l-perez",
+      "name": "Manni L. Perez",
+      "initials": "ML",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Manni_L._Perez_accepting_Best_Performance_at_the_Game_Awards_2026_%28cropped%29.jpg/500px-Manni_L._Perez_accepting_Best_Performance_at_the_Game_Awards_2026_%28cropped%29.jpg",
+        "verified": true,
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 25,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 2
+      },
+      "handles": {
+        "instagram": {
+          "handle": "mannilperez",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-27",
+      "updatedAt": "2026-12-27"
     }
   ],
   "videos": [
+    {
+      "id": "vid-travis-scott-burn-this-shit-down",
+      "slug": "travis-scott-burn-this-shit-down",
+      "title": "Burn This Shit Down",
+      "youtubeId": "vpx3xSFXfSo",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-57"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-23",
+      "addedAt": "2026-12-27",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/vpx3xSFXfSo/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-manni-l-perez",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-usher-on-me",
+      "slug": "usher-on-me",
+      "title": "On Me",
+      "youtubeId": "opKbWjsSgNU",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-usher"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-11",
+      "addedAt": "2026-12-27",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/opKbWjsSgNU/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-jodie-turner-smith",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-ryan-castro-sog-modita-antigua",
+      "slug": "ryan-castro-sog-modita-antigua",
+      "title": "Modita Antigua",
+      "youtubeId": "W069xaYzf2o",
+      "category": "Latin",
+      "artistIds": [
+        "art-ryan-castro",
+        "art-sog"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-01",
+      "addedAt": "2026-12-27",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/W069xaYzf2o/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-2237",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-dany-ome-kevincito-el-13-sazon",
+      "slug": "dany-ome-kevincito-el-13-sazon",
+      "title": "Sazón",
+      "youtubeId": "FPl3OLmWLCY",
+      "category": "Latin",
+      "artistIds": [
+        "art-dany-ome",
+        "art-kevincito-el-13"
+      ],
+      "featuredArtistIds": [
+        "art-zurdo-mc"
+      ],
+      "releaseDate": "2026-12-03",
+      "addedAt": "2026-12-27",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/FPl3OLmWLCY/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-imaray-ulloa",
+          "role": "Featured",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-harrdy-sandhu-in-your-eyes-daaru",
+      "slug": "harrdy-sandhu-in-your-eyes-daaru",
+      "title": "In Your Eyes (Daaru)",
+      "youtubeId": "_mR9LlyHbtQ",
+      "category": "Hindi",
+      "artistIds": [
+        "art-329"
+      ],
+      "featuredArtistIds": [
+        "art-jonita-gandhi"
+      ],
+      "releaseDate": "2026-12-23",
+      "addedAt": "2026-12-27",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/_mR9LlyHbtQ/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-ananya-panday",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-shree-brar-election",
+      "slug": "shree-brar-election",
+      "title": "ELECTION",
+      "youtubeId": "u1C3tCqIZvg",
+      "category": "Punjabi",
+      "artistIds": [
+        "art-shree-brar"
+      ],
+      "featuredArtistIds": [
+        "art-gurlez-akhtar"
+      ],
+      "releaseDate": "2026-12-18",
+      "addedAt": "2026-12-27",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/u1C3tCqIZvg/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-ginni-kapoor",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-nawab-jhanjran-da-joda",
+      "slug": "nawab-jhanjran-da-joda",
+      "title": "Jhanjran Da Joda",
+      "youtubeId": "5k2wVc-UCuU",
+      "category": "Punjabi",
+      "artistIds": [
+        "art-nawab"
+      ],
+      "featuredArtistIds": [
+        "art-gurlez-akhtar"
+      ],
+      "releaseDate": "2026-12-17",
+      "addedAt": "2026-12-27",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/5k2wVc-UCuU/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-samridhi-puri",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-goldie-sohel-dekhi-jaavan",
+      "slug": "goldie-sohel-dekhi-jaavan",
+      "title": "Dekhi Jaavan",
+      "youtubeId": "EYJzXLQKHKY",
+      "category": "Hindi",
+      "artistIds": [
+        "art-goldie-sohel"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-18",
+      "addedAt": "2026-12-27",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/EYJzXLQKHKY/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-shreya-kalra",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
     {
       "id": "vid-akon-beautiful",
       "slug": "akon-ft-colby-odonis-kardinal-offishall-beautiful",
@@ -29868,7 +30396,7 @@
       "slug": "farruko-pepas",
       "title": "PEPAS",
       "youtubeId": "y8trd3gjJt0",
-      "category": "Hip-Hop & R&B",
+      "category": "Latin",
       "artistIds": [
         "art-119"
       ],
@@ -37242,7 +37770,7 @@
     {
       "id": "vid-1105",
       "slug": "j-balvin-dua-lipa-bad-bunny-tainy-un-dia-one-day",
-      "title": "UN D\u00cdA (ONE DAY)",
+      "title": "UN DÍA (ONE DAY)",
       "youtubeId": "BjhW3vBA1QU",
       "category": "Latin",
       "artistIds": [
@@ -37272,7 +37800,7 @@
     {
       "id": "vid-1106",
       "slug": "maluma-hawai",
-      "title": "Haw\u00e1i",
+      "title": "Hawái",
       "youtubeId": "pK060iUFWXg",
       "category": "Latin",
       "artistIds": [
@@ -37452,7 +37980,7 @@
     {
       "id": "vid-1111",
       "slug": "j-balvin-sigo-extranandote",
-      "title": "Sigo Extra\u00f1\u00e1ndote",
+      "title": "Sigo Extrañándote",
       "youtubeId": "nZ0zbsZOdwg",
       "category": "Latin",
       "artistIds": [
@@ -37576,7 +38104,7 @@
     {
       "id": "vid-1115",
       "slug": "maluma-el-prestamo",
-      "title": "El Pr\u00e9stamo",
+      "title": "El Préstamo",
       "youtubeId": "-BQJo3vK8O8",
       "category": "Latin",
       "artistIds": [
@@ -37663,7 +38191,7 @@
     {
       "id": "vid-1118",
       "slug": "bad-bunny-titi-me-pregunto",
-      "title": "Tit\u00ed Me Pregunt\u00f3",
+      "title": "Tití Me Preguntó",
       "youtubeId": "Cr8K88UcO0s",
       "category": "Latin",
       "artistIds": [
@@ -38358,7 +38886,7 @@
     {
       "id": "vid-1140",
       "slug": "ozuna-dile-que-tu-me-quieres",
-      "title": "Dile Que T\u00fa Me Quieres",
+      "title": "Dile Que Tú Me Quieres",
       "youtubeId": "WAcnWtZjDWE",
       "category": "Latin",
       "artistIds": [
@@ -39343,7 +39871,7 @@
     {
       "id": "vid-1181",
       "slug": "maluma-borro-cassette",
-      "title": "Borr\u00f3 Cassette",
+      "title": "Borró Cassette",
       "youtubeId": "Xk0wdDTTPA0",
       "category": "Latin",
       "artistIds": [
@@ -39698,7 +40226,7 @@
     {
       "id": "vid-1193",
       "slug": "wisin-ft-ozuna-escapate-conmigo",
-      "title": "Esc\u00e1pate Conmigo",
+      "title": "Escápate Conmigo",
       "youtubeId": "3X9wEwulYhk",
       "category": "Latin",
       "artistIds": [
@@ -39879,7 +40407,7 @@
     {
       "id": "vid-1200",
       "slug": "chyno-miranda-ft-mau-ricky-carino-mio",
-      "title": "Cari\u00f1o M\u00edo",
+      "title": "Cariño Mío",
       "youtubeId": "JwVFgfRVNdY",
       "category": "Latin",
       "artistIds": [
@@ -40467,7 +40995,7 @@
     {
       "id": "vid-1220",
       "slug": "rauw-alejandro-romeo-santos-khe",
-      "title": "Kh\u00e9?",
+      "title": "Khé?",
       "youtubeId": "J8U9czVT7tM",
       "category": "Latin",
       "artistIds": [
@@ -40648,7 +41176,7 @@
     {
       "id": "vid-1226",
       "slug": "bad-bunny-yo-visto-asi",
-      "title": "Yo Visto As\u00ed",
+      "title": "Yo Visto Así",
       "youtubeId": "7pynaH-PPCA",
       "category": "Latin",
       "artistIds": [
@@ -40986,7 +41514,7 @@
     {
       "id": "vid-1237",
       "slug": "sebastian-yatra-energia-bacana",
-      "title": "Energ\u00eda Bacana",
+      "title": "Energía Bacana",
       "youtubeId": "Tcby67uLQKM",
       "category": "Latin",
       "artistIds": [
@@ -41279,7 +41807,7 @@
     {
       "id": "vid-1248",
       "slug": "yng-lvcas-peso-pluma-la-bebe-remix",
-      "title": "La Beb\u00e9 (Remix)",
+      "title": "La Bebé (Remix)",
       "youtubeId": "3mchJ-EW9rM",
       "category": "Latin",
       "artistIds": [
@@ -41426,7 +41954,7 @@
     {
       "id": "vid-1253",
       "slug": "rels-b-como-dormiste",
-      "title": "\u00bfC\u00f3mo Dormiste?",
+      "title": "¿Cómo Dormiste?",
       "youtubeId": "PSjeJrDI4a4",
       "category": "Latin",
       "artistIds": [
@@ -41455,7 +41983,7 @@
     {
       "id": "vid-1254",
       "slug": "c-tangana-persiguiendonos",
-      "title": "Persigui\u00e9ndonos",
+      "title": "Persiguiéndonos",
       "youtubeId": "TS1bFEE-EoE",
       "category": "Latin",
       "artistIds": [
@@ -41688,7 +42216,7 @@
     {
       "id": "vid-1263",
       "slug": "plan-b-fanatica-sensual",
-      "title": "Fan\u00e1tica Sensual",
+      "title": "Fanática Sensual",
       "youtubeId": "QvypZSdjO8M",
       "category": "Latin",
       "artistIds": [
@@ -41746,7 +42274,7 @@
     {
       "id": "vid-1266",
       "slug": "bad-bunny-si-estuviesemos-juntos",
-      "title": "Si Estuvi\u00e9semos Juntos",
+      "title": "Si Estuviésemos Juntos",
       "youtubeId": "EB7G3fUUaeA",
       "category": "Latin",
       "artistIds": [
@@ -41834,7 +42362,7 @@
     {
       "id": "vid-1269",
       "slug": "bad-bunny-la-dificil",
-      "title": "La Dif\u00edcil",
+      "title": "La Difícil",
       "youtubeId": "fEYUoBgYKzw",
       "category": "Latin",
       "artistIds": [
@@ -41863,7 +42391,7 @@
     {
       "id": "vid-1270",
       "slug": "bad-bunny-ketu-tecre",
-      "title": "KETU TeCR\u00c9",
+      "title": "KETU TeCRÉ",
       "youtubeId": "aoXDGMZhdJk",
       "category": "Latin",
       "artistIds": [
@@ -42068,7 +42596,7 @@
     {
       "id": "vid-1277",
       "slug": "wisin-young-miko-senorita",
-      "title": "Se\u00f1orita",
+      "title": "Señorita",
       "youtubeId": "uhqFMesRAzw",
       "category": "Latin",
       "artistIds": [

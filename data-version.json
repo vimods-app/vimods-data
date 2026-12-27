@@ -1,17 +1,17 @@
 {
-  "version": "2026.12.27-viral-trending-fields",
-  "updatedAt": "2026-12-27T06:40:00Z",
+  "version": "2026.12.27-daily-adds",
+  "updatedAt": "2026-12-27T19:10:00Z",
   "counts": {
-    "videos": 699,
-    "models": 878,
-    "artists": 352,
+    "videos": 707,
+    "models": 885,
+    "artists": 362,
     "viral": 13,
     "requested": 2
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1291606,
-      "sha256": "14f5f5142850a01bc8f3e7e3d08a98ecebb2b0579854a7620492b530283f2c43"
+      "bytes": 1305053,
+      "sha256": "b9d4c36b3aa4996f70bd43c1075ad2bb72dad80587bf05a37e483951de776182"
     },
     "viral.json": {
       "bytes": 7821,
