@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.28-manni-l-perez-photo",
-  "generatedAt": "2026-12-28T19:26:58Z",
+  "version": "2026.12.28-last-month-nov28-dec28-batch-18",
+  "generatedAt": "2026-12-28T20:45:00Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -2553,6 +2553,139 @@
       "id": "art-vishal-mishra",
       "slug": "vishal-mishra",
       "name": "Vishal Mishra",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-flow-g",
+      "slug": "flow-g",
+      "name": "FLOW G",
+      "primaryCategory": "Hip-Hop & R&B",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-nik-makino",
+      "slug": "nik-makino",
+      "name": "Nik Makino",
+      "primaryCategory": "Hip-Hop & R&B",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-leanne",
+      "slug": "leanne",
+      "name": "leanne",
+      "primaryCategory": "Hip-Hop & R&B",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-soulidified",
+      "slug": "soulidified",
+      "name": "Soulidified",
+      "primaryCategory": "Hip-Hop & R&B",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-pailita",
+      "slug": "pailita",
+      "name": "PAILITA",
+      "primaryCategory": "Latin",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-luck-ra",
+      "slug": "luck-ra",
+      "name": "Luck Ra",
+      "primaryCategory": "Latin",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-pardeep-sran",
+      "slug": "pardeep-sran",
+      "name": "Pardeep Sran",
+      "primaryCategory": "Punjabi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-parry-sidhu",
+      "slug": "parry-sidhu",
+      "name": "Parry Sidhu",
+      "primaryCategory": "Punjabi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-shaitan",
+      "slug": "shaitan",
+      "name": "Shaitan",
+      "primaryCategory": "Punjabi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-jasmeen-akhtar",
+      "slug": "jasmeen-akhtar",
+      "name": "Jasmeen Akhtar",
+      "primaryCategory": "Punjabi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-anmol-malik",
+      "slug": "anmol-malik",
+      "name": "Anmol Malik",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-kavita-krishnamurthy",
+      "slug": "kavita-krishnamurthy",
+      "name": "Kavita Krishnamurthy",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-arjun-kanungo",
+      "slug": "arjun-kanungo",
+      "name": "Arjun Kanungo",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-ashu-shukla",
+      "slug": "ashu-shukla",
+      "name": "Ashu Shukla",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-rishi-singh",
+      "slug": "rishi-singh",
+      "name": "Rishi Singh",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-sharma-g",
+      "slug": "sharma-g",
+      "name": "Sharma G",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-shweta-dandekar",
+      "slug": "shweta-dandekar",
+      "name": "Shweta Dandekar",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-shivang-mathur",
+      "slug": "shivang-mathur",
+      "name": "Shivang Mathur",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-neha-karode",
+      "slug": "neha-karode",
+      "name": "Neha Karode",
       "primaryCategory": "Hindi",
       "addedAt": "2026-12-28"
     }
@@ -30234,6 +30367,567 @@
       },
       "addedAt": "2026-12-28",
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-angelica-jane-yap",
+      "slug": "angelica-jane-yap",
+      "name": "Angelica Jane Yap",
+      "initials": "AY",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://yt3.ggpht.com/H38eM-5FVs_GDjOp9_-AcC3d5JstqvuNzqdmufszzaEPv4yqqaGvhjFpZ447PW_zaPWGrUHRvQ=s800-c-k-c0x00ffffff-no-rj",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 35,
+        "focalPoint": "50% 35%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 35,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 35,
+        "avatarZoom": 1.2,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "angelicajaneyap",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-siobe-lim",
+      "slug": "siobe-lim",
+      "name": "Siobe Lim",
+      "initials": "SL",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://celebritygreetings.ph/cdn/shop/products/siobelim_1200x1200.jpg?v=1593166039",
+        "verified": true,
+        "zoom": 1.2,
+        "horizontal": 50,
+        "vertical": 30,
+        "focalPoint": "50% 30%",
+        "portraitZoom": 1.2,
+        "portraitX": 50,
+        "portraitY": 30,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 30,
+        "avatarZoom": 1.5,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "lifeofayemami",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-mariah-deborah",
+      "slug": "mariah-deborah",
+      "name": "Mariah Deborah",
+      "initials": "MD",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://lamusicreview.com/wp-content/uploads/2026/11/486570577_662196199524034_7373323625749902970_n.jpg",
+        "verified": true,
+        "zoom": 1.1,
+        "horizontal": 50,
+        "vertical": 25,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.1,
+        "portraitX": 50,
+        "portraitY": 25,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.5,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "mariahdeborah",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-mari-macleod",
+      "slug": "mari-macleod",
+      "name": "Mari Macleod",
+      "initials": "MM",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://mediaslide-europe.storage.googleapis.com/amck/pictures/3005/5366/large-1716201900-f5e2815949c9490a83976595f3a8125b.jpg",
+        "verified": true,
+        "zoom": 1.1,
+        "horizontal": 50,
+        "vertical": 28,
+        "focalPoint": "50% 28%",
+        "portraitZoom": 1.1,
+        "portraitX": 50,
+        "portraitY": 28,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 1.5,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "marimacleod_",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-valentina-concha",
+      "slug": "valentina-concha",
+      "name": "Valentina Concha",
+      "initials": "VC",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Latin",
+      "photo": {
+        "url": "https://s.13.cl/sites/default/files/styles/manualcrop_1600x800/public/programas/articulos/field-imagen/2025-05/Valentina.jpg.jpeg?itok=8sd53Vg_",
+        "verified": true,
+        "zoom": 1.2,
+        "horizontal": 50,
+        "vertical": 35,
+        "focalPoint": "50% 35%",
+        "portraitZoom": 1.2,
+        "portraitX": 50,
+        "portraitY": 35,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 32,
+        "avatarZoom": 1.5,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "valcolenz",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-julieta-poggio",
+      "slug": "julieta-poggio",
+      "name": "Julieta Poggio",
+      "initials": "JP",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Latin",
+      "photo": {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/la-modelo-mostro-un-momento-de-intimidad-con-su-novio-foto-instagram-poggiojulieta-LR3SYQO6HJHPTKSFFGTHYOCMHU.jpg?auth=3d83462964e7038f1b0501283f4d2f438ed195049a21c3de1ba65d103545365a&width=1440",
+        "verified": true,
+        "zoom": 1.3,
+        "horizontal": 50,
+        "vertical": 35,
+        "focalPoint": "50% 35%",
+        "portraitZoom": 1.3,
+        "portraitX": 50,
+        "portraitY": 35,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 32,
+        "avatarZoom": 1.6,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "poggiojulieta",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-marta-fort",
+      "slug": "marta-fort",
+      "name": "Marta Fort",
+      "initials": "MF",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Latin",
+      "photo": {
+        "url": "https://www.revistagente.com/wp-content/uploads/2026/05/marta-fort-1-1200x630.jpg",
+        "verified": true,
+        "zoom": 1.4,
+        "horizontal": 50,
+        "vertical": 35,
+        "focalPoint": "50% 35%",
+        "portraitZoom": 1.4,
+        "portraitX": 50,
+        "portraitY": 35,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 32,
+        "avatarZoom": 1.7,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "martacfort",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-gauri-virdi",
+      "slug": "gauri-virdi",
+      "name": "Gauri Virdi",
+      "initials": "GV",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Punjabi",
+      "photo": {
+        "url": "https://indiantalents.in/wp-content/uploads/2022/01/Gauri-VIrdi-in-Chandigarh-Music-Video-1024x1024.jpg",
+        "verified": true,
+        "zoom": 1.3,
+        "horizontal": 50,
+        "vertical": 30,
+        "focalPoint": "50% 30%",
+        "portraitZoom": 1.3,
+        "portraitX": 50,
+        "portraitY": 30,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 27,
+        "avatarZoom": 1.6,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "gauri_virdi",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-seerat-bajwa",
+      "slug": "seerat-bajwa",
+      "name": "Seerat Bajwa",
+      "initials": "SB",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Punjabi",
+      "photo": {
+        "url": "https://www.sagalnews.com/wp-content/uploads/2025/05/Seerat-Bajwa-height-.jpg",
+        "verified": true,
+        "zoom": 2.4,
+        "horizontal": 50,
+        "vertical": 18,
+        "focalPoint": "50% 18%",
+        "portraitZoom": 2.4,
+        "portraitX": 50,
+        "portraitY": 18,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 15,
+        "avatarZoom": 3,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "seeratbajwa",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-jaanvir-kaur",
+      "slug": "jaanvir-kaur",
+      "name": "Jaanvir Kaur",
+      "initials": "JK",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Punjabi",
+      "photo": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6jOSb6hvkcq7i8R1VBWqcjQ1sOcykXpQU9rtk-BveCJb-OKhdOGQlZJZKa-lhnOdfnEqc2yV7Rm7DhVQIl1cF_A3cXsZDAZZUROaTJEwgAFgcJeVANw_Wp5k9qfZJlnAC2AWntG3I79ygfleos_l8GziWI0OUWO9extD1Yr6IMjUMyYHI7VjN0IcBTA/s1080/183063386_298983125177733_139659257575651048_n.jpg",
+        "verified": true,
+        "zoom": 1.4,
+        "horizontal": 50,
+        "vertical": 30,
+        "focalPoint": "50% 30%",
+        "portraitZoom": 1.4,
+        "portraitX": 50,
+        "portraitY": 30,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 27,
+        "avatarZoom": 1.7,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "jaanvirkaur_",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-dhanashree-verma",
+      "slug": "dhanashree-verma",
+      "name": "Dhanashree Verma",
+      "initials": "DV",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://img-cdn.publive.online/fit-in/900x1600/filters:format(webp)/mayapuri/media/media_files/2025/08/26/dhanashree-verma-rise-and-fall-1-2025-08-26-12-08-45.jpg",
+        "verified": true,
+        "zoom": 1.1,
+        "horizontal": 50,
+        "vertical": 25,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.1,
+        "portraitX": 50,
+        "portraitY": 25,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.5,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "dhanashree9",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-vishakha-rai",
+      "slug": "vishakha-rai",
+      "name": "Vishakha Rai",
+      "initials": "VR",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://static.sociofyme.com/photo/153328244/153328244.jpg?imgsize-51694",
+        "verified": true,
+        "zoom": 2.2,
+        "horizontal": 35,
+        "vertical": 18,
+        "focalPoint": "35% 18%",
+        "portraitZoom": 2.2,
+        "portraitX": 35,
+        "portraitY": 18,
+        "portraitLocked": true,
+        "avatarX": 35,
+        "avatarY": 15,
+        "avatarZoom": 2.8,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "vishakha.why",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-ruru-thakur",
+      "slug": "ruru-thakur",
+      "name": "Ruru Thakur",
+      "initials": "RT",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://famelifestories.com/wp-content/uploads/2026/08/Ruru-Thakur.webp",
+        "verified": true,
+        "zoom": 1.3,
+        "horizontal": 50,
+        "vertical": 28,
+        "focalPoint": "50% 28%",
+        "portraitZoom": 1.3,
+        "portraitX": 50,
+        "portraitY": 28,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 1.6,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "ruruu.thakurr",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-tripti-shankhdhar",
+      "slug": "tripti-shankhdhar",
+      "name": "Tripti Shankhdhar",
+      "initials": "TS",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://breezemasti.com/wp-content/uploads/Tripti-Shankhdhar-photoshoot.jpg",
+        "verified": true,
+        "zoom": 1.2,
+        "horizontal": 50,
+        "vertical": 32,
+        "focalPoint": "50% 32%",
+        "portraitZoom": 1.2,
+        "portraitX": 50,
+        "portraitY": 32,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 29,
+        "avatarZoom": 1.5,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "triptishankhdhar",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-shanaya-kapoor",
+      "slug": "shanaya-kapoor",
+      "name": "Shanaya Kapoor",
+      "initials": "SK",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://newsresolution.com/wp-content/uploads/2022/03/Shanaya-Kapoor-Age-Height-Weight-Size-DOB-Boyfriend-Family-Biography.jpg",
+        "verified": true,
+        "zoom": 1.3,
+        "horizontal": 50,
+        "vertical": 32,
+        "focalPoint": "50% 32%",
+        "portraitZoom": 1.3,
+        "portraitX": 50,
+        "portraitY": 32,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 29,
+        "avatarZoom": 1.6,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "shanayakapoor02",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-sharvari",
+      "slug": "sharvari",
+      "name": "Sharvari",
+      "initials": "S",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://img.goodfon.com/original/1080x1812/d/d0/sharvari-wagh-photoshoot-portrait-dark-background-indian-act.jpg",
+        "verified": true,
+        "zoom": 1.1,
+        "horizontal": 50,
+        "vertical": 25,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.1,
+        "portraitX": 50,
+        "portraitY": 25,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.5,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "sharvari",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-bhumi-pednekar",
+      "slug": "bhumi-pednekar",
+      "name": "Bhumi Pednekar",
+      "initials": "BP",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://filmfare.wwmindia.com/content/2025/mar/bhumi-pednekar.jpg",
+        "verified": true,
+        "zoom": 1.15,
+        "horizontal": 50,
+        "vertical": 28,
+        "focalPoint": "50% 28%",
+        "portraitZoom": 1.15,
+        "portraitX": 50,
+        "portraitY": 28,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 1.5,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "bhumisatishpednekkar",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
     }
   ],
   "videos": [
@@ -53362,6 +54056,556 @@
       "cast": [
         {
           "modelId": "mod-rocio-sanchez-del-rio",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-flow-g-cool-lang",
+      "slug": "flow-g-cool-lang",
+      "title": "Cool Lang",
+      "youtubeId": "8kQDUetYMVg",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-flow-g"
+      ],
+      "featuredArtistIds": [
+        "art-nik-makino"
+      ],
+      "releaseDate": "2026-12-08",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/8kQDUetYMVg/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-angelica-jane-yap",
+          "role": "Featured",
+          "label": "Confirmed"
+        },
+        {
+          "modelId": "mod-siobe-lim",
+          "role": "Featured",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-leanne-pakiusap-ko",
+      "slug": "leanne-pakiusap-ko",
+      "title": "Pakiusap Ko",
+      "youtubeId": "HtOSKZNrnh4",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-leanne"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-15",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/HtOSKZNrnh4/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-mariah-deborah",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-soulidified-repeat",
+      "slug": "soulidified-repeat",
+      "title": "Repeat",
+      "youtubeId": "CCPh2LCVOjE",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-soulidified"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-04",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/CCPh2LCVOjE/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-mari-macleod",
+          "role": "Dancer",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-pailita-malcria",
+      "slug": "pailita-malcria",
+      "title": "MALCRIA",
+      "youtubeId": "IfO9iLf69AQ",
+      "category": "Latin",
+      "artistIds": [
+        "art-pailita"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/IfO9iLf69AQ/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-valentina-concha",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-luck-ra-bombon",
+      "slug": "luck-ra-bombon",
+      "title": "BOMBÓN",
+      "youtubeId": "_SPuu-LcTys",
+      "category": "Latin",
+      "artistIds": [
+        "art-luck-ra"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-17",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/_SPuu-LcTys/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-julieta-poggio",
+          "role": "Featured",
+          "label": "Confirmed"
+        },
+        {
+          "modelId": "mod-marta-fort",
+          "role": "Featured",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-nawab-cat-walk",
+      "slug": "nawab-cat-walk",
+      "title": "Cat Walk",
+      "youtubeId": "DWFcVqY9nqY",
+      "category": "Punjabi",
+      "artistIds": [
+        "art-nawab"
+      ],
+      "featuredArtistIds": [
+        "art-gurlez-akhtar"
+      ],
+      "releaseDate": "2026-11-29",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/DWFcVqY9nqY/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-gauri-virdi",
+          "role": "Female Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-pardeep-sran-leeli-feeli",
+      "slug": "pardeep-sran-leeli-feeli",
+      "title": "Leeli Feeli",
+      "youtubeId": "EkLs47VrvQY",
+      "category": "Punjabi",
+      "artistIds": [
+        "art-pardeep-sran"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-01",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/EkLs47VrvQY/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-seerat-bajwa",
+          "role": "Female Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-parry-sidhu-shaitan-daaru-toh-hataja",
+      "slug": "parry-sidhu-shaitan-daaru-toh-hataja",
+      "title": "Daaru Toh Hataja",
+      "youtubeId": "1ddA4r6BFT8",
+      "category": "Punjabi",
+      "artistIds": [
+        "art-parry-sidhu",
+        "art-shaitan"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-04",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/1ddA4r6BFT8/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-2446",
+          "role": "Female Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-shree-brar-police",
+      "slug": "shree-brar-police",
+      "title": "Police",
+      "youtubeId": "YhZyztm4fLE",
+      "category": "Punjabi",
+      "artistIds": [
+        "art-shree-brar"
+      ],
+      "featuredArtistIds": [
+        "art-gurlez-akhtar"
+      ],
+      "releaseDate": "2026-12-09",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/YhZyztm4fLE/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-jaanvir-kaur",
+          "role": "Female Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-sabba-ik-din",
+      "slug": "sabba-ik-din",
+      "title": "Ik Din",
+      "youtubeId": "oIiyfHQZCOQ",
+      "category": "Punjabi",
+      "artistIds": [
+        "art-322"
+      ],
+      "featuredArtistIds": [
+        "art-jasmeen-akhtar"
+      ],
+      "releaseDate": "2026-12-14",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/oIiyfHQZCOQ/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-geet-goraya",
+          "role": "Female Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-anmol-malik-kavita-krishnamurthy-dil-ka-kya-kare-2-0",
+      "slug": "anmol-malik-kavita-krishnamurthy-dil-ka-kya-kare-2-0",
+      "title": "Dil Ka Kya Kare 2.0",
+      "youtubeId": "gLlA2EovYDg",
+      "category": "Hindi",
+      "artistIds": [
+        "art-anmol-malik",
+        "art-kavita-krishnamurthy"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-01",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/gLlA2EovYDg/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-2347",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-arjun-kanungo-naughty-gyal",
+      "slug": "arjun-kanungo-naughty-gyal",
+      "title": "Naughty Gyal",
+      "youtubeId": "PqWPdUmZkBY",
+      "category": "Hindi",
+      "artistIds": [
+        "art-arjun-kanungo"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-02",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/PqWPdUmZkBY/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-dhanashree-verma",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-ashu-shukla-ishq-hai-tumse",
+      "slug": "ashu-shukla-ishq-hai-tumse",
+      "title": "Ishq Hai Tumse",
+      "youtubeId": "o8gRN57AzH4",
+      "category": "Hindi",
+      "artistIds": [
+        "art-ashu-shukla"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-16",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/o8gRN57AzH4/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-vishakha-rai",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-rishi-singh-aaja-raanjhan-mere",
+      "slug": "rishi-singh-aaja-raanjhan-mere",
+      "title": "Aaja Raanjhan Mere",
+      "youtubeId": "wVKhfVEzjLw",
+      "category": "Hindi",
+      "artistIds": [
+        "art-rishi-singh",
+        "art-sharma-g",
+        "art-shweta-dandekar"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-20",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/wVKhfVEzjLw/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-ruru-thakur",
+          "role": "Featured",
+          "label": "Confirmed"
+        },
+        {
+          "modelId": "mod-tripti-shankhdhar",
+          "role": "Featured",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-jonita-gandhi-farsh-pe-khoon",
+      "slug": "jonita-gandhi-farsh-pe-khoon",
+      "title": "Farsh Pe Khoon",
+      "youtubeId": "59qEoEbb58Q",
+      "category": "Hindi",
+      "artistIds": [
+        "art-jonita-gandhi"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-07",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/59qEoEbb58Q/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-shanaya-kapoor",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-vishal-mishra-tum-jeene-ki-wajah-ho",
+      "slug": "vishal-mishra-tum-jeene-ki-wajah-ho",
+      "title": "Tum Jeene Ki Wajah Ho",
+      "youtubeId": "MUrXrQNh-Cs",
+      "category": "Hindi",
+      "artistIds": [
+        "art-vishal-mishra"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-07",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/MUrXrQNh-Cs/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-sharvari",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-vishal-mishra-aankhein",
+      "slug": "vishal-mishra-aankhein",
+      "title": "Aankhein",
+      "youtubeId": "blBBReX0v7A",
+      "category": "Hindi",
+      "artistIds": [
+        "art-vishal-mishra"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-14",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/blBBReX0v7A/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-ananya-panday",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-shivang-mathur-neha-karode-dil-tu-sambhal-lega-na",
+      "slug": "shivang-mathur-neha-karode-dil-tu-sambhal-lega-na",
+      "title": "Dil Tu Sambhal Lega Na",
+      "youtubeId": "8Glc5h3FJyI",
+      "category": "Hindi",
+      "artistIds": [
+        "art-shivang-mathur",
+        "art-neha-karode"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-15",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/8Glc5h3FJyI/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-bhumi-pednekar",
           "role": "Lead",
           "label": "Confirmed"
         }
