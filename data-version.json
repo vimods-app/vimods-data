@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.27-trending-framing-ananya-manni-jazmin",
-  "updatedAt": "2026-12-28T04:22:51Z",
+  "version": "2026.12.28-jazmin-valladolid-trending-framing",
+  "updatedAt": "2026-12-28T10:29:23Z",
   "counts": {
     "videos": 707,
     "models": 885,
@@ -11,7 +11,7 @@
   "files": {
     "catalogue.json": {
       "bytes": 1330041,
-      "sha256": "50a741be0708efa08d70781db9a9dba75b49abb0b80e818a839d2ae59c22d3e1"
+      "sha256": "1dabce2245c3e053a67849fa81ee05593913489e67231f3ae746d3be5f7dd702"
     },
     "viral.json": {
       "bytes": 20602,

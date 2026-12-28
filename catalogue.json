@@ -4222,13 +4222,13 @@
       "photo": {
         "url": "https://cdn.voyagela.com/wp-content/uploads/2021/11/c-PersonalJazmnValladolid__FC26C1FE043B44569D4FC88E18A76000_1634968018130-e1636037669259.jpeg",
         "verified": true,
-        "zoom": 2.5,
-        "horizontal": 56,
-        "vertical": 34,
-        "focalPoint": "56% 34%",
-        "portraitZoom": 2.5,
-        "portraitX": 56,
-        "portraitY": 34,
+        "zoom": 3.0,
+        "horizontal": 54,
+        "vertical": 30,
+        "focalPoint": "54% 30%",
+        "portraitZoom": 3.0,
+        "portraitX": 54,
+        "portraitY": 30,
         "portraitLocked": true,
         "avatarX": 56,
         "avatarY": 32,
@@ -4245,7 +4245,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-390",
