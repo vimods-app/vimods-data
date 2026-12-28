@@ -1,17 +1,17 @@
 {
-  "version": "2026.12.28-tala-bressan-drake-seo",
-  "updatedAt": "2026-12-28T19:20:00Z",
+  "version": "2026.12.28-daily-adds",
+  "updatedAt": "2026-12-28T19:14:35Z",
   "counts": {
-    "videos": 709,
-    "models": 886,
-    "artists": 362,
+    "videos": 712,
+    "models": 890,
+    "artists": 365,
     "viral": 38,
     "requested": 2
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1332893,
-      "sha256": "7c44386d50349c44bab42fc254f6341e885c8c7c736c6d46ef03cba227b8558c"
+      "bytes": 1338337,
+      "sha256": "71d6e0d66b37e34255b1c6bb1a15752cdb796d1a4059447997e4524450d00eb0"
     },
     "viral.json": {
       "bytes": 20602,

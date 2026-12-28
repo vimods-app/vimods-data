@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.28-tala-bressan-drake-seo",
-  "generatedAt": "2026-12-28T19:20:00Z",
+  "version": "2026.12.28-daily-adds",
+  "generatedAt": "2026-12-28T19:14:35Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -2534,42 +2534,30 @@
       "name": "SOG",
       "primaryCategory": "Latin",
       "addedAt": "2026-12-27"
+    },
+    {
+      "id": "art-lucy-bedroque",
+      "slug": "lucy-bedroque",
+      "name": "Lucy Bedroque",
+      "primaryCategory": "Hip-Hop & R&B",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-jean-paul-medroa",
+      "slug": "jean-paul-medroa",
+      "name": "Jean Paul Medroa",
+      "primaryCategory": "Latin",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-vishal-mishra",
+      "slug": "vishal-mishra",
+      "name": "Vishal Mishra",
+      "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
     }
   ],
   "models": [
-    {
-      "id": "mod-tala-bressan",
-      "slug": "tala-bressan",
-      "name": "Tala Bressan",
-      "initials": "TB",
-      "label": "Confirmed",
-      "claimed": false,
-      "primaryCategory": "Hip-Hop & R&B",
-      "photo": {
-        "url": "https://images.squarespace-cdn.com/content/v1/6144d106ee0f834ae92b4f60/1779198623541-SMJ7L9RDMFNYN9ZIS763/From+the+mouth+to+her+figure+in+general+-+it%E2%80%99s+all+eyes+on+baddie+Tala+Bressan+following+her+scene-stealing+glowing+in+Drake%E2%80%99s+%E2%80%98Iceman%E2%80%99+episode+four.+My+goodness.++.jpg/",
-        "verified": true,
-        "zoom": 1.2,
-        "horizontal": 65,
-        "vertical": 35,
-        "focalPoint": "65% 35%",
-        "portraitZoom": 1.2,
-        "portraitX": 65,
-        "portraitY": 35,
-        "portraitLocked": true,
-        "avatarX": 65,
-        "avatarY": 35,
-        "avatarZoom": 1.8,
-        "avatarLocked": true
-      },
-      "handles": {
-        "instagram": {
-          "handle": "talabressan",
-          "verified": true
-        }
-      },
-      "addedAt": "2026-12-28",
-      "updatedAt": "2026-12-28"
-    },
     {
       "id": "mod-449",
       "slug": "demi-rose",
@@ -30057,73 +30045,164 @@
       },
       "addedAt": "2026-12-27",
       "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "mod-alysa-liu",
+      "slug": "alysa-liu",
+      "name": "Alysa Liu",
+      "initials": "AL",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://thearlingtontheatre.com/images/jevents/900x900/alysa-liu.jpg",
+        "verified": true,
+        "zoom": 1.5,
+        "horizontal": 50,
+        "vertical": 35,
+        "focalPoint": "50% 35%",
+        "portraitZoom": 1.5,
+        "portraitX": 50,
+        "portraitY": 35,
+        "avatarX": 50,
+        "avatarY": 30,
+        "avatarZoom": 1.9
+      },
+      "handles": {
+        "instagram": {
+          "handle": "alysaxliu",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-jely-reategui",
+      "slug": "jely-reategui",
+      "name": "Jely Reátegui",
+      "initials": "JR",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Latin",
+      "photo": {
+        "url": "https://fuzzmagazine.com/wp-content/uploads/2018/03/Jely-Reategui-66.jpg",
+        "verified": true,
+        "zoom": 2.6,
+        "horizontal": 50,
+        "vertical": 18,
+        "focalPoint": "50% 18%",
+        "portraitZoom": 2.6,
+        "portraitX": 50,
+        "portraitY": 18,
+        "avatarX": 50,
+        "avatarY": 20,
+        "avatarZoom": 3.0
+      },
+      "handles": {
+        "instagram": {
+          "handle": "jelyreategui",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-geet-goraya",
+      "slug": "geet-goraya",
+      "name": "Geet Goraya",
+      "initials": "GG",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Punjabi",
+      "photo": {
+        "url": "https://www.gethucinema.com/gcthumb/1764807017_Geet-Goraya-11-2l576L1070.jpg",
+        "verified": true,
+        "zoom": 1.1,
+        "horizontal": 50,
+        "vertical": 32,
+        "focalPoint": "50% 32%",
+        "portraitZoom": 1.1,
+        "portraitX": 50,
+        "portraitY": 32,
+        "avatarX": 50,
+        "avatarY": 27,
+        "avatarZoom": 1.5
+      },
+      "handles": {
+        "instagram": {
+          "handle": "geetgoraaya_official",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-sapna-choudhary",
+      "slug": "sapna-choudhary",
+      "name": "Sapna Choudhary",
+      "initials": "SC",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://www.westernbeats.com/artists/sapna-choudhary.jpeg",
+        "verified": true,
+        "zoom": 1.4,
+        "horizontal": 50,
+        "vertical": 30,
+        "focalPoint": "50% 30%",
+        "portraitZoom": 1.4,
+        "portraitX": 50,
+        "portraitY": 30,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 1.8
+      },
+      "handles": {
+        "instagram": {
+          "handle": "itssapnachoudhary",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-naomika-saran",
+      "slug": "naomika-saran",
+      "name": "Naomika Saran",
+      "initials": "NS",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hindi",
+      "photo": {
+        "url": "https://cf-images.assettype.com/deccanherald%2F2026-11-23%2Fixobswr5%2FNaomika.jpg?rect=0%2C0%2C1350%2C1800",
+        "verified": true,
+        "zoom": 1.2,
+        "horizontal": 50,
+        "vertical": 32,
+        "focalPoint": "50% 32%",
+        "portraitZoom": 1.2,
+        "portraitX": 50,
+        "portraitY": 32,
+        "avatarX": 50,
+        "avatarY": 27,
+        "avatarZoom": 1.6
+      },
+      "handles": {
+        "instagram": {
+          "handle": "naomika14",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
     }
   ],
   "videos": [
-    {
-      "id": "vid-drake-janice-stfu",
-      "slug": "drake-janice-stfu",
-      "title": "Janice STFU",
-      "youtubeId": "SD4yRDY9mek",
-      "category": "Hip-Hop & R&B",
-      "artistIds": [
-        "art-71"
-      ],
-      "featuredArtistIds": [],
-      "releaseDate": "2026-05-15",
-      "addedAt": "2026-12-28",
-      "duration": "0:00",
-      "thumbnail": {
-        "url": "https://i.ytimg.com/vi/SD4yRDY9mek/maxresdefault.jpg",
-        "verified": true,
-        "zoom": 1,
-        "horizontal": 50,
-        "vertical": 50
-      },
-      "cast": [
-        {
-          "modelId": "mod-tala-bressan",
-          "role": "Lead",
-          "label": "Confirmed",
-          "isPrimaryLead": true,
-          "sourceUrl": "https://magvoria.com/who-is-the-girl-in-janice-stfu/",
-          "sourceName": "Magvoria"
-        }
-      ],
-      "isThrowback": false
-    },
-    {
-      "id": "vid-drake-whisper-my-name",
-      "slug": "drake-whisper-my-name",
-      "title": "Whisper My Name",
-      "youtubeId": "YhUqxWR4mnE",
-      "category": "Hip-Hop & R&B",
-      "artistIds": [
-        "art-71"
-      ],
-      "featuredArtistIds": [],
-      "releaseDate": "2026-05-15",
-      "addedAt": "2026-12-28",
-      "duration": "0:00",
-      "thumbnail": {
-        "url": "https://i.ytimg.com/vi/YhUqxWR4mnE/maxresdefault.jpg",
-        "verified": true,
-        "zoom": 1,
-        "horizontal": 50,
-        "vertical": 50
-      },
-      "cast": [
-        {
-          "modelId": "mod-tala-bressan",
-          "role": "Lead",
-          "label": "Confirmed",
-          "isPrimaryLead": true,
-          "sourceUrl": "https://magvoria.com/who-is-the-girl-in-janice-stfu/",
-          "sourceName": "Magvoria"
-        }
-      ],
-      "isThrowback": false
-    },
     {
       "id": "vid-travis-scott-burn-this-shit-down",
       "slug": "travis-scott-burn-this-shit-down",
@@ -53080,6 +53159,151 @@
         }
       ],
       "isThrowback": true
+    },
+    {
+      "id": "vid-lucy-bedroque-erase-your-social",
+      "slug": "lucy-bedroque-erase-your-social",
+      "title": "ERASE YOUR SOCIAL",
+      "youtubeId": "nwNaStW1xNc",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-lucy-bedroque"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-17",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/nwNaStW1xNc/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-alysa-liu",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-jean-paul-medroa-mundo-extrano",
+      "slug": "jean-paul-medroa-mundo-extrano",
+      "title": "Mundo Extraño",
+      "youtubeId": "TM6xwnkQ_kQ",
+      "category": "Latin",
+      "artistIds": [
+        "art-jean-paul-medroa"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-18",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/TM6xwnkQ_kQ/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-jely-reategui",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-sabba-akh-ni-launde",
+      "slug": "sabba-akh-ni-launde",
+      "title": "Akh Ni Launde",
+      "youtubeId": "96cDSONh5XA",
+      "category": "Punjabi",
+      "artistIds": [
+        "art-322"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-22",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/96cDSONh5XA/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-geet-goraya",
+          "role": "Featured",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-sukhwinder-singh-sharaab",
+      "slug": "sukhwinder-singh-sharaab",
+      "title": "Sharaab",
+      "youtubeId": "ju9ziWo9VPY",
+      "category": "Hindi",
+      "artistIds": [
+        "art-339"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-25",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/ju9ziWo9VPY/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-sapna-choudhary",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-vishal-mishra-jaan-hai-tu-meri",
+      "slug": "vishal-mishra-jaan-hai-tu-meri",
+      "title": "Jaan Hai Tu Meri (Title Track)",
+      "youtubeId": "t9S8MH3PVCE",
+      "category": "Hindi",
+      "artistIds": [
+        "art-vishal-mishra"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-18",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/t9S8MH3PVCE/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-naomika-saran",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
     }
   ]
 }
