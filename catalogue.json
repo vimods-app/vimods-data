@@ -4222,16 +4222,16 @@
       "photo": {
         "url": "https://cdn.voyagela.com/wp-content/uploads/2021/11/c-PersonalJazmnValladolid__FC26C1FE043B44569D4FC88E18A76000_1634968018130-e1636037669259.jpeg",
         "verified": true,
-        "zoom": 2.2,
+        "zoom": 2.5,
         "horizontal": 56,
-        "vertical": 30,
-        "focalPoint": "56% 30%",
-        "portraitZoom": 2.2,
+        "vertical": 34,
+        "focalPoint": "56% 34%",
+        "portraitZoom": 2.5,
         "portraitX": 56,
-        "portraitY": 30,
+        "portraitY": 34,
         "portraitLocked": true,
         "avatarX": 56,
-        "avatarY": 30,
+        "avatarY": 32,
         "avatarZoom": 2.86
       },
       "handles": {
@@ -29908,18 +29908,19 @@
       "claimed": false,
       "primaryCategory": "Hindi",
       "photo": {
-        "url": "https://biographymakers.com/wp-content/uploads/2023/11/Ananya-Panday-.jpg",
+        "url": "https://assets.vogue.in/photos/635a6eb046b5b2771b6ca05b/1:1/w_640,h_768,c_limit/Ananya%20Panday%20bob%20hair.png",
         "verified": true,
         "zoom": 1,
-        "horizontal": 50,
-        "vertical": 35,
-        "focalPoint": "50% 35%",
+        "horizontal": 40,
+        "vertical": 38,
+        "focalPoint": "40% 38%",
         "portraitZoom": 1,
-        "portraitX": 50,
-        "portraitY": 35,
-        "avatarX": 50,
-        "avatarY": 25,
-        "avatarZoom": 2
+        "portraitX": 40,
+        "portraitY": 38,
+        "avatarX": 40,
+        "avatarY": 30,
+        "avatarZoom": 1.4,
+        "portraitLocked": true
       },
       "handles": {
         "instagram": {
@@ -30001,18 +30002,19 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Manni_L._Perez_accepting_Best_Performance_at_the_Game_Awards_2026_%28cropped%29.jpg/500px-Manni_L._Perez_accepting_Best_Performance_at_the_Game_Awards_2026_%28cropped%29.jpg",
+        "url": "https://www.watchpreviously.com/news/manni-l-perez-lucia-confirmed-game-awards/assets/body-3.jpg",
         "verified": true,
-        "zoom": 2.4,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 22,
-        "focalPoint": "50% 22%",
-        "portraitZoom": 2.4,
+        "vertical": 35,
+        "focalPoint": "50% 35%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 22,
+        "portraitY": 35,
         "avatarX": 50,
-        "avatarY": 25,
-        "avatarZoom": 2
+        "avatarY": 28,
+        "avatarZoom": 1.5,
+        "portraitLocked": true
       },
       "handles": {
         "instagram": {
