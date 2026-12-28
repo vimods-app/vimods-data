@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.27-photo-fix-batch16-20",
+  "version": "2026.12.27-photo-fix-batch21-24",
   "generatedAt": "2026-12-27T19:22:00Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
@@ -2855,18 +2855,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-440.jpg",
+        "url": "https://magnetmagazine.com/wp-content/uploads/2019/03/Grimes.jpg",
         "verified": true,
-        "zoom": 1.09,
-        "horizontal": 41.8,
-        "vertical": 100,
-        "avatarX": 39.6,
-        "avatarY": 54.3,
-        "avatarZoom": 1.33,
-        "focalPoint": "41.8% 100%",
-        "portraitZoom": 1.09,
-        "portraitX": 41.8,
-        "portraitY": 100
+        "zoom": 1.5,
+        "horizontal": 68,
+        "vertical": 32,
+        "avatarX": 68,
+        "avatarY": 32,
+        "avatarZoom": 1.95,
+        "focalPoint": "68% 32%",
+        "portraitZoom": 1.5,
+        "portraitX": 68,
+        "portraitY": 32
       },
       "handles": {
         "instagram": {
@@ -2886,18 +2886,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-439.jpg",
+        "url": "https://celebskart.com/uploads/2024/12/ryan-destiny-at-the-fire-inside-premiere-in-los-angeles-december-2024-76579-5.jpg",
         "verified": true,
-        "zoom": 1.0,
-        "horizontal": 50.0,
-        "vertical": 92.5,
-        "avatarX": 14.5,
-        "avatarY": 42.1,
-        "avatarZoom": 1.01,
-        "focalPoint": "50.0% 92.5%",
-        "portraitZoom": 1.0,
-        "portraitX": 50.0,
-        "portraitY": 92.5
+        "zoom": 1.25,
+        "horizontal": 50,
+        "vertical": 22,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.62,
+        "focalPoint": "50% 22%",
+        "portraitZoom": 1.25,
+        "portraitX": 50,
+        "portraitY": 22
       },
       "handles": {
         "instagram": {
@@ -3504,18 +3504,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-420.jpg",
+        "url": "https://images.squarespace-cdn.com/content/v1/54a605dde4b0d88dbdab5f51/1710821653877-ISWWBM5TVCP5JFC65H4Q/image-asset.jpeg?format=500w",
         "verified": true,
-        "zoom": 1.45,
-        "horizontal": 81.3,
-        "vertical": 0,
-        "avatarX": 80.8,
-        "avatarY": 5.8,
-        "avatarZoom": 1.46,
-        "focalPoint": "81.3% 0%",
-        "portraitZoom": 1.45,
-        "portraitX": 81.3,
-        "portraitY": 0
+        "zoom": 1.3,
+        "horizontal": 55,
+        "vertical": 28,
+        "avatarX": 55,
+        "avatarY": 28,
+        "avatarZoom": 1.69,
+        "focalPoint": "55% 28%",
+        "portraitZoom": 1.3,
+        "portraitX": 55,
+        "portraitY": 28
       },
       "handles": {
         "instagram": {
@@ -3566,18 +3566,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-418.jpg",
+        "url": "https://pbcdnw.aoneroom.com/image/2023/03/29/e419516df7909e01ca9f5708146431f0.jpg",
         "verified": true,
-        "zoom": 1.56,
-        "horizontal": 15.5,
-        "vertical": 0,
-        "avatarX": 12.4,
-        "avatarY": 3.1,
-        "avatarZoom": 1.49,
-        "focalPoint": "15.5% 0%",
-        "portraitZoom": 1.56,
-        "portraitX": 15.5,
-        "portraitY": 0
+        "zoom": 1.2,
+        "horizontal": 50,
+        "vertical": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 1.56,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.2,
+        "portraitX": 50,
+        "portraitY": 25
       },
       "handles": {
         "instagram": {
@@ -5096,11 +5096,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": null,
-        "verified": false,
-        "zoom": 1,
-        "horizontal": 50,
-        "vertical": 20
+        "url": "https://www.thehypemagazine.com/wp-content/uploads/2015/10/nev.jpg",
+        "verified": true,
+        "zoom": 1.6,
+        "horizontal": 38,
+        "vertical": 45,
+        "focalPoint": "38% 45%",
+        "portraitZoom": 1.6,
+        "portraitX": 38,
+        "portraitY": 45,
+        "avatarX": 38,
+        "avatarY": 45,
+        "avatarZoom": 2.08
       },
       "handles": {
         "instagram": {
@@ -10876,18 +10883,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-179.jpg",
+        "url": "https://dynastyseries.com/wp-content/2016/02/dede-damati-elevator-mrguerra-dynastyseries-47115.jpg",
         "verified": true,
-        "zoom": 2.55,
-        "horizontal": 43.9,
-        "vertical": 5.5,
-        "avatarX": 44.2,
-        "avatarY": 10.5,
-        "avatarZoom": 3.0,
-        "focalPoint": "43.9% 5.5%",
-        "portraitZoom": 2.55,
-        "portraitX": 43.9,
-        "portraitY": 5.5
+        "zoom": 1.3,
+        "horizontal": 52,
+        "vertical": 32,
+        "avatarX": 52,
+        "avatarY": 32,
+        "avatarZoom": 1.69,
+        "focalPoint": "52% 32%",
+        "portraitZoom": 1.3,
+        "portraitX": 52,
+        "portraitY": 32
       },
       "handles": {
         "instagram": {
@@ -10969,18 +10976,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-176.jpg",
+        "url": "https://i.ibb.co/JZTF3zp/Sara-Orrego-Wallpapers-Insta-Fit-Bio.jpg",
         "verified": true,
-        "zoom": 1.88,
-        "horizontal": 56.0,
-        "vertical": 0,
-        "avatarX": 55.6,
-        "avatarY": 6.7,
-        "avatarZoom": 2.15,
-        "focalPoint": "56.0% 0%",
-        "portraitZoom": 1.88,
-        "portraitX": 56.0,
-        "portraitY": 0
+        "zoom": 1.2,
+        "horizontal": 50,
+        "vertical": 38,
+        "avatarX": 50,
+        "avatarY": 38,
+        "avatarZoom": 1.56,
+        "focalPoint": "50% 38%",
+        "portraitZoom": 1.2,
+        "portraitX": 50,
+        "portraitY": 38
       },
       "handles": {
         "instagram": {
@@ -11035,18 +11042,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-174.jpg",
+        "url": "https://pbs.twimg.com/media/F51aEEPboAATSsq.jpg",
         "verified": true,
-        "zoom": 1.34,
-        "horizontal": 19.9,
-        "vertical": 0,
-        "avatarX": 15.1,
-        "avatarY": 0.1,
-        "avatarZoom": 1.35,
-        "focalPoint": "19.9% 0%",
-        "portraitZoom": 1.34,
-        "portraitX": 19.9,
-        "portraitY": 0
+        "zoom": 1.8,
+        "horizontal": 52,
+        "vertical": 30,
+        "avatarX": 52,
+        "avatarY": 30,
+        "avatarZoom": 2.34,
+        "focalPoint": "52% 30%",
+        "portraitZoom": 1.8,
+        "portraitX": 52,
+        "portraitY": 30
       },
       "handles": {
         "instagram": {
@@ -11066,18 +11073,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-173.jpg",
+        "url": "https://pbcdnw.aoneroom.com/image/2023/03/29/b29e50e8779f5bc6fbe5c9929c60e48a.jpg",
         "verified": true,
-        "zoom": 1.64,
-        "horizontal": 100,
-        "vertical": 24.6,
-        "avatarX": 91.0,
-        "avatarY": 28.7,
-        "avatarZoom": 2.1,
-        "focalPoint": "100% 24.6%",
-        "portraitZoom": 1.64,
-        "portraitX": 100,
-        "portraitY": 24.6
+        "zoom": 1.4,
+        "horizontal": 50,
+        "vertical": 30,
+        "avatarX": 50,
+        "avatarY": 30,
+        "avatarZoom": 1.82,
+        "focalPoint": "50% 30%",
+        "portraitZoom": 1.4,
+        "portraitX": 50,
+        "portraitY": 30
       },
       "handles": {
         "instagram": {
@@ -11172,18 +11179,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-170.jpg",
+        "url": "https://dynastyseries.com/wp-content/2016/09/gia-simone-thextlevelimages-000731.jpg",
         "verified": true,
-        "zoom": 2.87,
-        "horizontal": 38.8,
-        "vertical": 0,
-        "avatarX": 37.6,
-        "avatarY": 0.0,
-        "avatarZoom": 3.0,
-        "focalPoint": "38.8% 0%",
-        "portraitZoom": 2.87,
-        "portraitX": 38.8,
-        "portraitY": 0
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 24,
+        "avatarX": 50,
+        "avatarY": 24,
+        "avatarZoom": 2.08,
+        "focalPoint": "50% 24%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 24
       },
       "handles": {
         "instagram": {
@@ -11207,18 +11214,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-169.jpg",
+        "url": "https://cdn2.cameo.com/resizer/oKPFkHcq__avatar-DiOLj6s7Y.jpg?format=auto&width=1200&quality=75&fit=crop&height=1200&crop=center%2Ctop",
         "verified": true,
-        "zoom": 1.94,
-        "horizontal": 40.7,
-        "vertical": 0,
-        "avatarX": 40.0,
-        "avatarY": 0.7,
-        "avatarZoom": 1.92,
-        "focalPoint": "40.7% 0%",
-        "portraitZoom": 1.94,
-        "portraitX": 40.7,
-        "portraitY": 0
+        "zoom": 1.5,
+        "horizontal": 50,
+        "vertical": 32,
+        "avatarX": 50,
+        "avatarY": 32,
+        "avatarZoom": 1.95,
+        "focalPoint": "50% 32%",
+        "portraitZoom": 1.5,
+        "portraitX": 50,
+        "portraitY": 32
       },
       "handles": {
         "instagram": {
@@ -11246,18 +11253,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-168.jpg",
+        "url": "https://www.gethucinema.com/wp-content/uploads/2024/06/Nathalia-Castellon-2-NQwUL57714.jpg",
         "verified": true,
-        "zoom": 1.47,
-        "horizontal": 52.1,
-        "vertical": 0,
-        "avatarX": 51.7,
-        "avatarY": 14.0,
-        "avatarZoom": 1.83,
-        "focalPoint": "52.1% 0%",
-        "portraitZoom": 1.47,
-        "portraitX": 52.1,
-        "portraitY": 0
+        "zoom": 1.4,
+        "horizontal": 52,
+        "vertical": 30,
+        "avatarX": 52,
+        "avatarY": 30,
+        "avatarZoom": 1.82,
+        "focalPoint": "52% 30%",
+        "portraitZoom": 1.4,
+        "portraitX": 52,
+        "portraitY": 30
       },
       "handles": {
         "instagram": {
@@ -11277,18 +11284,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-167.jpg",
+        "url": "https://i0.wp.com/dynastyseries.com/wp-content/2017/05/Brittany-Duet-x-MarkJG-00532.jpg?fit=1080%2C1080&ssl=1",
         "verified": true,
-        "zoom": 1.65,
-        "horizontal": 51.1,
-        "vertical": 0,
-        "avatarX": 51.1,
-        "avatarY": 4.1,
-        "avatarZoom": 1.74,
-        "focalPoint": "51.1% 0%",
-        "portraitZoom": 1.65,
-        "portraitX": 51.1,
-        "portraitY": 0
+        "zoom": 1.7,
+        "horizontal": 50,
+        "vertical": 24,
+        "avatarX": 50,
+        "avatarY": 24,
+        "avatarZoom": 2.21,
+        "focalPoint": "50% 24%",
+        "portraitZoom": 1.7,
+        "portraitX": 50,
+        "portraitY": 24
       },
       "handles": {
         "instagram": {
@@ -11308,18 +11315,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-166.jpg",
+        "url": "https://media.link.me/_resize/image/width=786,quality=90,format=webp/images/external-links/3181749/1792421676275.jpeg",
         "verified": true,
-        "zoom": 2.78,
-        "horizontal": 50.6,
-        "vertical": 6.8,
-        "avatarX": 50.6,
-        "avatarY": 10.2,
-        "avatarZoom": 3.0,
-        "focalPoint": "50.6% 6.8%",
-        "portraitZoom": 2.78,
-        "portraitX": 50.6,
-        "portraitY": 6.8
+        "zoom": 1.4,
+        "horizontal": 42,
+        "vertical": 38,
+        "avatarX": 42,
+        "avatarY": 38,
+        "avatarZoom": 1.82,
+        "focalPoint": "42% 38%",
+        "portraitZoom": 1.4,
+        "portraitX": 42,
+        "portraitY": 38
       },
       "handles": {
         "instagram": {
@@ -11382,18 +11389,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-164.jpg",
+        "url": "https://web.yadelus.ru/uploads/posts/2021-01/1609873808_svetabily_75440975_161080945275160_3803343265460123313_n.jpg",
         "verified": true,
-        "zoom": 1.56,
-        "horizontal": 68.3,
-        "vertical": 0,
-        "avatarX": 69.1,
-        "avatarY": 0.1,
-        "avatarZoom": 1.62,
-        "focalPoint": "68.3% 0%",
-        "portraitZoom": 1.56,
-        "portraitX": 68.3,
-        "portraitY": 0
+        "zoom": 1.3,
+        "horizontal": 55,
+        "vertical": 32,
+        "avatarX": 55,
+        "avatarY": 32,
+        "avatarZoom": 1.69,
+        "focalPoint": "55% 32%",
+        "portraitZoom": 1.3,
+        "portraitX": 55,
+        "portraitY": 32
       },
       "handles": {
         "instagram": {
@@ -11417,18 +11424,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-163.jpg",
+        "url": "https://collegepill.com/wp-content/uploads/2024/01/jasmin-calle-2.jpg",
         "verified": true,
-        "zoom": 1.81,
-        "horizontal": 62.3,
-        "vertical": 0,
-        "avatarX": 61.7,
-        "avatarY": 6.4,
-        "avatarZoom": 2.03,
-        "focalPoint": "62.3% 0%",
-        "portraitZoom": 1.81,
-        "portraitX": 62.3,
-        "portraitY": 0
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 22,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 2.08,
+        "focalPoint": "50% 22%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 22
       },
       "handles": {
         "instagram": {
@@ -11510,18 +11517,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-160.jpg",
+        "url": "https://celebwell.com/wp-content/uploads/sites/2/2022/11/DrayaMichele.png",
         "verified": true,
-        "zoom": 1.86,
-        "horizontal": 57.3,
-        "vertical": 0,
-        "avatarX": 57.4,
-        "avatarY": 0.1,
-        "avatarZoom": 1.95,
-        "focalPoint": "57.3% 0%",
-        "portraitZoom": 1.86,
-        "portraitX": 57.3,
-        "portraitY": 0
+        "zoom": 1.3,
+        "horizontal": 50,
+        "vertical": 30,
+        "avatarX": 50,
+        "avatarY": 30,
+        "avatarZoom": 1.69,
+        "focalPoint": "50% 30%",
+        "portraitZoom": 1.3,
+        "portraitX": 50,
+        "portraitY": 30
       },
       "handles": {
         "instagram": {
@@ -11541,18 +11548,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-159.jpg",
+        "url": "https://cdn.nerdist.com/wp-content/uploads/2024/05/12122624/Frankie-Adams_16A3414.jpg",
         "verified": true,
-        "zoom": 1.0,
-        "horizontal": 0,
-        "vertical": 50.0,
-        "avatarX": 0.0,
-        "avatarY": 4.9,
-        "avatarZoom": 1.34,
-        "focalPoint": "0% 50.0%",
-        "portraitZoom": 1.0,
-        "portraitX": 0,
-        "portraitY": 50.0
+        "zoom": 1.2,
+        "horizontal": 50,
+        "vertical": 28,
+        "avatarX": 50,
+        "avatarY": 28,
+        "avatarZoom": 1.56,
+        "focalPoint": "50% 28%",
+        "portraitZoom": 1.2,
+        "portraitX": 50,
+        "portraitY": 28
       },
       "handles": {
         "instagram": {
@@ -11603,18 +11610,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-157.jpg",
+        "url": "https://images.squarespace-cdn.com/content/v1/55d7485be4b02de5c99c1e61/1490210535226-5OCN0PAXWKWQAXT6QNY0/unnamed-1.jpg?format=2500w",
         "verified": true,
-        "zoom": 1.71,
-        "horizontal": 51.9,
-        "vertical": 35.0,
-        "avatarX": 51.5,
-        "avatarY": 35.4,
-        "avatarZoom": 2.32,
-        "focalPoint": "51.9% 35.0%",
-        "portraitZoom": 1.71,
-        "portraitX": 51.9,
-        "portraitY": 35.0
+        "zoom": 1.7,
+        "horizontal": 52,
+        "vertical": 22,
+        "avatarX": 52,
+        "avatarY": 22,
+        "avatarZoom": 2.21,
+        "focalPoint": "52% 22%",
+        "portraitZoom": 1.7,
+        "portraitX": 52,
+        "portraitY": 22
       },
       "handles": {
         "instagram": {
@@ -11673,18 +11680,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-155.jpg",
+        "url": "https://i0.wp.com/dynastyseries.com/wp-content/2016/07/%40_biancamarie_-%40istaychoosing-modelmodele-00026.jpg?fit=801%2C1200&ssl=1",
         "verified": true,
-        "zoom": 1.38,
-        "horizontal": 29.7,
-        "vertical": 0,
-        "avatarX": 29.3,
-        "avatarY": 0.0,
-        "avatarZoom": 1.46,
-        "focalPoint": "29.7% 0%",
-        "portraitZoom": 1.38,
-        "portraitX": 29.7,
-        "portraitY": 0
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 24,
+        "avatarX": 50,
+        "avatarY": 24,
+        "avatarZoom": 2.08,
+        "focalPoint": "50% 24%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 24
       },
       "handles": {
         "instagram": {
@@ -11816,18 +11823,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-150.jpg",
+        "url": "https://d1xq3kjrcjg64h.cloudfront.net/UploadedFiles/16551/supers/16551_su_1723762072_alexis-conway-15-1723762072.JPG",
         "verified": true,
-        "zoom": 1.26,
-        "horizontal": 34.7,
-        "vertical": 0,
-        "avatarX": 32.2,
-        "avatarY": 0.0,
-        "avatarZoom": 1.28,
-        "focalPoint": "34.7% 0%",
-        "portraitZoom": 1.26,
-        "portraitX": 34.7,
-        "portraitY": 0
+        "zoom": 1.2,
+        "horizontal": 50,
+        "vertical": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 1.56,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.2,
+        "portraitX": 50,
+        "portraitY": 25
       },
       "handles": {
         "instagram": {
@@ -11929,18 +11936,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-146.jpg",
+        "url": "https://www.thecityceleb.com/wp-content/uploads/2025/11/Photo-of-Lord-Giselle-by-G-i-G-i-on-December-07-2022.webp",
         "verified": true,
-        "zoom": 1.87,
-        "horizontal": 42.7,
-        "vertical": 0,
-        "avatarX": 43.2,
-        "avatarY": 7.0,
-        "avatarZoom": 2.02,
-        "focalPoint": "42.7% 0%",
-        "portraitZoom": 1.87,
-        "portraitX": 42.7,
-        "portraitY": 0
+        "zoom": 1.25,
+        "horizontal": 50,
+        "vertical": 30,
+        "avatarX": 50,
+        "avatarY": 30,
+        "avatarZoom": 1.62,
+        "focalPoint": "50% 30%",
+        "portraitZoom": 1.25,
+        "portraitX": 50,
+        "portraitY": 30
       },
       "handles": {
         "instagram": {
@@ -11999,18 +12006,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-144.jpg",
+        "url": "https://cdn.syngency.com/572/models/669673/galleries/2376060/large/21119873.jpg?1748995563",
         "verified": true,
-        "zoom": 1.47,
-        "horizontal": 43.8,
-        "vertical": 28.3,
-        "avatarX": 45.5,
-        "avatarY": 31.9,
-        "avatarZoom": 1.99,
-        "focalPoint": "43.8% 28.3%",
-        "portraitZoom": 1.47,
-        "portraitX": 43.8,
-        "portraitY": 28.3
+        "zoom": 1.7,
+        "horizontal": 50,
+        "vertical": 18,
+        "avatarX": 50,
+        "avatarY": 18,
+        "avatarZoom": 2.21,
+        "focalPoint": "50% 18%",
+        "portraitZoom": 1.7,
+        "portraitX": 50,
+        "portraitY": 18
       },
       "handles": {
         "instagram": {
@@ -12030,18 +12037,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-143.jpg",
+        "url": "https://vhx.imgix.net/untitled26/assets/daf5b8b5-eca8-4310-b8d9-44fb95ba12c7-6f4e823d.jpg?auto=format%2Ccompress&fit=crop&h=720&q=75&w=1280",
         "verified": true,
         "zoom": 1.9,
-        "horizontal": 67.1,
-        "vertical": 0,
-        "avatarX": 64.9,
-        "avatarY": 9.7,
-        "avatarZoom": 2.4,
-        "focalPoint": "67.1% 0%",
+        "horizontal": 28,
+        "vertical": 35,
+        "avatarX": 28,
+        "avatarY": 35,
+        "avatarZoom": 2.47,
+        "focalPoint": "28% 35%",
         "portraitZoom": 1.9,
-        "portraitX": 67.1,
-        "portraitY": 0
+        "portraitX": 28,
+        "portraitY": 35
       },
       "handles": {
         "instagram": {
@@ -12092,18 +12099,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-141.jpg",
+        "url": "https://dynastyseries.com/wp-content/2019/11/Sarah-Mundo-@sarah_mundo-x-Krish-Photos-09029.jpg",
         "verified": true,
-        "zoom": 1.39,
-        "horizontal": 72.3,
-        "vertical": 0,
-        "avatarX": 77.4,
-        "avatarY": 1.2,
-        "avatarZoom": 1.36,
-        "focalPoint": "72.3% 0%",
-        "portraitZoom": 1.39,
-        "portraitX": 72.3,
-        "portraitY": 0
+        "zoom": 1.35,
+        "horizontal": 50,
+        "vertical": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 1.76,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.35,
+        "portraitX": 50,
+        "portraitY": 25
       },
       "handles": {
         "instagram": {
@@ -12123,18 +12130,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-140.jpg",
+        "url": "https://dynastyseries.com/wp-content/2026/02/Queen-Pee-@queenpee-x-Facet-001046.jpg",
         "verified": true,
-        "zoom": 1.36,
-        "horizontal": 65.0,
-        "vertical": 0,
-        "avatarX": 66.7,
-        "avatarY": 2.2,
-        "avatarZoom": 1.68,
-        "focalPoint": "65.0% 0%",
-        "portraitZoom": 1.36,
-        "portraitX": 65.0,
-        "portraitY": 0
+        "zoom": 1.5,
+        "horizontal": 55,
+        "vertical": 28,
+        "avatarX": 55,
+        "avatarY": 28,
+        "avatarZoom": 1.95,
+        "focalPoint": "55% 28%",
+        "portraitZoom": 1.5,
+        "portraitX": 55,
+        "portraitY": 28
       },
       "handles": {
         "instagram": {
@@ -12181,18 +12188,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-138.jpg",
+        "url": "https://www.tinyfacet.com/wp-content/uploads/2017/11/Lisa-Kitana-Red-2.jpg",
         "verified": true,
-        "zoom": 2.27,
-        "horizontal": 45.5,
-        "vertical": 0,
-        "avatarX": 45.3,
-        "avatarY": 1.1,
-        "avatarZoom": 2.27,
-        "focalPoint": "45.5% 0%",
-        "portraitZoom": 2.27,
-        "portraitX": 45.5,
-        "portraitY": 0
+        "zoom": 1.4,
+        "horizontal": 50,
+        "vertical": 28,
+        "avatarX": 50,
+        "avatarY": 28,
+        "avatarZoom": 1.82,
+        "focalPoint": "50% 28%",
+        "portraitZoom": 1.4,
+        "portraitX": 50,
+        "portraitY": 28
       },
       "handles": {
         "instagram": {
@@ -12262,18 +12269,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-135.jpg",
+        "url": "https://dynastyseries.com/wp-content/2016/01/kitty-2020.jpg",
         "verified": true,
-        "zoom": 2.09,
-        "horizontal": 52.5,
-        "vertical": 0,
-        "avatarX": 52.3,
-        "avatarY": 6.9,
-        "avatarZoom": 2.55,
-        "focalPoint": "52.5% 0%",
-        "portraitZoom": 2.09,
-        "portraitX": 52.5,
-        "portraitY": 0
+        "zoom": 1.5,
+        "horizontal": 50,
+        "vertical": 20,
+        "avatarX": 50,
+        "avatarY": 20,
+        "avatarZoom": 1.95,
+        "focalPoint": "50% 20%",
+        "portraitZoom": 1.5,
+        "portraitX": 50,
+        "portraitY": 20
       },
       "handles": {
         "instagram": {
@@ -12293,18 +12300,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-134.jpg",
+        "url": "https://dynastyseries.com/wp-content/2020/08/Sicily-@sicilydabosss-x-Pedro-Rolle-Jr.-000698.jpg",
         "verified": true,
-        "zoom": 3.0,
-        "horizontal": 36.3,
-        "vertical": 0,
-        "avatarX": 35.9,
-        "avatarY": 0.0,
-        "avatarZoom": 3.0,
-        "focalPoint": "36.3% 0%",
-        "portraitZoom": 3.0,
-        "portraitX": 36.3,
-        "portraitY": 0
+        "zoom": 1.35,
+        "horizontal": 50,
+        "vertical": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 1.76,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.35,
+        "portraitX": 50,
+        "portraitY": 25
       },
       "handles": {
         "instagram": {
@@ -12355,18 +12362,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-132.jpg",
+        "url": "https://voyagemia.com/wp-content/uploads/2026/01/c-1766341897964-personal_1766341897027_1766341897027_jestina_smith_img_9008_2.jpeg",
         "verified": true,
-        "zoom": 1.5,
-        "horizontal": 62.3,
-        "vertical": 0,
-        "avatarX": 62.9,
-        "avatarY": 3.4,
-        "avatarZoom": 1.91,
-        "focalPoint": "62.3% 0%",
-        "portraitZoom": 1.5,
-        "portraitX": 62.3,
-        "portraitY": 0
+        "zoom": 1.25,
+        "horizontal": 50,
+        "vertical": 28,
+        "avatarX": 50,
+        "avatarY": 28,
+        "avatarZoom": 1.62,
+        "focalPoint": "50% 28%",
+        "portraitZoom": 1.25,
+        "portraitX": 50,
+        "portraitY": 28
       },
       "handles": {
         "instagram": {
@@ -12510,18 +12517,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-127.jpg",
+        "url": "https://dynastyseries.com/wp-content/2020/11/Veronica-Rodriguez-@teamvrod-011682.jpg",
         "verified": true,
-        "zoom": 1.09,
-        "horizontal": 73.3,
-        "vertical": 0,
-        "avatarX": 76.9,
-        "avatarY": 0.3,
-        "avatarZoom": 1.37,
-        "focalPoint": "73.3% 0%",
-        "portraitZoom": 1.09,
-        "portraitX": 73.3,
-        "portraitY": 0
+        "zoom": 1.6,
+        "horizontal": 52,
+        "vertical": 22,
+        "avatarX": 52,
+        "avatarY": 22,
+        "avatarZoom": 2.08,
+        "focalPoint": "52% 22%",
+        "portraitZoom": 1.6,
+        "portraitX": 52,
+        "portraitY": 22
       },
       "handles": {
         "instagram": {
@@ -12541,18 +12548,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-126.jpg",
+        "url": "https://dynastyseries.com/wp-content/2020/10/Chey-Anderson-@cheyanderson-005392.jpg",
         "verified": true,
-        "zoom": 1.51,
-        "horizontal": 100,
-        "vertical": 0.0,
-        "avatarX": 99.9,
-        "avatarY": 9.1,
-        "avatarZoom": 1.7,
-        "focalPoint": "100% 0.0%",
-        "portraitZoom": 1.51,
-        "portraitX": 100,
-        "portraitY": 0.0
+        "zoom": 1.5,
+        "horizontal": 50,
+        "vertical": 20,
+        "avatarX": 50,
+        "avatarY": 20,
+        "avatarZoom": 1.95,
+        "focalPoint": "50% 20%",
+        "portraitZoom": 1.5,
+        "portraitX": 50,
+        "portraitY": 20
       },
       "handles": {
         "instagram": {
@@ -12608,18 +12615,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-124.jpg",
+        "url": "https://nappyafro.com/wp-content/uploads/2024/09/jasmine.chola-nappyafro-21-1200x1500.jpg",
         "verified": true,
-        "zoom": 2.42,
-        "horizontal": 49.6,
-        "vertical": 0,
-        "avatarX": 49.6,
-        "avatarY": 0.0,
-        "avatarZoom": 2.43,
-        "focalPoint": "49.6% 0%",
-        "portraitZoom": 2.42,
-        "portraitX": 49.6,
-        "portraitY": 0
+        "zoom": 1.1,
+        "horizontal": 50,
+        "vertical": 32,
+        "avatarX": 50,
+        "avatarY": 32,
+        "avatarZoom": 1.43,
+        "focalPoint": "50% 32%",
+        "portraitZoom": 1.1,
+        "portraitX": 50,
+        "portraitY": 32
       },
       "handles": {
         "instagram": {
@@ -12706,18 +12713,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-121.jpg",
+        "url": "https://dynastyseries.com/wp-content/2023/02/Yesenia-Santos-@exoticyeseniaa_8236.jpg",
         "verified": true,
-        "zoom": 3.0,
-        "horizontal": 36.3,
-        "vertical": 0,
-        "avatarX": 35.6,
-        "avatarY": 0.0,
-        "avatarZoom": 3.0,
-        "focalPoint": "36.3% 0%",
-        "portraitZoom": 3.0,
-        "portraitX": 36.3,
-        "portraitY": 0
+        "zoom": 1.7,
+        "horizontal": 62,
+        "vertical": 18,
+        "avatarX": 62,
+        "avatarY": 18,
+        "avatarZoom": 2.21,
+        "focalPoint": "62% 18%",
+        "portraitZoom": 1.7,
+        "portraitX": 62,
+        "portraitY": 18
       },
       "handles": {
         "instagram": {
@@ -12768,18 +12775,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-119.jpg",
+        "url": "https://wizsdailydose.com/wp-content/uploads/2013/10/Ashley-Adore1-Fly-Imagez.thewizsdailydose-682x1024.jpg",
         "verified": true,
-        "zoom": 2.29,
-        "horizontal": 51.0,
-        "vertical": 0,
-        "avatarX": 51.0,
-        "avatarY": 0.0,
-        "avatarZoom": 2.51,
-        "focalPoint": "51.0% 0%",
-        "portraitZoom": 2.29,
-        "portraitX": 51.0,
-        "portraitY": 0
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 20,
+        "avatarX": 50,
+        "avatarY": 20,
+        "avatarZoom": 2.08,
+        "focalPoint": "50% 20%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 20
       },
       "handles": {
         "instagram": {
@@ -12869,18 +12876,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-116.jpg",
+        "url": "https://www.modelhurd.com/picture/7977cb4d4a40468d3a2dd01f89ac50d2.jpg",
         "verified": true,
-        "zoom": 1.5,
-        "horizontal": 24.5,
-        "vertical": 0,
-        "avatarX": 23.3,
-        "avatarY": 0.1,
-        "avatarZoom": 1.92,
-        "focalPoint": "24.5% 0%",
-        "portraitZoom": 1.5,
-        "portraitX": 24.5,
-        "portraitY": 0
+        "zoom": 1.15,
+        "horizontal": 50,
+        "vertical": 30,
+        "avatarX": 50,
+        "avatarY": 30,
+        "avatarZoom": 1.49,
+        "focalPoint": "50% 30%",
+        "portraitZoom": 1.15,
+        "portraitX": 50,
+        "portraitY": 30
       },
       "handles": {
         "instagram": {
@@ -12900,18 +12907,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-115.jpg",
+        "url": "https://d2ljoqkkoec4f6.cloudfront.net/wp-content/uploads/2019/10/05141711/S2.jpg",
         "verified": true,
-        "zoom": 1.18,
-        "horizontal": 42.9,
-        "vertical": 9.2,
-        "avatarX": 46.0,
-        "avatarY": 27.9,
-        "avatarZoom": 1.62,
-        "focalPoint": "42.9% 9.2%",
-        "portraitZoom": 1.18,
-        "portraitX": 42.9,
-        "portraitY": 9.2
+        "zoom": 1.9,
+        "horizontal": 30,
+        "vertical": 34,
+        "avatarX": 30,
+        "avatarY": 34,
+        "avatarZoom": 2.47,
+        "focalPoint": "30% 34%",
+        "portraitZoom": 1.9,
+        "portraitX": 30,
+        "portraitY": 34
       },
       "handles": {
         "instagram": {
@@ -12950,18 +12957,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-113.jpg",
+        "url": "https://wizsdailydose.com/wp-content/uploads/2013/08/Omni4-Show-Girlz-Exclusive-Web-Gem.thewizsdailydose1.jpg",
         "verified": true,
-        "zoom": 1.75,
-        "horizontal": 17.1,
-        "vertical": 0,
-        "avatarX": 15.1,
-        "avatarY": 0.1,
-        "avatarZoom": 1.78,
-        "focalPoint": "17.1% 0%",
-        "portraitZoom": 1.75,
-        "portraitX": 17.1,
-        "portraitY": 0
+        "zoom": 1.8,
+        "horizontal": 76,
+        "vertical": 34,
+        "avatarX": 76,
+        "avatarY": 34,
+        "avatarZoom": 2.34,
+        "focalPoint": "76% 34%",
+        "portraitZoom": 1.8,
+        "portraitX": 76,
+        "portraitY": 34
       },
       "handles": {
         "instagram": {
@@ -12981,18 +12988,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-112.jpg",
+        "url": "https://dynastyseries.com/wp-content/2016/06/angel-kake-comicstrip-mrguerra-dynastyseries-00185.jpg",
         "verified": true,
-        "zoom": 3.0,
-        "horizontal": 48.3,
-        "vertical": 0,
-        "avatarX": 48.2,
-        "avatarY": 0.0,
-        "avatarZoom": 3.0,
-        "focalPoint": "48.3% 0%",
-        "portraitZoom": 3.0,
-        "portraitX": 48.3,
-        "portraitY": 0
+        "zoom": 1.7,
+        "horizontal": 48,
+        "vertical": 22,
+        "avatarX": 48,
+        "avatarY": 22,
+        "avatarZoom": 2.21,
+        "focalPoint": "48% 22%",
+        "portraitZoom": 1.7,
+        "portraitX": 48,
+        "portraitY": 22
       },
       "handles": {
         "instagram": {
@@ -13012,18 +13019,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-111.jpg",
+        "url": "https://dynastyseries.com/wp-content/2017/03/tresurep-00272.jpg",
         "verified": true,
-        "zoom": 2.34,
-        "horizontal": 42.6,
-        "vertical": 0,
-        "avatarX": 42.7,
-        "avatarY": 4.0,
-        "avatarZoom": 2.78,
-        "focalPoint": "42.6% 0%",
-        "portraitZoom": 2.34,
-        "portraitX": 42.6,
-        "portraitY": 0
+        "zoom": 1.4,
+        "horizontal": 56,
+        "vertical": 28,
+        "avatarX": 56,
+        "avatarY": 28,
+        "avatarZoom": 1.82,
+        "focalPoint": "56% 28%",
+        "portraitZoom": 1.4,
+        "portraitX": 56,
+        "portraitY": 28
       },
       "handles": {
         "instagram": {
@@ -13105,18 +13112,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-108.jpg",
+        "url": "https://dynastyseries.com/wp-content/2020/04/Patience-Amor-@patienceamor-Workout-Gear-Alcole-Studios-001672.jpg",
         "verified": true,
-        "zoom": 1.51,
-        "horizontal": 36.0,
-        "vertical": 0,
-        "avatarX": 35.3,
-        "avatarY": 0.1,
-        "avatarZoom": 1.47,
-        "focalPoint": "36.0% 0%",
-        "portraitZoom": 1.51,
-        "portraitX": 36.0,
-        "portraitY": 0
+        "zoom": 1.6,
+        "horizontal": 58,
+        "vertical": 20,
+        "avatarX": 58,
+        "avatarY": 20,
+        "avatarZoom": 2.08,
+        "focalPoint": "58% 20%",
+        "portraitZoom": 1.6,
+        "portraitX": 58,
+        "portraitY": 20
       },
       "handles": {
         "instagram": {
@@ -13136,18 +13143,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-107.jpg",
+        "url": "https://dynastyseries.com/wp-content/2021/05/Analicia-Chaves-@ana_montana-000754.jpg",
         "verified": true,
-        "zoom": 1.35,
-        "horizontal": 27.7,
-        "vertical": 0,
-        "avatarX": 25.5,
-        "avatarY": 3.8,
-        "avatarZoom": 1.31,
-        "focalPoint": "27.7% 0%",
-        "portraitZoom": 1.35,
-        "portraitX": 27.7,
-        "portraitY": 0
+        "zoom": 1.6,
+        "horizontal": 52,
+        "vertical": 26,
+        "avatarX": 52,
+        "avatarY": 26,
+        "avatarZoom": 2.08,
+        "focalPoint": "52% 26%",
+        "portraitZoom": 1.6,
+        "portraitX": 52,
+        "portraitY": 26
       },
       "handles": {
         "instagram": {
@@ -13198,18 +13205,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-105.jpg",
+        "url": "https://dynastyseries.com/wp-content/2019/04/Lorena-@loveeloww-Introducing-Photo-Mark-59877.jpg",
         "verified": true,
-        "zoom": 1.83,
-        "horizontal": 60.8,
-        "vertical": 0,
-        "avatarX": 61.3,
-        "avatarY": 2.6,
-        "avatarZoom": 1.87,
-        "focalPoint": "60.8% 0%",
-        "portraitZoom": 1.83,
-        "portraitX": 60.8,
-        "portraitY": 0
+        "zoom": 1.6,
+        "horizontal": 50,
+        "vertical": 24,
+        "avatarX": 50,
+        "avatarY": 24,
+        "avatarZoom": 2.08,
+        "focalPoint": "50% 24%",
+        "portraitZoom": 1.6,
+        "portraitX": 50,
+        "portraitY": 24
       },
       "handles": {
         "instagram": {
@@ -13229,18 +13236,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-104.jpg",
+        "url": "https://iv1.lisimg.com/image/11991491/740full-carla-howe.jpg",
         "verified": true,
-        "zoom": 1.5,
-        "horizontal": 13.4,
-        "vertical": 0,
-        "avatarX": 11.3,
-        "avatarY": 0.1,
-        "avatarZoom": 1.46,
-        "focalPoint": "13.4% 0%",
-        "portraitZoom": 1.5,
-        "portraitX": 13.4,
-        "portraitY": 0
+        "zoom": 1.35,
+        "horizontal": 50,
+        "vertical": 26,
+        "avatarX": 50,
+        "avatarY": 26,
+        "avatarZoom": 1.76,
+        "focalPoint": "50% 26%",
+        "portraitZoom": 1.35,
+        "portraitX": 50,
+        "portraitY": 26
       },
       "handles": {
         "instagram": {
@@ -13315,18 +13322,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-101.jpg",
+        "url": "https://ilarge.lisimg.com/image/24081082/740full-hannah-fraser.jpg",
         "verified": true,
-        "zoom": 2.04,
-        "horizontal": 47.8,
-        "vertical": 0,
-        "avatarX": 47.8,
-        "avatarY": 5.7,
-        "avatarZoom": 2.8,
-        "focalPoint": "47.8% 0%",
-        "portraitZoom": 2.04,
-        "portraitX": 47.8,
-        "portraitY": 0
+        "zoom": 2.0,
+        "horizontal": 54,
+        "vertical": 36,
+        "avatarX": 54,
+        "avatarY": 36,
+        "avatarZoom": 2.6,
+        "focalPoint": "54% 36%",
+        "portraitZoom": 2.0,
+        "portraitX": 54,
+        "portraitY": 36
       },
       "handles": {
         "instagram": {
@@ -15843,18 +15850,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-20.jpg",
+        "url": "https://www.prfire.co.uk/wp-content/uploads/2025/01/u0yne7dxre2gbroqy4k1f6dp9hvl.jpeg",
         "verified": true,
-        "zoom": 1.39,
-        "horizontal": 41.5,
-        "vertical": 0,
-        "avatarX": 41.1,
-        "avatarY": 5.9,
-        "avatarZoom": 1.45,
-        "focalPoint": "41.5% 0%",
-        "portraitZoom": 1.39,
-        "portraitX": 41.5,
-        "portraitY": 0
+        "zoom": 1.25,
+        "horizontal": 50,
+        "vertical": 28,
+        "avatarX": 50,
+        "avatarY": 28,
+        "avatarZoom": 1.62,
+        "focalPoint": "50% 28%",
+        "portraitZoom": 1.25,
+        "portraitX": 50,
+        "portraitY": 28
       },
       "handles": {
         "instagram": {
@@ -15936,18 +15943,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-17.jpg",
+        "url": "https://wizsdailydose.com/wp-content/uploads/2018/05/15271631698671820903276023822197.jpeg",
         "verified": true,
-        "zoom": 1.93,
-        "horizontal": 48.9,
-        "vertical": 0,
-        "avatarX": 48.9,
-        "avatarY": 0.0,
-        "avatarZoom": 2.62,
-        "focalPoint": "48.9% 0%",
-        "portraitZoom": 1.93,
-        "portraitX": 48.9,
-        "portraitY": 0
+        "zoom": 1.8,
+        "horizontal": 48,
+        "vertical": 26,
+        "avatarX": 48,
+        "avatarY": 26,
+        "avatarZoom": 2.34,
+        "focalPoint": "48% 26%",
+        "portraitZoom": 1.8,
+        "portraitX": 48,
+        "portraitY": 26
       },
       "handles": {
         "instagram": {
@@ -15998,18 +16005,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-15.jpg",
+        "url": "https://dfocupmdlnlkc.cloudfront.net/original/54a4af97-46a0-482f-862a-e2dfc3f54cd8_1500x3000q75_jpg.webp",
         "verified": true,
-        "zoom": 1.56,
-        "horizontal": 35.5,
-        "vertical": 0,
-        "avatarX": 34.7,
-        "avatarY": 4.0,
-        "avatarZoom": 1.61,
-        "focalPoint": "35.5% 0%",
-        "portraitZoom": 1.56,
-        "portraitX": 35.5,
-        "portraitY": 0
+        "zoom": 1.3,
+        "horizontal": 50,
+        "vertical": 22,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.69,
+        "focalPoint": "50% 22%",
+        "portraitZoom": 1.3,
+        "portraitX": 50,
+        "portraitY": 22
       },
       "handles": {
         "instagram": {
@@ -16029,18 +16036,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-14.jpg",
+        "url": "https://pub-d1767b924c1540b4ae0c70a57adb5aa7.r2.dev/influencers/1773538860972_f9481a99-c1f6-48b0-83b7-1ede7c1b946c.jpg",
         "verified": true,
-        "zoom": 2.7,
-        "horizontal": 48.9,
-        "vertical": 0,
-        "avatarX": 48.8,
-        "avatarY": 0.0,
-        "avatarZoom": 3.0,
-        "focalPoint": "48.9% 0%",
-        "portraitZoom": 2.7,
-        "portraitX": 48.9,
-        "portraitY": 0
+        "zoom": 1.1,
+        "horizontal": 50,
+        "vertical": 35,
+        "avatarX": 50,
+        "avatarY": 35,
+        "avatarZoom": 1.43,
+        "focalPoint": "50% 35%",
+        "portraitZoom": 1.1,
+        "portraitX": 50,
+        "portraitY": 35
       },
       "handles": {
         "instagram": {
@@ -16060,18 +16067,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-13.jpg",
+        "url": "https://www.lovebscott.com/wp-content/uploads/2022/02/00183093.jpg",
         "verified": true,
-        "zoom": 3.0,
-        "horizontal": 49.7,
-        "vertical": 16.7,
-        "avatarX": 49.6,
-        "avatarY": 18.0,
-        "avatarZoom": 3.0,
-        "focalPoint": "49.7% 16.7%",
-        "portraitZoom": 3.0,
-        "portraitX": 49.7,
-        "portraitY": 16.7
+        "zoom": 1.9,
+        "horizontal": 75,
+        "vertical": 35,
+        "avatarX": 75,
+        "avatarY": 35,
+        "avatarZoom": 2.47,
+        "focalPoint": "75% 35%",
+        "portraitZoom": 1.9,
+        "portraitX": 75,
+        "portraitY": 35
       },
       "handles": {
         "instagram": {
@@ -16091,18 +16098,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-12.jpg",
+        "url": "https://cdn.boldjourney.com/wp-content/uploads/2023/09/c-PersonalJackiePipkins__IMG3111_1693939109221.jpg",
         "verified": true,
-        "zoom": 1.69,
-        "horizontal": 56.5,
-        "vertical": 2.5,
-        "avatarX": 55.0,
-        "avatarY": 11.3,
-        "avatarZoom": 2.15,
-        "focalPoint": "56.5% 2.5%",
-        "portraitZoom": 1.69,
-        "portraitX": 56.5,
-        "portraitY": 2.5
+        "zoom": 2.2,
+        "horizontal": 36,
+        "vertical": 34,
+        "avatarX": 36,
+        "avatarY": 34,
+        "avatarZoom": 2.86,
+        "focalPoint": "36% 34%",
+        "portraitZoom": 2.2,
+        "portraitX": 36,
+        "portraitY": 34
       },
       "handles": {
         "instagram": {
@@ -16441,18 +16448,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-1.jpg",
+        "url": "https://dynastyseries.com/wp-content/2022/07/Mya-Bliss-@mya_bliss-x-J.-Alex-Photos-@j_alexpromo-566008.jpg",
         "verified": true,
-        "zoom": 1.78,
-        "horizontal": 67.8,
-        "vertical": 0,
-        "avatarX": 69.8,
-        "avatarY": 0.1,
-        "avatarZoom": 1.65,
-        "focalPoint": "67.8% 0%",
-        "portraitZoom": 1.78,
-        "portraitX": 67.8,
-        "portraitY": 0
+        "zoom": 1.7,
+        "horizontal": 50,
+        "vertical": 24,
+        "avatarX": 50,
+        "avatarY": 24,
+        "avatarZoom": 2.21,
+        "focalPoint": "50% 24%",
+        "portraitZoom": 1.7,
+        "portraitX": 50,
+        "portraitY": 24
       },
       "handles": {
         "instagram": {
@@ -19948,18 +19955,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-2183.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Gina_Lynn_at_Exxxotica_New_Jersey_2010_cropped.jpg",
         "verified": true,
-        "zoom": 1.07,
-        "horizontal": 100,
-        "vertical": 0,
-        "avatarX": 99.3,
-        "avatarY": 19.6,
-        "avatarZoom": 1.12,
-        "focalPoint": "100% 0%",
-        "portraitZoom": 1.07,
-        "portraitX": 100,
-        "portraitY": 0
+        "zoom": 1.3,
+        "horizontal": 50,
+        "vertical": 22,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.69,
+        "focalPoint": "50% 22%",
+        "portraitZoom": 1.3,
+        "portraitX": 50,
+        "portraitY": 22
       },
       "handles": {},
       "addedAt": "2026-12-22",
@@ -19974,18 +19981,18 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-2184.jpg",
+        "url": "https://img.allthebabes.com/profiles/hiromi-oshima/12-full.webp",
         "verified": true,
-        "zoom": 1.0,
-        "horizontal": 50.0,
-        "vertical": 65.8,
-        "avatarX": 1.4,
-        "avatarY": 46.7,
-        "avatarZoom": 1.16,
-        "focalPoint": "50.0% 65.8%",
-        "portraitZoom": 1.0,
-        "portraitX": 50.0,
-        "portraitY": 65.8
+        "zoom": 1.25,
+        "horizontal": 50,
+        "vertical": 25,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 1.62,
+        "focalPoint": "50% 25%",
+        "portraitZoom": 1.25,
+        "portraitX": 50,
+        "portraitY": 25
       },
       "handles": {
         "instagram": {
@@ -20571,11 +20578,18 @@
       "claimed": false,
       "primaryCategory": "Latin",
       "photo": {
-        "url": null,
-        "verified": false,
-        "zoom": 1,
+        "url": "https://c.wallhere.com/photos/89/16/Sairita_Pelaez_Saira_Pelaez_Paul_Egas_Scarino_model_women_long_hair_camera_torn_jeans-1149842.jpg!s1",
+        "verified": true,
+        "zoom": 2.0,
         "horizontal": 50,
-        "vertical": 20
+        "vertical": 18,
+        "focalPoint": "50% 18%",
+        "portraitZoom": 2.0,
+        "portraitX": 50,
+        "portraitY": 18,
+        "avatarX": 50,
+        "avatarY": 18,
+        "avatarZoom": 2.6
       },
       "handles": {},
       "addedAt": "2026-12-22",
@@ -24434,18 +24448,18 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-2338.jpg",
+        "url": "https://bollysuperstar.com/wp-content/uploads/2021/10/Sabrina-Bajwa.jpg",
         "verified": true,
-        "zoom": 1.0,
-        "horizontal": 32.4,
-        "vertical": 50.0,
-        "avatarX": 2.6,
-        "avatarY": 15.1,
-        "avatarZoom": 1.1,
-        "focalPoint": "32.4% 50.0%",
-        "portraitZoom": 1.0,
-        "portraitX": 32.4,
-        "portraitY": 50.0
+        "zoom": 1.8,
+        "horizontal": 62,
+        "vertical": 45,
+        "avatarX": 62,
+        "avatarY": 45,
+        "avatarZoom": 2.34,
+        "focalPoint": "62% 45%",
+        "portraitZoom": 1.8,
+        "portraitX": 62,
+        "portraitY": 45
       },
       "handles": {
         "instagram": {
@@ -25057,18 +25071,18 @@
       "claimed": false,
       "primaryCategory": "Hindi",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-2357.jpg",
+        "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/793125224863143.68128b7d119e0.jpg",
         "verified": true,
-        "zoom": 1.19,
-        "horizontal": 8.9,
-        "vertical": 0,
-        "avatarX": 0.0,
-        "avatarY": 2.1,
-        "avatarZoom": 1.15,
-        "focalPoint": "8.9% 0%",
-        "portraitZoom": 1.19,
-        "portraitX": 8.9,
-        "portraitY": 0
+        "zoom": 1.25,
+        "horizontal": 50,
+        "vertical": 22,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.62,
+        "focalPoint": "50% 22%",
+        "portraitZoom": 1.25,
+        "portraitX": 50,
+        "portraitY": 22
       },
       "handles": {
         "instagram": {
@@ -27362,18 +27376,18 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-2432.jpg",
+        "url": "https://www.nyfa.edu/wp-content/uploads/2022/11/Photo-by-Derec-Ethan-1024x1024.jpg",
         "verified": true,
-        "zoom": 1.0,
-        "horizontal": 5.7,
-        "vertical": 50.0,
-        "avatarX": 3.1,
-        "avatarY": 100.0,
-        "avatarZoom": 1.31,
-        "focalPoint": "5.7% 50.0%",
-        "portraitZoom": 1.0,
-        "portraitX": 5.7,
-        "portraitY": 50.0
+        "zoom": 1.3,
+        "horizontal": 55,
+        "vertical": 30,
+        "avatarX": 55,
+        "avatarY": 30,
+        "avatarZoom": 1.69,
+        "focalPoint": "55% 30%",
+        "portraitZoom": 1.3,
+        "portraitX": 55,
+        "portraitY": 30
       },
       "handles": {
         "instagram": {
@@ -27425,18 +27439,18 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://vimods.app/vimods/models/mod-2434.jpg",
+        "url": "https://celebcenter.net/wp-content/uploads/2022/09/Pranjal-Dahiya-Model.jpg",
         "verified": true,
-        "zoom": 1.09,
-        "horizontal": 0,
-        "vertical": 0,
-        "avatarX": 2.6,
-        "avatarY": 22.6,
-        "avatarZoom": 1.1,
-        "focalPoint": "0% 0%",
-        "portraitZoom": 1.09,
-        "portraitX": 0,
-        "portraitY": 0
+        "zoom": 1.25,
+        "horizontal": 50,
+        "vertical": 28,
+        "avatarX": 50,
+        "avatarY": 28,
+        "avatarZoom": 1.62,
+        "focalPoint": "50% 28%",
+        "portraitZoom": 1.25,
+        "portraitX": 50,
+        "portraitY": 28
       },
       "handles": {
         "instagram": {

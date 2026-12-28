@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.27-viral-44-x-swap-16",
-  "updatedAt": "2026-12-28T03:02:22Z",
+  "version": "2026.12.27-photo-fix-batch21-24",
+  "updatedAt": "2026-12-28T03:04:00Z",
   "counts": {
     "videos": 707,
     "models": 885,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1327228,
-      "sha256": "4cc0bebe0a2f9a201193709c844bb764de047a5dbc5d325ea7c12971b68e00f5"
+      "bytes": 1330071,
+      "sha256": "0e120ed9311d18430fd6447800fca5119750f44a935fb557e3e2dbdf984fbaa3"
     },
     "viral.json": {
       "bytes": 23827,
