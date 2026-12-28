@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.27-photo-fix-batch11-15",
-  "updatedAt": "2026-12-28T02:53:00Z",
+  "version": "2026.12.27-photo-fix-batch16-20",
+  "updatedAt": "2026-12-28T02:58:00Z",
   "counts": {
     "videos": 707,
     "models": 885,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1319859,
-      "sha256": "8c9a072cc213279eac4900432f51fd4ed54ea2a138b5d8c4006bfe858498e823"
+      "bytes": 1327228,
+      "sha256": "4cc0bebe0a2f9a201193709c844bb764de047a5dbc5d325ea7c12971b68e00f5"
     },
     "viral.json": {
       "bytes": 24265,
