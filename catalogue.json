@@ -30201,6 +30201,39 @@
       },
       "addedAt": "2026-12-28",
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-rocio-sanchez-del-rio",
+      "slug": "rocio-sanchez-del-rio",
+      "name": "Rocío Sánchez del Río",
+      "initials": "RS",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Latin",
+      "photo": {
+        "url": "https://www.desdelacuna.net/wp-content/uploads/2024/06/Rocio-Sanchez-de-La-Isla.webp",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 47,
+        "vertical": 30,
+        "focalPoint": "47% 30%",
+        "portraitZoom": 1,
+        "portraitX": 47,
+        "portraitY": 30,
+        "portraitLocked": true,
+        "avatarX": 47,
+        "avatarY": 32,
+        "avatarZoom": 1.4,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "rociosanzdelrio",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
     }
   ],
   "videos": [
@@ -53300,6 +53333,35 @@
       "cast": [
         {
           "modelId": "mod-naomika-saran",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-anuel-aa-marc-anthony",
+      "slug": "anuel-aa-marc-anthony",
+      "title": "MARC ANTHONY",
+      "youtubeId": "dNPkIUj1NDE",
+      "category": "Latin",
+      "artistIds": [
+        "art-2"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-18",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/dNPkIUj1NDE/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-rocio-sanchez-del-rio",
           "role": "Lead",
           "label": "Confirmed"
         }

@@ -1,17 +1,17 @@
 {
-  "version": "2026.12.28-manni-l-perez-photo",
-  "updatedAt": "2026-12-28T19:26:58Z",
+  "version": "2026.12.28-anuel-aa-marc-anthony-rocio-sanchez-del-rio",
+  "updatedAt": "2026-12-28T20:34:18Z",
   "counts": {
-    "videos": 712,
-    "models": 890,
+    "videos": 713,
+    "models": 891,
     "artists": 365,
     "viral": 38,
     "requested": 2
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1338349,
-      "sha256": "9ab2d8105a55f3a113f3eb05b6ce0ca7959933d5e840c9fc280e2961b278bbf4"
+      "bytes": 1339980,
+      "sha256": "03fcad7af4468d9ac742be9228c11405c389888c080b93c755ac5dcad74023ed"
     },
     "viral.json": {
       "bytes": 20602,
