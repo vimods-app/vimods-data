@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.28-supplied-batch-cardi-myke",
-  "generatedAt": "2026-12-28T21:25:00Z",
+  "version": "2026.12.28-youtube-feed-batch-2",
+  "generatedAt": "2026-12-28T21:35:00Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -2700,6 +2700,20 @@
       "id": "art-fridayy",
       "slug": "fridayy",
       "name": "Fridayy",
+      "primaryCategory": "Hip-Hop & R&B",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-johnny-gill",
+      "slug": "johnny-gill",
+      "name": "Johnny Gill",
+      "primaryCategory": "Hip-Hop & R&B",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-babychiefdoit",
+      "slug": "babychiefdoit",
+      "name": "BabyChiefDoIt",
       "primaryCategory": "Hip-Hop & R&B",
       "addedAt": "2026-12-28"
     }
@@ -31074,6 +31088,105 @@
       },
       "addedAt": "2026-12-28",
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-ashley-imani",
+      "slug": "ashley-imani",
+      "name": "Ashley Imani",
+      "initials": "AI",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://dhzzjw9apjog1.cloudfront.net/fit-in/1080x1080/28681_25e0d9f7-bfb8-4697-a184-fc53540be05b",
+        "verified": true,
+        "zoom": 2.2,
+        "horizontal": 55,
+        "vertical": 47,
+        "focalPoint": "55% 47%",
+        "portraitZoom": 2.2,
+        "portraitX": 55,
+        "portraitY": 47,
+        "portraitLocked": true,
+        "avatarX": 55,
+        "avatarY": 47,
+        "avatarZoom": 2.6,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "ashleyimani",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-victoria-estrada",
+      "slug": "victoria-estrada",
+      "name": "Victoria Estrada",
+      "initials": "VE",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://media.localemagazine.com/wp-content/uploads/2023/07/Credit-vchampayne-roller-skate-venice-3-768x1290.png",
+        "verified": true,
+        "zoom": 1.8,
+        "horizontal": 52,
+        "vertical": 22,
+        "focalPoint": "52% 22%",
+        "portraitZoom": 1.8,
+        "portraitX": 52,
+        "portraitY": 22,
+        "portraitLocked": true,
+        "avatarX": 52,
+        "avatarY": 22,
+        "avatarZoom": 2.2,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "vchampayne",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-amberr-tyson",
+      "slug": "amberr-tyson",
+      "name": "Amberr Tyson",
+      "initials": "AT",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://streameruniversity.com/assets/the-students/07_17_26_SU_AMBERRTYSON_S2-1280.webp",
+        "verified": true,
+        "zoom": 1.1,
+        "horizontal": 50,
+        "vertical": 35,
+        "focalPoint": "50% 35%",
+        "portraitZoom": 1.1,
+        "portraitX": 50,
+        "portraitY": 35,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 35,
+        "avatarZoom": 1.4,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "amberr.tyson",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
     }
   ],
   "videos": [
@@ -54870,6 +54983,75 @@
           "modelId": "mod-amanda-diaz",
           "role": "Lead",
           "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-johnny-gill-a-dance-a-kiss",
+      "slug": "johnny-gill-a-dance-a-kiss",
+      "title": "A Dance, A Kiss",
+      "youtubeId": "rjEezbeTsxA",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-johnny-gill"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-11-04",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/rjEezbeTsxA/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-ashley-imani",
+          "role": "Featured",
+          "label": "Confirmed",
+          "sourceUrl": "https://www.instagram.com/reel/DfaIoDBzCpX/",
+          "sourceName": "Ashley Imani"
+        },
+        {
+          "modelId": "mod-victoria-estrada",
+          "role": "Skater",
+          "label": "Confirmed",
+          "sourceUrl": "https://www.instagram.com/p/Dfkr-6jkp6S/",
+          "sourceName": "Victoria Estrada"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-babychiefdoit-ghetto-love-story",
+      "slug": "babychiefdoit-ghetto-love-story",
+      "title": "Ghetto Love Story",
+      "youtubeId": "PxyCAEjVaz4",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-babychiefdoit"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-27",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/PxyCAEjVaz4/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-amberr-tyson",
+          "role": "Lead",
+          "label": "Confirmed",
+          "sourceUrl": "https://www.instagram.com/p/Dhdm14pEsls/",
+          "sourceName": "Director Creed"
         }
       ],
       "isThrowback": false

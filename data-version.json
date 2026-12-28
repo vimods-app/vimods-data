@@ -1,21 +1,21 @@
 {
-  "version": "2026.12.28-supplied-batch-cardi-myke",
-  "updatedAt": "2026-12-28T21:25:00Z",
+  "version": "2026.12.28-youtube-feed-batch-2",
+  "updatedAt": "2026-12-28T21:35:00Z",
   "counts": {
-    "videos": 735,
-    "models": 912,
-    "artists": 386,
+    "videos": 737,
+    "models": 915,
+    "artists": 388,
     "viral": 38,
     "requested": 2
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1379506,
-      "sha256": "11ae6a6ebf3e810ae878e8b3635352c61aa11e15d383b8529285bd6dac8bcd81"
+      "bytes": 1384526,
+      "sha256": "0929c99f20d6a64b634efd87320ce582437e4380ae110c41adbfbe48a3fd9d8d"
     },
     "viral.json": {
-      "bytes": 20602,
-      "sha256": "b89e333f5acb628334b4293332f642653e1058871275044e26218084e326875f"
+      "bytes": 18903,
+      "sha256": "a04a6d3aaad6399ccfc7b6584839469032022037c856ad95507c1408e95f4708"
     },
     "requested.json": {
       "bytes": 578,
