@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-viral-39-lady-tassha-direct-x",
-  "updatedAt": "2026-12-28T22:25:00Z",
+  "version": "2026.12.28-viral-39-direct-url-all",
+  "updatedAt": "2026-12-28T22:40:00Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 21804,
-      "sha256": "db4ed1bebe24d04a83aebc6a184b0f096f0ce54c56527b3c0c2f5bbf5963080b"
+      "bytes": 38066,
+      "sha256": "a67ccd82c4e670824cf35c167481b8067e4e184164cce553a6404587cf073b36"
     },
     "requested.json": {
       "bytes": 578,
