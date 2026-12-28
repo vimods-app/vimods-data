@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.27-viral-34-x-only",
-  "updatedAt": "2026-12-28T03:36:20Z",
+  "version": "2026.12.27-viral-34-lady-tassha-x-rename",
+  "updatedAt": "2026-12-28T03:41:52Z",
   "counts": {
     "videos": 707,
     "models": 885,
@@ -14,8 +14,8 @@
       "sha256": "0e120ed9311d18430fd6447800fca5119750f44a935fb557e3e2dbdf984fbaa3"
     },
     "viral.json": {
-      "bytes": 18362,
-      "sha256": "0b4acb7511de40596c4ecf0e986df41aea80857b8d9adefa249823f75ad3d920"
+      "bytes": 18365,
+      "sha256": "765ec074e1839dac6b57a1ce93e1958a4a2a88b6f9e36568e9b726d496e895ac"
     },
     "requested.json": {
       "bytes": 578,
