@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.27-viral-41-ig-swap-13",
-  "updatedAt": "2026-12-28T02:13:46Z",
+  "version": "2026.12.27-viral-42-julie-j-swan-ig",
+  "updatedAt": "2026-12-28T02:17:32Z",
   "counts": {
     "videos": 707,
     "models": 885,
     "artists": 362,
-    "viral": 41,
+    "viral": 42,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "6a8a2fb1e42927cc46bf970f986f799c17af08b928fe51eb24491e138671c3df"
     },
     "viral.json": {
-      "bytes": 22091,
-      "sha256": "57db8324b97cf8d0f18eb859e1f284a0d5d7f635a1c18535b16ebb1af9d6679f"
+      "bytes": 22782,
+      "sha256": "d502b563ffe108b0d91239b5be8d47c52f5f40e56d398bc07a9beb5053ead170"
     },
     "requested.json": {
       "bytes": 578,
