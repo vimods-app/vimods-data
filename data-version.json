@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.27-viral-47-lady-tassha-ig",
-  "updatedAt": "2026-12-28T03:31:30Z",
+  "version": "2026.12.27-viral-34-x-only",
+  "updatedAt": "2026-12-28T03:36:20Z",
   "counts": {
     "videos": 707,
     "models": 885,
     "artists": 362,
-    "viral": 47,
+    "viral": 34,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "0e120ed9311d18430fd6447800fca5119750f44a935fb557e3e2dbdf984fbaa3"
     },
     "viral.json": {
-      "bytes": 26000,
-      "sha256": "8d08fb98752f39fe175a2b0fa49ac18a411ba53d4c946ae062b265c4c6df7723"
+      "bytes": 18362,
+      "sha256": "0b4acb7511de40596c4ecf0e986df41aea80857b8d9adefa249823f75ad3d920"
     },
     "requested.json": {
       "bytes": 578,
