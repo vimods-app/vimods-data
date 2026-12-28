@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.27-viral-37-daniel-tajay-ig",
+  "version": "2026.12.27-viral-38-adjm-01-ig",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -605,6 +605,22 @@
         }
       ],
       "note": "Marzan supplied Instagram share. Real public creator, no AI content, non explicit thumbnail checked, embed page live."
+    },
+    {
+      "id": "ig-DhIySzuRN86",
+      "title": "adjm_01",
+      "event": "Viral on Instagram",
+      "category": "Reality",
+      "sourceUrl": "https://www.instagram.com/reel/DhIySzuRN86/",
+      "platform": "Instagram",
+      "instagramUrl": "https://www.instagram.com/reel/DhIySzuRN86/",
+      "cast": [
+        {
+          "name": "adjm_01",
+          "instagram": null
+        }
+      ],
+      "note": "Marzan handle exception, credit adjm_01. Real girl checked, non explicit, no AI signs."
     }
   ]
 }
