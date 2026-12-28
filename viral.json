@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.27-viral-38-anissamrni-ig",
+  "version": "2026.12.27-viral-39-kirstentoosweet-ig",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -621,6 +621,22 @@
         }
       ],
       "note": "Marzan direction credit anissamrni. Embed original, embed page live 200. Instagram metadata unavailable, non explicit and no AI status rest on Marzan supplied clip."
+    },
+    {
+      "id": "ig-DeCtrU9K4W4",
+      "title": "Kirstentoosweet",
+      "event": "Viral on Instagram",
+      "category": "Reality",
+      "sourceUrl": "https://www.instagram.com/p/DeCtrU9K4W4/",
+      "platform": "Instagram",
+      "instagramUrl": "https://www.instagram.com/p/DeCtrU9K4W4/",
+      "cast": [
+        {
+          "name": "Kirstentoosweet",
+          "instagram": null
+        }
+      ],
+      "note": "Marzan direction credit Kirstentoosweet, second clip allowed. Embed original. Instagram metadata unavailable through available read route, playable non explicit and no AI status rest on Marzan supplied clip."
     }
   ]
 }
