@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.28-rap-hiphop-rnb-last-month-batch-2",
-  "generatedAt": "2026-12-28T20:58:04Z",
+  "version": "2026.12.28-supplied-batch-cardi-myke",
+  "generatedAt": "2026-12-28T21:25:00Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -31008,6 +31008,72 @@
       },
       "addedAt": "2026-12-28",
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-kash-doll",
+      "slug": "kash-doll",
+      "name": "Kash Doll",
+      "initials": "KD",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://i0.wp.com/allhiphop.com/wp-content/uploads/2024/03/kash-doll.jpg?fit=1200%2C800&ssl=1",
+        "verified": true,
+        "zoom": 1.2,
+        "horizontal": 62,
+        "vertical": 28,
+        "focalPoint": "62% 28%",
+        "portraitZoom": 1.2,
+        "portraitX": 62,
+        "portraitY": 28,
+        "portraitLocked": true,
+        "avatarX": 62,
+        "avatarY": 25,
+        "avatarZoom": 1.6,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "kashdoll",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-amanda-diaz",
+      "slug": "amanda-diaz",
+      "name": "Amanda Diaz",
+      "initials": "AD",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Latin",
+      "photo": {
+        "url": "https://iv1.lisimg.com/image/27745943/740full-amanda-diaz.jpg",
+        "verified": true,
+        "zoom": 1.4,
+        "horizontal": 57,
+        "vertical": 32,
+        "focalPoint": "57% 32%",
+        "portraitZoom": 1.4,
+        "portraitX": 57,
+        "portraitY": 32,
+        "portraitLocked": true,
+        "avatarX": 57,
+        "avatarY": 30,
+        "avatarZoom": 1.6,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "amandadiaz",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
     }
   ],
   "videos": [
@@ -54745,6 +54811,64 @@
         {
           "modelId": "mod-alyssa-amazan",
           "role": "Dancer",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-cardi-b-ah-ha",
+      "slug": "cardi-b-ah-ha",
+      "title": "AH HA",
+      "youtubeId": "I-5e_J3LWS8",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-118"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-08-28",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/I-5e_J3LWS8/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-kash-doll",
+          "role": "Featured",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-myke-towers-te-imagino",
+      "slug": "myke-towers-te-imagino",
+      "title": "TE IMAGINO",
+      "youtubeId": "5j8fIDh1V0A",
+      "category": "Latin",
+      "artistIds": [
+        "art-209"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-10-21",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/5j8fIDh1V0A/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-amanda-diaz",
+          "role": "Lead",
           "label": "Confirmed"
         }
       ],
