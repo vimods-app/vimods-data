@@ -1,21 +1,21 @@
 {
-  "version": "2026.12.27-viral-ig-35",
-  "updatedAt": "2026-12-27T19:22:00Z",
+  "version": "2026.12.27-viral-34-rosa-removed",
+  "updatedAt": "2026-12-28T00:15:01Z",
   "counts": {
     "videos": 707,
     "models": 885,
     "artists": 362,
-    "viral": 35,
+    "viral": 34,
     "requested": 2
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1305050,
-      "sha256": "7ab44ac05cd6ccb857a48beb145e4275d02c0a53bb7ac71ad8f305ccd613624a"
+      "bytes": 1305341,
+      "sha256": "6a8a2fb1e42927cc46bf970f986f799c17af08b928fe51eb24491e138671c3df"
     },
     "viral.json": {
-      "bytes": 7821,
-      "sha256": "a6a066e53489eb9de884760d1eee867c357a7b0fc5852eff63e84534f0de73f8"
+      "bytes": 16515,
+      "sha256": "843b5849dd79af774035224e54014d01345bef8444c9abe9d2bea6e1b9371d03"
     },
     "requested.json": {
       "bytes": 578,
