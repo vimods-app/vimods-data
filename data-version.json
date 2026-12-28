@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.27-viral-41-diana-lapo-ig",
-  "updatedAt": "2026-12-28T02:09:11Z",
+  "version": "2026.12.27-viral-41-ig-swap-13",
+  "updatedAt": "2026-12-28T02:13:46Z",
   "counts": {
     "videos": 707,
     "models": 885,
@@ -14,8 +14,8 @@
       "sha256": "6a8a2fb1e42927cc46bf970f986f799c17af08b928fe51eb24491e138671c3df"
     },
     "viral.json": {
-      "bytes": 20617,
-      "sha256": "45388a0a3b8f1cd8920360eb2701683ce4f50ebd35ef4b26d6f47709a592c708"
+      "bytes": 22091,
+      "sha256": "57db8324b97cf8d0f18eb859e1f284a0d5d7f635a1c18535b16ebb1af9d6679f"
     },
     "requested.json": {
       "bytes": 578,
