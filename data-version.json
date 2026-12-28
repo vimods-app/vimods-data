@@ -1,17 +1,17 @@
 {
-  "version": "2026.12.28-last-month-nov28-dec28-batch-18",
-  "updatedAt": "2026-12-28T20:45:00Z",
+  "version": "2026.12.28-rap-hiphop-rnb-last-month-batch-2",
+  "updatedAt": "2026-12-28T20:58:04Z",
   "counts": {
-    "videos": 731,
-    "models": 908,
-    "artists": 384,
+    "videos": 733,
+    "models": 910,
+    "artists": 386,
     "viral": 38,
     "requested": 2
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1372731,
-      "sha256": "91e485082160122fea37c9e13e607896f3a1276dd39aba9e9572d51f63dbfb21"
+      "bytes": 1376363,
+      "sha256": "a9621d6d967b57ddbe939e544ae8c1efb65e46dc31dd4c4d565606bf67bf1cdb"
     },
     "viral.json": {
       "bytes": 20602,

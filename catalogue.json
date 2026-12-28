@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.28-last-month-nov28-dec28-batch-18",
-  "generatedAt": "2026-12-28T20:45:00Z",
+  "version": "2026.12.28-rap-hiphop-rnb-last-month-batch-2",
+  "generatedAt": "2026-12-28T20:58:04Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -2687,6 +2687,20 @@
       "slug": "neha-karode",
       "name": "Neha Karode",
       "primaryCategory": "Hindi",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-lekan",
+      "slug": "lekan",
+      "name": "Lekan",
+      "primaryCategory": "Hip-Hop & R&B",
+      "addedAt": "2026-12-28"
+    },
+    {
+      "id": "art-fridayy",
+      "slug": "fridayy",
+      "name": "Fridayy",
+      "primaryCategory": "Hip-Hop & R&B",
       "addedAt": "2026-12-28"
     }
   ],
@@ -30928,6 +30942,72 @@
       },
       "addedAt": "2026-12-28",
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-jordyn-simone",
+      "slug": "jordyn-simone",
+      "name": "Jordyn Simone",
+      "initials": "JS",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://assets-global.website-files.com/600764b039279f159ae570ef/631a1f62ae5e0af4250d0b29_Jordyn%20Simone%20Hideaway%20The%20Voice%20Sheesh%20Media.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 55,
+        "vertical": 35,
+        "focalPoint": "55% 35%",
+        "portraitZoom": 1,
+        "portraitX": 55,
+        "portraitY": 35,
+        "portraitLocked": true,
+        "avatarX": 57,
+        "avatarY": 28,
+        "avatarZoom": 1.4,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "jordynsimone",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "mod-alyssa-amazan",
+      "slug": "alyssa-amazan",
+      "name": "Alyssa Amazan",
+      "initials": "AA",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://cdn.syngency.com/1305/models/1486232/galleries/2472411/large/21866213.jpg?1762815127",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 35,
+        "focalPoint": "50% 35%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 35,
+        "portraitLocked": true,
+        "avatarX": 50,
+        "avatarY": 25,
+        "avatarZoom": 1.4,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "alyssaamazan",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
     }
   ],
   "videos": [
@@ -54607,6 +54687,64 @@
         {
           "modelId": "mod-bhumi-pednekar",
           "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-lekan-stay-dont-go-far",
+      "slug": "lekan-stay-dont-go-far",
+      "title": "Stay (Don't Go Far)",
+      "youtubeId": "6Yg7ahLCXb0",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-lekan"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-04",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/6Yg7ahLCXb0/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-jordyn-simone",
+          "role": "Lead",
+          "label": "Confirmed"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-fridayy-can-you-stay",
+      "slug": "fridayy-can-you-stay",
+      "title": "Can You Stay",
+      "youtubeId": "kmPLYLMaD34",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-fridayy"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-12-04",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/kmPLYLMaD34/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-alyssa-amazan",
+          "role": "Dancer",
           "label": "Confirmed"
         }
       ],
