@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.27-hybrid",
+  "version": "2026.12.27-viral-36-nora-b-kirsten-ig",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -557,6 +557,38 @@
         }
       ],
       "note": "Marzan approved Instagram own page. Real public creator, no AI content."
+    },
+    {
+      "id": "ig-DfiRBJ-vUv_",
+      "title": "Nora B",
+      "event": "Viral on Instagram",
+      "category": "Reality",
+      "sourceUrl": "https://www.instagram.com/reel/DfiRBJ-vUv_/",
+      "platform": "Instagram",
+      "instagramUrl": "https://www.instagram.com/reel/DfiRBJ-vUv_/",
+      "cast": [
+        {
+          "name": "Nora B",
+          "instagram": null
+        }
+      ],
+      "note": "Marzan approved Instagram own page. Real public creator, no AI content."
+    },
+    {
+      "id": "ig-DbYUonuxCh2",
+      "title": "Kirsten",
+      "event": "Viral on Instagram",
+      "category": "Reality",
+      "sourceUrl": "https://www.instagram.com/reel/DbYUonuxCh2/",
+      "platform": "Instagram",
+      "instagramUrl": "https://www.instagram.com/reel/DbYUonuxCh2/",
+      "cast": [
+        {
+          "name": "Kirsten",
+          "instagram": null
+        }
+      ],
+      "note": "Marzan approved Instagram own page, age restricted override. Real public creator, no AI content."
     }
   ]
 }

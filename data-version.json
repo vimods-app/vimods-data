@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.27-viral-34-rosa-removed",
-  "updatedAt": "2026-12-28T00:15:01Z",
+  "version": "2026.12.27-viral-36-nora-b-kirsten-ig",
+  "updatedAt": "2026-12-28T00:18:43Z",
   "counts": {
     "videos": 707,
     "models": 885,
     "artists": 362,
-    "viral": 34,
+    "viral": 36,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "6a8a2fb1e42927cc46bf970f986f799c17af08b928fe51eb24491e138671c3df"
     },
     "viral.json": {
-      "bytes": 16515,
-      "sha256": "843b5849dd79af774035224e54014d01345bef8444c9abe9d2bea6e1b9371d03"
+      "bytes": 17540,
+      "sha256": "f9e1a1a2e164bac9f904b5e87709d526810a096d6f7bd28b10c02389f0815e94"
     },
     "requested.json": {
       "bytes": 578,
