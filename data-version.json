@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.27-viral-38-adjm-01-ig",
-  "updatedAt": "2026-12-28T00:27:11Z",
+  "version": "2026.12.27-viral-37-kirstentoosweet-x-removed",
+  "updatedAt": "2026-12-28T00:32:49Z",
   "counts": {
     "videos": 707,
     "models": 885,
     "artists": 362,
-    "viral": 38,
+    "viral": 37,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "6a8a2fb1e42927cc46bf970f986f799c17af08b928fe51eb24491e138671c3df"
     },
     "viral.json": {
-      "bytes": 18586,
-      "sha256": "365fdc5e035f5a1ff6112fa8bf9b6f4b45747ad42d86790179254b423e92e85c"
+      "bytes": 18138,
+      "sha256": "257d073a6aba7a655d4ed66d8c089c6c4248b13c14cd437915be459132ec0a3b"
     },
     "requested.json": {
       "bytes": 578,
