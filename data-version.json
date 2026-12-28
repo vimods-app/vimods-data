@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.27-viral-39-kirstentoosweet-ig",
-  "updatedAt": "2026-12-28T01:52:08Z",
+  "version": "2026.12.27-viral-40-oceane-ig",
+  "updatedAt": "2026-12-28T02:08:40Z",
   "counts": {
     "videos": 707,
     "models": 885,
     "artists": 362,
-    "viral": 39,
+    "viral": 40,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "6a8a2fb1e42927cc46bf970f986f799c17af08b928fe51eb24491e138671c3df"
     },
     "viral.json": {
-      "bytes": 19352,
-      "sha256": "7fd717f27866695810343880c13d7a2bd51b31841eb4e6ce06b0132b245812a6"
+      "bytes": 20006,
+      "sha256": "5bae23650bbbc161bb69064d03590c858fe96c4ad3170411f40de58328ea360d"
     },
     "requested.json": {
       "bytes": 578,
