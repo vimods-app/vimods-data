@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.27-viral-36-nora-b-kirsten-ig",
+  "version": "2026.12.27-viral-37-daniel-tajay-ig",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -589,6 +589,22 @@
         }
       ],
       "note": "Marzan approved Instagram own page, age restricted override. Real public creator, no AI content."
+    },
+    {
+      "id": "ig-DCHyRDMJymW",
+      "title": "Daniel Tajay",
+      "event": "Viral on Instagram",
+      "category": "Reality",
+      "sourceUrl": "https://www.instagram.com/reel/DCHyRDMJymW/",
+      "platform": "Instagram",
+      "instagramUrl": "https://www.instagram.com/reel/DCHyRDMJymW/",
+      "cast": [
+        {
+          "name": "Daniel Tajay",
+          "instagram": null
+        }
+      ],
+      "note": "Marzan supplied Instagram share. Real public creator, no AI content, non explicit thumbnail checked, embed page live."
     }
   ]
 }

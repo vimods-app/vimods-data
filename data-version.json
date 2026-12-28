@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.27-viral-36-nora-b-kirsten-ig",
-  "updatedAt": "2026-12-28T00:18:43Z",
+  "version": "2026.12.27-viral-37-daniel-tajay-ig",
+  "updatedAt": "2026-12-28T00:22:03Z",
   "counts": {
     "videos": 707,
     "models": 885,
     "artists": 362,
-    "viral": 36,
+    "viral": 37,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "6a8a2fb1e42927cc46bf970f986f799c17af08b928fe51eb24491e138671c3df"
     },
     "viral.json": {
-      "bytes": 17540,
-      "sha256": "f9e1a1a2e164bac9f904b5e87709d526810a096d6f7bd28b10c02389f0815e94"
+      "bytes": 18085,
+      "sha256": "cb885a319ec6c3e2d2420a087bb78d515230831c20417f07713ee2995ca4ea1e"
     },
     "requested.json": {
       "bytes": 578,
