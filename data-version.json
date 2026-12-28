@@ -1,17 +1,17 @@
 {
-  "version": "2026.12.28-youtube-feed-batch-2",
-  "updatedAt": "2026-12-28T21:35:00Z",
+  "version": "2026.12.28-fresh-hiphop-dave-raindance",
+  "updatedAt": "2026-12-28T21:40:00Z",
   "counts": {
-    "videos": 737,
-    "models": 915,
-    "artists": 388,
+    "videos": 738,
+    "models": 916,
+    "artists": 389,
     "viral": 38,
     "requested": 2
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1384526,
-      "sha256": "0929c99f20d6a64b634efd87320ce582437e4380ae110c41adbfbe48a3fd9d8d"
+      "bytes": 1193994,
+      "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
       "bytes": 18903,
