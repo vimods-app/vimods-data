@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.27-viral-37-its-misswestie-x",
-  "updatedAt": "2026-12-28T04:08:06Z",
+  "version": "2026.12.27-viral-38-hay-foster-x",
+  "updatedAt": "2026-12-28T04:16:52Z",
   "counts": {
     "videos": 707,
     "models": 885,
     "artists": 362,
-    "viral": 37,
+    "viral": 38,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "0e120ed9311d18430fd6447800fca5119750f44a935fb557e3e2dbdf984fbaa3"
     },
     "viral.json": {
-      "bytes": 20135,
-      "sha256": "83502e1a7dd2535fe70bf5de80ca92a8997db35314b7134d60c6f1956f26c1be"
+      "bytes": 20602,
+      "sha256": "b89e333f5acb628334b4293332f642653e1058871275044e26218084e326875f"
     },
     "requested.json": {
       "bytes": 578,
