@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.28-viral-39-direct-url-all",
-  "updatedAt": "2026-12-28T22:40:00Z",
+  "version": "2026.12.28-viral-37-direct-only",
+  "updatedAt": "2026-12-28T22:52:00Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 39,
+    "viral": 37,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 38066,
-      "sha256": "a67ccd82c4e670824cf35c167481b8067e4e184164cce553a6404587cf073b36"
+      "bytes": 32497,
+      "sha256": "137a2f929073b02f69332de61f8b3427d1ba30f4902d247b668f02b6ec23bb8d"
     },
     "requested.json": {
       "bytes": 578,
