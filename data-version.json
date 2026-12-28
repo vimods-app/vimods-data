@@ -1,17 +1,17 @@
 {
-  "version": "2026.12.28-jazmin-valladolid-trending-framing",
-  "updatedAt": "2026-12-28T10:29:23Z",
+  "version": "2026.12.28-tala-bressan-drake-seo",
+  "updatedAt": "2026-12-28T19:20:00Z",
   "counts": {
-    "videos": 707,
-    "models": 885,
+    "videos": 709,
+    "models": 886,
     "artists": 362,
     "viral": 38,
     "requested": 2
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1330041,
-      "sha256": "1dabce2245c3e053a67849fa81ee05593913489e67231f3ae746d3be5f7dd702"
+      "bytes": 1332893,
+      "sha256": "7c44386d50349c44bab42fc254f6341e885c8c7c736c6d46ef03cba227b8558c"
     },
     "viral.json": {
       "bytes": 20602,

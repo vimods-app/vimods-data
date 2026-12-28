@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.27-photo-fix-batch21-24",
-  "generatedAt": "2026-12-27T19:22:00Z",
+  "version": "2026.12.28-tala-bressan-drake-seo",
+  "generatedAt": "2026-12-28T19:20:00Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -2537,6 +2537,39 @@
     }
   ],
   "models": [
+    {
+      "id": "mod-tala-bressan",
+      "slug": "tala-bressan",
+      "name": "Tala Bressan",
+      "initials": "TB",
+      "label": "Confirmed",
+      "claimed": false,
+      "primaryCategory": "Hip-Hop & R&B",
+      "photo": {
+        "url": "https://images.squarespace-cdn.com/content/v1/6144d106ee0f834ae92b4f60/1779198623541-SMJ7L9RDMFNYN9ZIS763/From+the+mouth+to+her+figure+in+general+-+it%E2%80%99s+all+eyes+on+baddie+Tala+Bressan+following+her+scene-stealing+glowing+in+Drake%E2%80%99s+%E2%80%98Iceman%E2%80%99+episode+four.+My+goodness.++.jpg/",
+        "verified": true,
+        "zoom": 1.2,
+        "horizontal": 65,
+        "vertical": 35,
+        "focalPoint": "65% 35%",
+        "portraitZoom": 1.2,
+        "portraitX": 65,
+        "portraitY": 35,
+        "portraitLocked": true,
+        "avatarX": 65,
+        "avatarY": 35,
+        "avatarZoom": 1.8,
+        "avatarLocked": true
+      },
+      "handles": {
+        "instagram": {
+          "handle": "talabressan",
+          "verified": true
+        }
+      },
+      "addedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
     {
       "id": "mod-449",
       "slug": "demi-rose",
@@ -30027,6 +30060,70 @@
     }
   ],
   "videos": [
+    {
+      "id": "vid-drake-janice-stfu",
+      "slug": "drake-janice-stfu",
+      "title": "Janice STFU",
+      "youtubeId": "SD4yRDY9mek",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-71"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-05-15",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/SD4yRDY9mek/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-tala-bressan",
+          "role": "Lead",
+          "label": "Confirmed",
+          "isPrimaryLead": true,
+          "sourceUrl": "https://magvoria.com/who-is-the-girl-in-janice-stfu/",
+          "sourceName": "Magvoria"
+        }
+      ],
+      "isThrowback": false
+    },
+    {
+      "id": "vid-drake-whisper-my-name",
+      "slug": "drake-whisper-my-name",
+      "title": "Whisper My Name",
+      "youtubeId": "YhUqxWR4mnE",
+      "category": "Hip-Hop & R&B",
+      "artistIds": [
+        "art-71"
+      ],
+      "featuredArtistIds": [],
+      "releaseDate": "2026-05-15",
+      "addedAt": "2026-12-28",
+      "duration": "0:00",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/YhUqxWR4mnE/maxresdefault.jpg",
+        "verified": true,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50
+      },
+      "cast": [
+        {
+          "modelId": "mod-tala-bressan",
+          "role": "Lead",
+          "label": "Confirmed",
+          "isPrimaryLead": true,
+          "sourceUrl": "https://magvoria.com/who-is-the-girl-in-janice-stfu/",
+          "sourceName": "Magvoria"
+        }
+      ],
+      "isThrowback": false
+    },
     {
       "id": "vid-travis-scott-burn-this-shit-down",
       "slug": "travis-scott-burn-this-shit-down",
