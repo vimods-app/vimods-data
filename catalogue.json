@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.28-daily-adds",
-  "generatedAt": "2026-12-28T19:14:35Z",
+  "version": "2026.12.28-manni-l-perez-photo",
+  "generatedAt": "2026-12-28T19:26:58Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -30023,19 +30023,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://www.watchpreviously.com/news/manni-l-perez-lucia-confirmed-game-awards/assets/body-3.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/manni-l-perez.svg",
         "verified": true,
-        "zoom": 1,
-        "horizontal": 50,
-        "vertical": 35,
-        "focalPoint": "50% 35%",
-        "portraitZoom": 1,
-        "portraitX": 50,
-        "portraitY": 35,
-        "avatarX": 50,
-        "avatarY": 28,
-        "avatarZoom": 1.5,
-        "portraitLocked": true
+        "zoom": 1.25,
+        "horizontal": 5,
+        "vertical": 12,
+        "focalPoint": "5% 12%",
+        "portraitZoom": 1.25,
+        "portraitX": 5,
+        "portraitY": 12,
+        "portraitLocked": true,
+        "avatarX": 20,
+        "avatarY": 20,
+        "avatarZoom": 1.35,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -30044,7 +30045,7 @@
         }
       },
       "addedAt": "2026-12-27",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-alysa-liu",

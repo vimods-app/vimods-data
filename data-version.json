@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-daily-adds",
-  "updatedAt": "2026-12-28T19:14:35Z",
+  "version": "2026.12.28-manni-l-perez-photo",
+  "updatedAt": "2026-12-28T19:26:58Z",
   "counts": {
     "videos": 712,
     "models": 890,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1338337,
-      "sha256": "71d6e0d66b37e34255b1c6bb1a15752cdb796d1a4059447997e4524450d00eb0"
+      "bytes": 1338349,
+      "sha256": "9ab2d8105a55f3a113f3eb05b6ce0ca7959933d5e840c9fc280e2961b278bbf4"
     },
     "viral.json": {
       "bytes": 20602,
