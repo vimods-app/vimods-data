@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29-letters-y-w-done",
-  "updatedAt": "2026-12-29T07:44:21Z",
+  "version": "2026.12.29-letters-v-u-t-done",
+  "updatedAt": "2026-12-29T15:18:58Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1195917,
-      "sha256": "16be3b059d91d96234eb6db56cf44f46bc4ff27b6bbd09edf8683a192593fd1a"
+      "bytes": 1196745,
+      "sha256": "527c0f4c7a0694a5642b194622290ae7663468b6d730175d35ca6850e8b53134"
     },
     "viral.json": {
       "bytes": 43486,
