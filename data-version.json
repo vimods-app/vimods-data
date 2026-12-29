@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29-models-alphabetical-final",
-  "updatedAt": "2026-12-29T07:06:31Z",
+  "version": "2026.12.29-restore-rosa-manni-kendal-previous",
+  "updatedAt": "2026-12-29T07:15:16Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1388850,
-      "sha256": "c48cc81d6ec3a4f3a38abf02af39f6d2d27569309838a8e049a642039fb2140f"
+      "bytes": 1388821,
+      "sha256": "0d9cf50a05c5495a473082b89e387bb59b1eecabdb7b289cbe9317b2a4684059"
     },
     "viral.json": {
       "bytes": 43486,
