@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29-models-alphabetical",
-  "updatedAt": "2026-12-29T07:05:33Z",
+  "version": "2026.12.29-ranks201-300-edge-final",
+  "updatedAt": "2026-12-29T07:05:51Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 903728,
-      "sha256": "ce3a1d0a47afae31d60bd1cb591c410ce34191daefc6aacb7bceaed0c90685d6"
+      "bytes": 1195125,
+      "sha256": "4c0e4f4dbc438bc009ddb28f7959e9289a9cc4d5499c395f6dd4ab31bda1f220"
     },
     "viral.json": {
       "bytes": 43486,
