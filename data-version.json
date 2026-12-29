@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-trending-head-top20",
-  "updatedAt": "2026-12-29T04:43:50Z",
+  "version": "2026.12.28-trending-forehead-circle",
+  "updatedAt": "2026-12-29T04:48:54Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1386710,
-      "sha256": "3e40ea1a8748d7c96d776f56c535e2009af1ae487224c9ac688506d74c09e2e2"
+      "bytes": 1386694,
+      "sha256": "04684f895b815766a120bd05283859d8cc72d882abf27b3600e9b2185edcd3db"
     },
     "viral.json": {
       "bytes": 43486,
