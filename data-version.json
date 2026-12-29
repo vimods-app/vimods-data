@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-viral-38-ibtissem-shelby-direct",
-  "updatedAt": "2026-12-29T00:33:21Z",
+  "version": "2026.12.28-viral-lady-tassha-hosted-tiktok",
+  "updatedAt": "2026-12-29T01:07:43Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 33354,
-      "sha256": "804e754748482c2030acfda34a5c0975cb33d9866e788941084d49def70ca45a"
+      "bytes": 33332,
+      "sha256": "c7572d7c40dda382908eef443d4e760991d054a02214b4f277c1a1a9b9605766"
     },
     "requested.json": {
       "bytes": 578,
