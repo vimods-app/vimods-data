@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.28-viral-42-latto-direct",
-  "updatedAt": "2026-12-29T01:42:23Z",
+  "version": "2026.12.28-viral-43-jada-kingdom-direct",
+  "updatedAt": "2026-12-29T01:47:04Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 42,
+    "viral": 43,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 37022,
-      "sha256": "9df3fd27f3b13b8cd10ba88f2c12c2b9c6729699fffc5cbfa223d2ea56324758"
+      "bytes": 37865,
+      "sha256": "a3a17a877d6d5943c78a306a48a6f70a023dcf373aa29341c00335125526842f"
     },
     "requested.json": {
       "bytes": 578,

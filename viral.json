@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28-viral-42-latto-direct",
+  "version": "2026.12.28-viral-43-jada-kingdom-direct",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -850,6 +850,26 @@
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T01:42:23Z",
       "publishedAt": "2026-12-28T06:43:00Z"
+    },
+    {
+      "id": "x-media-2030434376379457537",
+      "title": "Jada Kingdom",
+      "event": "Viral on X",
+      "category": "Reality",
+      "sourceUrl": "https://www.instagram.com/jadakingdom/",
+      "platform": "X",
+      "cast": [
+        {
+          "name": "Jada Kingdom",
+          "instagram": "jadakingdom"
+        }
+      ],
+      "note": "Marzan supplied direct video and name Jada Kingdom. Direct video only, playable 206 video/mp4 checked 720x1280. Credit and removal links supplied.",
+      "videoUrl": "https://video.twimg.com/amplify_video/2030434376379457537/vid/avc1/720x1280/Vxaqz6d3KtRr0VbA.mp4?tag=21",
+      "creditName": "Jada Kingdom (@jadakingdom)",
+      "creditUrl": "https://www.instagram.com/jadakingdom/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T01:47:04Z"
     }
   ]
 }
