@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29-viral-60-nicole-me-nicole-o-hosted",
-  "updatedAt": "2026-12-29T17:34:34Z",
+  "version": "2026.12.29-viral-60-yamiletdiaz8-hosted",
+  "updatedAt": "2026-12-29T17:34:22Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -14,8 +14,8 @@
       "sha256": "527c0f4c7a0694a5642b194622290ae7663468b6d730175d35ca6850e8b53134"
     },
     "viral.json": {
-      "bytes": 55606,
-      "sha256": "87732e0d130aedb35d56347ddd8dd981315fa0c0b5083e87d3cd6acd723ce6bb"
+      "bytes": 51830,
+      "sha256": "0e93d8a7343f8d009462512bd5c5a690ebbcce47bdd2300de4a500a5350af9b3"
     },
     "requested.json": {
       "bytes": 578,
