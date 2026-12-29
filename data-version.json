@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29-restore-rosa-manni-kendal-previous",
-  "updatedAt": "2026-12-29T07:15:16Z",
+  "version": "2026.12.29-rosa-manni-kendal-framed-v2-done",
+  "updatedAt": "2026-12-29T07:20:07Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1388821,
-      "sha256": "0d9cf50a05c5495a473082b89e387bb59b1eecabdb7b289cbe9317b2a4684059"
+      "bytes": 1388857,
+      "sha256": "f3d5eb82cabe699811d87a4494963bbdbdfd4eb513af3fffa79045bd0a0357ed"
     },
     "viral.json": {
       "bytes": 43486,

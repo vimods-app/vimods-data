@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.29-restore-rosa-manni-kendal-previous",
-  "generatedAt": "2026-12-29T07:15:16Z",
+  "version": "2026.12.29-rosa-manni-kendal-framed-v2-done",
+  "generatedAt": "2026-12-29T07:20:07Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -16897,17 +16897,18 @@
       "photo": {
         "url": "https://vimods-app.github.io/vimods-data/models/kendal-bernardez.svg",
         "verified": true,
-        "zoom": 2.0,
-        "horizontal": 48,
-        "vertical": 22,
-        "focalPoint": "48% 22%",
-        "portraitZoom": 2.0,
-        "portraitX": 48,
-        "portraitY": 22,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 31.9,
-        "avatarY": 10.9,
-        "avatarZoom": 1.91
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -19617,17 +19618,17 @@
       "photo": {
         "url": "https://vimods-app.github.io/vimods-data/models/manni-l-perez.svg",
         "verified": true,
-        "zoom": 1.25,
-        "horizontal": 5,
-        "vertical": 12,
-        "focalPoint": "5% 12%",
-        "portraitZoom": 1.25,
-        "portraitX": 5,
-        "portraitY": 12,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 20,
-        "avatarY": 20,
-        "avatarZoom": 1.35,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
         "avatarLocked": true
       },
       "handles": {
@@ -24599,17 +24600,18 @@
       "photo": {
         "url": "https://vimods-app.github.io/vimods-data/models/rosa-acosta.svg",
         "verified": true,
-        "zoom": 1.6,
-        "horizontal": 43,
-        "vertical": 22,
-        "focalPoint": "43% 22%",
-        "portraitZoom": 1.6,
-        "portraitX": 43,
-        "portraitY": 22,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 42.6,
-        "avatarY": 21.2,
-        "avatarZoom": 2.09
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
