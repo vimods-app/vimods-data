@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-delianna-urena-framing",
-  "updatedAt": "2026-12-29T03:48:04Z",
+  "version": "2026.12.28-delianna-urena-framing-2",
+  "updatedAt": "2026-12-29T03:49:33Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1194128,
-      "sha256": "b8d38c1e19cdfa0958d11e78a5b379bf78cd93e1d071e6f74d5cf25f0e3463de"
+      "bytes": 1194130,
+      "sha256": "23bac8a8db68af81ea2f33b4a56f3c3955915b0f9e7cf8399cf167fb57322c0a"
     },
     "viral.json": {
       "bytes": 43486,
