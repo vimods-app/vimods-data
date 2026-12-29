@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29-ranks201-300-edge",
-  "updatedAt": "2026-12-29T06:55:17Z",
+  "version": "2026.12.29-top100-noblur-batchB",
+  "updatedAt": "2026-12-29T06:55:38Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1195119,
-      "sha256": "6ca2b9f08608c36aa036074b7ce7046cc68099b11ef1af95b37f4761b425c99c"
+      "bytes": 904049,
+      "sha256": "b4502564b7eed3df85b9203b33ab4f728c40462abc19e7026950e0776c1a3c82"
     },
     "viral.json": {
       "bytes": 43486,
