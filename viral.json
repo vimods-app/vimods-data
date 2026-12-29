@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28-viral-lady-tassha-hosted-tiktok",
+  "version": "2026.12.28-viral-39-ayisha-diaz-hosted",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -768,6 +768,26 @@
       "creditUrl": "https://x.com/kiingsupa/status/2137624300504891647",
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T00:33:21Z"
+    },
+    {
+      "id": "tiktok-ayisha-diaz",
+      "title": "Ayisha Diaz",
+      "event": "Viral on TikTok",
+      "category": "Reality",
+      "sourceUrl": "https://www.tiktok.com/@ayishadiaz0",
+      "platform": "TikTok",
+      "cast": [
+        {
+          "name": "Ayisha Diaz",
+          "instagram": "ayishadiaz"
+        }
+      ],
+      "note": "Downloaded TikTok file hosted direct, playable 15 seconds 540x960, not explicit in checked frames, no AI label or obvious AI signs. Credit Ayisha Diaz @ayishadiaz0 and removal link supplied.",
+      "videoUrl": "https://vimods.app/api/viral-video/ayisha-diaz.mp4",
+      "creditName": "Ayisha Diaz (@ayishadiaz0)",
+      "creditUrl": "https://www.tiktok.com/@ayishadiaz0",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T01:27:34Z"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.28-viral-lady-tassha-hosted-tiktok",
-  "updatedAt": "2026-12-29T01:07:43Z",
+  "version": "2026.12.28-viral-39-ayisha-diaz-hosted",
+  "updatedAt": "2026-12-29T01:27:34Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 38,
+    "viral": 39,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 33332,
-      "sha256": "c7572d7c40dda382908eef443d4e760991d054a02214b4f277c1a1a9b9605766"
+      "bytes": 34146,
+      "sha256": "3ec15998acfd842af5681763f9e7c0d97034323100b0ae3b4b11aa18d3192c66"
     },
     "requested.json": {
       "bytes": 578,
