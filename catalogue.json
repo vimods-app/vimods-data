@@ -10761,18 +10761,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://wizsdailydose.com/wp-content/uploads/2016/08/jasmincadavid-003-whitty-1024x1024.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/jasmin-cadavid.svg",
         "verified": true,
-        "zoom": 1.8,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 18,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 18,
-        "avatarZoom": 2.34,
-        "focalPoint": "50% 18%",
-        "portraitZoom": 1.8,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 18
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -10789,7 +10791,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-188",
@@ -15217,18 +15219,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://hiphopwired.com/wp-content/uploads/sites/43/2026/06/17807971843075.jpg?resize=600%2C600&strip=all&quality=85",
+        "url": "https://vimods-app.github.io/vimods-data/models/jelenny-tejada.svg",
         "verified": true,
-        "zoom": 1.2,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 35,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 35,
-        "avatarZoom": 1.56,
-        "focalPoint": "50% 35%",
-        "portraitZoom": 1.2,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 35
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -15241,7 +15245,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-47",
@@ -26911,18 +26915,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://images.filmibeat.com/webp/ph-big/2023/03/jasmin-bhasin_167890352510.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/jasmin-bhasin.svg",
         "verified": true,
-        "zoom": 1.6,
-        "horizontal": 48,
-        "vertical": 22,
-        "avatarX": 48,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
         "avatarY": 22,
-        "avatarZoom": 2.08,
-        "focalPoint": "48% 22%",
-        "portraitZoom": 1.6,
-        "portraitX": 48,
-        "portraitY": 22
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -26931,7 +26937,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2409",
