@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.28-alisha-berry-photo",
- "generatedAt": "2026-12-29T03:37:11Z",
+ "version": "2026.12.28-delianna-urena-photo",
+ "generatedAt": "2026-12-29T03:42:03Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -12935,18 +12935,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://iv1.lisimg.com/image/24321739/740full-delianna-urena.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/delianna-urena.svg",
     "verified": true,
-    "zoom": 1.8,
-    "horizontal": 55,
-    "vertical": 20,
-    "avatarX": 55,
-    "avatarY": 20,
-    "avatarZoom": 2.34,
-    "focalPoint": "55% 20%",
-    "portraitZoom": 1.8,
-    "portraitX": 55,
-    "portraitY": 20
+    "zoom": 1.55,
+    "horizontal": 49,
+    "vertical": 0,
+    "avatarX": 49,
+    "avatarY": 10,
+    "avatarZoom": 2.0,
+    "focalPoint": "49% 0%",
+    "portraitZoom": 1.55,
+    "portraitX": 49,
+    "portraitY": 0,
+    "portraitLocked": true,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -12955,7 +12957,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-27"
+   "updatedAt": "2026-12-28"
   },
   {
    "id": "mod-119",
