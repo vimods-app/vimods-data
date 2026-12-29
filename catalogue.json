@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.28-delianna-urena-large-photo",
- "generatedAt": "2026-12-29T03:58:13Z",
+ "version": "2026.12.28-trending-better-photos-framing",
+ "generatedAt": "2026-12-29T04:09:33Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -4409,19 +4409,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://cdn.voyagela.com/wp-content/uploads/2021/11/c-PersonalJazmnValladolid__FC26C1FE043B44569D4FC88E18A76000_1634968018130-e1636037669259.jpeg",
+    "url": "https://vimods-app.github.io/vimods-data/models/jazmin-valladolid.svg",
     "verified": true,
-    "zoom": 3.0,
-    "horizontal": 54,
-    "vertical": 30,
-    "focalPoint": "54% 30%",
-    "portraitZoom": 3.0,
-    "portraitX": 54,
-    "portraitY": 30,
+    "zoom": 1.9,
+    "horizontal": 58,
+    "vertical": 18,
+    "focalPoint": "58% 18%",
+    "portraitZoom": 1.9,
+    "portraitX": 58,
+    "portraitY": 18,
     "portraitLocked": true,
-    "avatarX": 56,
-    "avatarY": 32,
-    "avatarZoom": 2.86
+    "avatarX": 58,
+    "avatarY": 18,
+    "avatarZoom": 2.25,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -10557,18 +10558,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://ilarge.lisimg.com/image/11488767/902full-damaris-lopez.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/damaris-lopez.svg",
     "verified": true,
-    "zoom": 1.8,
+    "zoom": 1.45,
     "horizontal": 50,
-    "vertical": 22,
-    "focalPoint": "50% 22%",
-    "portraitZoom": 1.8,
+    "vertical": 12,
+    "focalPoint": "50% 12%",
+    "portraitZoom": 1.45,
     "portraitX": 50,
-    "portraitY": 22,
+    "portraitY": 12,
     "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 2
+    "avatarY": 12,
+    "avatarZoom": 1.8,
+    "portraitLocked": true,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -10577,7 +10580,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-27"
+   "updatedAt": "2026-12-28"
   },
   {
    "id": "mod-194",
@@ -10939,19 +10942,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://iv1.lisimg.com/image/32433679/740full-bernice-burgos.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/bernice-burgos.svg",
     "verified": true,
-    "zoom": 1.7,
-    "horizontal": 55,
-    "vertical": 22,
-    "focalPoint": "55% 22%",
-    "portraitZoom": 1.7,
-    "portraitX": 55,
-    "portraitY": 22,
+    "zoom": 1.25,
+    "horizontal": 50,
+    "vertical": 10,
+    "focalPoint": "50% 10%",
+    "portraitZoom": 1.25,
+    "portraitX": 50,
+    "portraitY": 10,
     "portraitLocked": true,
-    "avatarX": 49.6,
-    "avatarY": 5.0,
-    "avatarZoom": 1.84
+    "avatarX": 50,
+    "avatarY": 10,
+    "avatarZoom": 1.6,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -10964,7 +10968,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-28"
   },
   {
    "id": "mod-182",
@@ -12837,19 +12841,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://dynastyseries.com/wp-content/2021/08/Kendal-@kendalcupcake_-x-Photo-Mark-@photo__mark-016423.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kendal-bernardez.svg",
     "verified": true,
-    "zoom": 2.0,
-    "horizontal": 48,
-    "vertical": 22,
-    "focalPoint": "48% 22%",
-    "portraitZoom": 2.0,
-    "portraitX": 48,
-    "portraitY": 22,
+    "zoom": 1.8,
+    "horizontal": 52,
+    "vertical": 0,
+    "focalPoint": "52% 0%",
+    "portraitZoom": 1.8,
+    "portraitX": 52,
+    "portraitY": 0,
     "portraitLocked": true,
-    "avatarX": 31.9,
-    "avatarY": 10.9,
-    "avatarZoom": 1.91
+    "avatarX": 52,
+    "avatarY": 0,
+    "avatarZoom": 2.15,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -12862,7 +12867,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-28"
   },
   {
    "id": "mod-122",
@@ -14823,19 +14828,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://pbs.twimg.com/media/DkxKLPEU8AE8CC3.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/da-raja-superstar.svg",
     "verified": true,
-    "zoom": 2.6,
-    "horizontal": 58,
-    "vertical": 20,
-    "focalPoint": "58% 20%",
-    "portraitZoom": 2.6,
-    "portraitX": 58,
-    "portraitY": 20,
+    "zoom": 1.1,
+    "horizontal": 55,
+    "vertical": 10,
+    "focalPoint": "55% 10%",
+    "portraitZoom": 1.1,
+    "portraitX": 55,
+    "portraitY": 10,
     "portraitLocked": true,
-    "avatarX": 55.5,
-    "avatarY": 16.9,
-    "avatarZoom": 2.92
+    "avatarX": 55,
+    "avatarY": 10,
+    "avatarZoom": 1.45,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -14848,7 +14854,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-28"
   },
   {
    "id": "mod-58",
@@ -28888,19 +28894,20 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": "https://cdn.fanclan.io/profiles/v3/d128bc98-a4b6-45b0-8db9-a3eae776247f/banner-535db1cf14b392c2144c4d19.webp?width=1920&height=750&quality=80",
+    "url": "https://vimods-app.github.io/vimods-data/models/danyy-blonde.svg",
     "verified": true,
-    "zoom": 2.4,
-    "horizontal": 50,
-    "vertical": 28,
-    "focalPoint": "50% 28%",
-    "portraitZoom": 2.4,
-    "portraitX": 50,
-    "portraitY": 28,
+    "zoom": 1.9,
+    "horizontal": 47,
+    "vertical": 30,
+    "focalPoint": "47% 30%",
+    "portraitZoom": 1.9,
+    "portraitX": 47,
+    "portraitY": 30,
     "portraitLocked": true,
-    "avatarX": 48.5,
-    "avatarY": 49.1,
-    "avatarZoom": 1.96
+    "avatarX": 47,
+    "avatarY": 30,
+    "avatarZoom": 2.25,
+    "avatarLocked": true
    },
    "handles": {
     "tiktok": {
@@ -28909,7 +28916,7 @@
     }
    },
    "addedAt": "2026-12-26",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-28"
   },
   {
    "id": "mod-emily-ratajkowski",
@@ -30228,18 +30235,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://thearlingtontheatre.com/images/jevents/900x900/alysa-liu.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/alysa-liu.svg",
     "verified": true,
-    "zoom": 1.5,
-    "horizontal": 50,
-    "vertical": 35,
-    "focalPoint": "50% 35%",
-    "portraitZoom": 1.5,
-    "portraitX": 50,
-    "portraitY": 35,
-    "avatarX": 50,
-    "avatarY": 30,
-    "avatarZoom": 1.9
+    "zoom": 1.2,
+    "horizontal": 53,
+    "vertical": 20,
+    "focalPoint": "53% 20%",
+    "portraitZoom": 1.2,
+    "portraitX": 53,
+    "portraitY": 20,
+    "avatarX": 53,
+    "avatarY": 20,
+    "avatarZoom": 1.55,
+    "portraitLocked": true,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -30259,18 +30268,20 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": "https://fuzzmagazine.com/wp-content/uploads/2018/03/Jely-Reategui-66.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/jely-reategui.svg",
     "verified": true,
-    "zoom": 2.6,
-    "horizontal": 50,
+    "zoom": 1.25,
+    "horizontal": 40,
     "vertical": 18,
-    "focalPoint": "50% 18%",
-    "portraitZoom": 2.6,
-    "portraitX": 50,
+    "focalPoint": "40% 18%",
+    "portraitZoom": 1.25,
+    "portraitX": 40,
     "portraitY": 18,
-    "avatarX": 50,
-    "avatarY": 20,
-    "avatarZoom": 3.0
+    "avatarX": 40,
+    "avatarY": 18,
+    "avatarZoom": 1.6,
+    "portraitLocked": true,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -30290,18 +30301,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://www.gethucinema.com/gcthumb/1764807017_Geet-Goraya-11-2l576L1070.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/geet-goraya.svg",
     "verified": true,
-    "zoom": 1.1,
-    "horizontal": 50,
-    "vertical": 32,
-    "focalPoint": "50% 32%",
-    "portraitZoom": 1.1,
-    "portraitX": 50,
-    "portraitY": 32,
-    "avatarX": 50,
-    "avatarY": 27,
-    "avatarZoom": 1.5
+    "zoom": 1.15,
+    "horizontal": 52,
+    "vertical": 15,
+    "focalPoint": "52% 15%",
+    "portraitZoom": 1.15,
+    "portraitX": 52,
+    "portraitY": 15,
+    "avatarX": 52,
+    "avatarY": 15,
+    "avatarZoom": 1.5,
+    "portraitLocked": true,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
