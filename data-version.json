@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-60-yamiletdiaz8-hosted",
-  "updatedAt": "2026-12-29T17:34:22Z",
+  "version": "2026.12.29-viral-61-nicole-me-nicole-o-hosted",
+  "updatedAt": "2026-12-29T17:36:10Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 60,
+    "viral": 61,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "527c0f4c7a0694a5642b194622290ae7663468b6d730175d35ca6850e8b53134"
     },
     "viral.json": {
-      "bytes": 51830,
-      "sha256": "0e93d8a7343f8d009462512bd5c5a690ebbcce47bdd2300de4a500a5350af9b3"
+      "bytes": 56662,
+      "sha256": "02b082730af142d3b13bd9a89b82ef619e86ce0ba9ff27c34208e7d85c7fc12d"
     },
     "requested.json": {
       "bytes": 578,
