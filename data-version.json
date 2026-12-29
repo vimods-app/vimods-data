@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-71-sindy-lopez-hosted",
-  "updatedAt": "2026-12-29T22:41:27Z",
+  "version": "2026.12.29-viral-72-andrea-rico-hosted",
+  "updatedAt": "2026-12-29T22:43:00Z",
   "counts": {
     "videos": 743,
     "models": 920,
     "artists": 395,
-    "viral": 71,
+    "viral": 72,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "9e5b15755a89ab6369e43a8aa209190e485e3e13b89c0d7c7a0ec06134e4346a"
     },
     "viral.json": {
-      "bytes": 69381,
-      "sha256": "0a5cc10a3c5411789c3efdcc4d30fb7e48d0ac9e83766d98c900fcc26e79df8c"
+      "bytes": 70611,
+      "sha256": "0688317c2d35bb2401f20d25803d7901e90413e272ffff7bcda4ff5093eaba2a"
     },
     "requested.json": {
       "bytes": 578,
