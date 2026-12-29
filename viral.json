@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29-viral-73-praew-hosted",
+  "version": "2026.12.29-viral-75-giuliana-cabrazia-hosted",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -1492,6 +1492,48 @@
       "creditUrl": "https://www.instagram.com/praewonly.y/",
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T22:45:25Z"
+    },
+    {
+      "id": "instagram-DhO0dftxSiT",
+      "title": "Sindy Lopez",
+      "event": "Viral on Instagram",
+      "category": "Influencer",
+      "sourceUrl": "https://www.instagram.com/reel/DhO0dftxSiT/",
+      "platform": "Instagram",
+      "cast": [
+        {
+          "name": "Sindy Lopez",
+          "instagram": "sindy477"
+        }
+      ],
+      "note": "Marzan supplied IG reel, own page exception. Author @sindy477 Sindy Lopez, Dec 22 2026, 7245 likes, 146 comments. Highest source yt-dlp DASH 1080x1920, 5339k video, 63k audio, 14.0 seconds. Hosted direct h264 720x1280 HD, 1748k video, 64k audio, downscaled from 1080 source only for hosted push size limit. Checked frames adult woman exiting white truck and walking outdoors in clothed green top and jeans, no nudity or sexual act, no minor focus, consistent real footage, no AI label or obvious AI signs. Credit and removal link supplied.",
+      "videoUrl": "https://vimods.app/api/viral-video/sindy-lopez.mp4",
+      "creditName": "Sindy Lopez (@sindy477)",
+      "creditUrl": "https://www.instagram.com/sindy477/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T22:45:04Z",
+      "publishedAt": "2026-12-22T00:00:00Z"
+    },
+    {
+      "id": "instagram-DhTtHvmtdcI",
+      "title": "Giuliana Cabrazia",
+      "event": "Viral on Instagram",
+      "category": "Influencer",
+      "sourceUrl": "https://www.instagram.com/reel/DhTtHvmtdcI/",
+      "platform": "Instagram",
+      "cast": [
+        {
+          "name": "Giuliana Cabrazia",
+          "instagram": "realgiuliana.2"
+        }
+      ],
+      "note": "Marzan supplied IG share DlSGHO2aM, own page exception. Uploader @realgiuliana.2, caption welcome home, Dec 23 2026, 1490 likes, 25 comments. Identity Giuliana Cabrazia tied to realgiuliana_2 in public creator listings, handle now realgiuliana.2, adult creator. Highest source yt-dlp DASH 720x1280 vp9 1207k video 52k audio 13.7 seconds. Hosted h264 720x1280 HD 1628k video 82k audio. Checked frames adult woman posing indoors in clothed cutout long dress, no minor, no nudity or sexual act, not explicit, real footage, no AI label or obvious AI signs. Credit and removal link supplied.",
+      "videoUrl": "https://vimods.app/api/viral-video/giuliana-cabrazia.mp4",
+      "creditName": "Giuliana Cabrazia (@realgiuliana.2)",
+      "creditUrl": "https://www.instagram.com/realgiuliana.2/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T22:49:41Z",
+      "publishedAt": "2026-12-23T00:00:00Z"
     }
   ]
 }
