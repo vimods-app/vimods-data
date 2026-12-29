@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.28-top100-batch-11-30",
-  "generatedAt": "2026-12-29T05:52:45Z",
+  "version": "2026.12.28-top100-batch-31-50",
+  "generatedAt": "2026-12-29T06:02:36Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -5699,18 +5699,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://i0.wp.com/dynastyseries.com/wp-content/2020/07/Medina-Imani-%40medinaimani_-x-Elijah-Davis-001286.jpg?fit=1019%2C1200&ssl=1",
+        "url": "https://vimods-app.github.io/vimods-data/models/medina-imani.svg",
         "verified": true,
-        "zoom": 1.8,
-        "horizontal": 52,
-        "vertical": 24,
-        "avatarX": 52,
-        "avatarY": 24,
-        "avatarZoom": 2.34,
-        "focalPoint": "52% 24%",
-        "portraitZoom": 1.8,
-        "portraitX": 52,
-        "portraitY": 24
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -5723,7 +5725,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-349",
@@ -6792,19 +6794,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://channel15news.co.ke/wp-content/uploads/2026/04/FB_IMG_1776060786396.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/ashlee-jenae.svg",
         "verified": true,
-        "zoom": 1.2,
-        "horizontal": 52,
-        "vertical": 32,
-        "focalPoint": "52% 32%",
-        "portraitZoom": 1.2,
-        "portraitX": 52,
-        "portraitY": 32,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 52,
-        "avatarY": 32,
-        "avatarZoom": 1.56
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -6821,7 +6824,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-313",
@@ -9179,18 +9182,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://dynastyseries.com/wp-content/2022/03/Amber-Diamond-@amberdiamond_-006142.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/amber-diamond.svg",
         "verified": true,
-        "zoom": 1.9,
-        "horizontal": 42,
-        "vertical": 16,
-        "avatarX": 42,
-        "avatarY": 16,
-        "avatarZoom": 2.47,
-        "focalPoint": "42% 16%",
-        "portraitZoom": 1.9,
-        "portraitX": 42,
-        "portraitY": 16
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -9203,7 +9208,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-237",
@@ -9773,18 +9778,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://cdn.voyagela.com/wp-content/uploads/2021/01/c-PersonalDellaHamby__CA6B2B74-8596-4AD1-A3BC-9C2915DD6E8E_1609553397294-e1610706977139-1000x600.jpeg",
+        "url": "https://vimods-app.github.io/vimods-data/models/della-hamby.svg",
         "verified": true,
-        "zoom": 1.3,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 42,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 42,
-        "avatarZoom": 1.69,
-        "focalPoint": "50% 42%",
-        "portraitZoom": 1.3,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 42
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -9797,7 +9804,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-218",
@@ -11013,18 +11020,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://blog.prettylittlething.com/wp-content/uploads/2018/07/@dearbambi-%E2%80%93-WHITE-CONTRAST-PULL-RING-BODYSUIT-700x875.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/bambi.svg",
         "verified": true,
-        "zoom": 2.0,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 18,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 18,
-        "avatarZoom": 2.6,
-        "focalPoint": "50% 18%",
-        "portraitZoom": 2.0,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 18
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -11037,7 +11046,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-180",
@@ -11337,19 +11346,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://img.allthebabes.com/profiles/anel-peralta/10-full.webp",
+        "url": "https://vimods-app.github.io/vimods-data/models/anel-peralta-luciano.svg",
         "verified": true,
-        "zoom": 1.3,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 30,
-        "focalPoint": "50% 30%",
-        "portraitZoom": 1.3,
-        "portraitX": 50,
-        "portraitY": 30,
-        "portraitLocked": true,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 30,
-        "avatarZoom": 1.69
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -11366,7 +11376,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-170",
@@ -11839,18 +11849,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://hiphopisland.com/wp-content/uploads/2026/10/rubi-rose-photo.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/rubi-rose.svg",
         "verified": true,
-        "zoom": 1.2,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 35,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 35,
-        "avatarZoom": 1.56,
-        "focalPoint": "50% 35%",
-        "portraitZoom": 1.2,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 35
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -11867,7 +11879,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-155",
@@ -12881,18 +12893,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://gcdn.emol.cl/belleza/files/2017/06/anima-blue-2.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/amina-blue.svg",
         "verified": true,
-        "zoom": 1.2,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 25,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 25,
-        "avatarZoom": 1.56,
-        "focalPoint": "50% 25%",
-        "portraitZoom": 1.2,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 25
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -12901,7 +12915,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-121",
@@ -12945,16 +12959,16 @@
       "photo": {
         "url": "https://vimods-app.github.io/vimods-data/models/delianna-urena.svg",
         "verified": true,
-        "zoom": 1.5,
-        "horizontal": 25.2,
-        "vertical": 66.1,
-        "avatarX": 27.6,
-        "avatarY": 33.2,
-        "avatarZoom": 1.95,
-        "focalPoint": "25.2% 66.1%",
-        "portraitZoom": 1.5,
-        "portraitX": 25.2,
-        "portraitY": 66.1,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
         "avatarLocked": true
       },
@@ -13554,19 +13568,20 @@
       "claimed": false,
       "primaryCategory": "Latin",
       "photo": {
-        "url": "https://iv1.lisimg.com/image/30608675/740full-yovanna-ventura.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/yovanna-ventura.svg",
         "verified": true,
-        "zoom": 1.4,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 25,
-        "focalPoint": "50% 25%",
-        "portraitZoom": 1.4,
-        "portraitX": 50,
-        "portraitY": 25,
-        "portraitLocked": true,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 25,
-        "avatarZoom": 1.82
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -13575,7 +13590,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-99",
@@ -13834,18 +13849,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://dynastyseries.com/wp-content/2020/10/Taylor-Morgan-@thetaylor.morgan-000818.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/taylor-morgan.svg",
         "verified": true,
-        "zoom": 1.5,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 24,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 24,
-        "avatarZoom": 1.95,
-        "focalPoint": "50% 24%",
-        "portraitZoom": 1.5,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 24
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -13854,7 +13871,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-90",
@@ -16802,18 +16819,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://celebskart.com/uploads/2026/11/esther-baxter---black-men-magazine-tribute-2009-112398-19.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/esther-baxter.svg",
         "verified": true,
-        "zoom": 1.6,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 22,
+        "vertical": 50,
         "avatarX": 50,
         "avatarY": 22,
-        "avatarZoom": 2.08,
-        "focalPoint": "50% 22%",
-        "portraitZoom": 1.6,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 22
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -16826,7 +16845,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2006",
@@ -16872,19 +16891,20 @@
       "claimed": false,
       "primaryCategory": "UK",
       "photo": {
-        "url": "https://nappyafro.com/wp-content/uploads/2013/01/BriaMyles-nappyafro-05.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/bria-myles.svg",
         "verified": true,
-        "zoom": 1.5,
-        "horizontal": 60,
-        "vertical": 20,
-        "focalPoint": "60% 20%",
-        "portraitZoom": 1.5,
-        "portraitX": 60,
-        "portraitY": 20,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 79.4,
-        "avatarY": 0.0,
-        "avatarZoom": 2.0
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -16897,7 +16917,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2008",
@@ -19795,19 +19815,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://imgix.bustle.com/rehost/2016/9/13/c33b3192-dd4a-4e36-b5b8-9a43a23742c1.jpg?w=800&h=1142&fit=crop&crop=faces",
+        "url": "https://vimods-app.github.io/vimods-data/models/amber-rose.svg",
         "verified": true,
-        "zoom": 1.2,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 30,
-        "focalPoint": "50% 30%",
-        "portraitZoom": 1.2,
-        "portraitX": 50,
-        "portraitY": 30,
-        "portraitLocked": true,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 30,
-        "avatarZoom": 1.56
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -19820,7 +19841,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2171",
@@ -21926,19 +21947,20 @@
       "claimed": false,
       "primaryCategory": "Latin",
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Evaluna_Montaner_in_2017.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/evaluna-montaner.svg",
         "verified": true,
-        "zoom": 1.2,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 30,
-        "focalPoint": "50% 30%",
-        "portraitZoom": 1.2,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 30,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 44.7,
-        "avatarY": 1.7,
-        "avatarZoom": 1.33
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -21955,7 +21977,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2243",
@@ -24591,18 +24613,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://images.filmibeat.com/ph-big/2023/05/anjali-arora_168399169750.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/anjali-arora.svg",
         "verified": true,
-        "zoom": 1.3,
-        "horizontal": 48,
-        "vertical": 28,
-        "avatarX": 48,
-        "avatarY": 28,
-        "avatarZoom": 1.69,
-        "focalPoint": "48% 28%",
-        "portraitZoom": 1.3,
-        "portraitX": 48,
-        "portraitY": 28
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -24615,7 +24639,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2337",
@@ -24688,18 +24712,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://i.zoomtventertainment.com/media/239673226_435132164459465_7789395156843369621_n.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/neeru-bajwa.svg",
         "verified": true,
-        "zoom": 1.2,
-        "horizontal": 52,
-        "vertical": 28,
-        "avatarX": 52,
-        "avatarY": 28,
-        "avatarZoom": 1.56,
-        "focalPoint": "52% 28%",
-        "portraitZoom": 1.2,
-        "portraitX": 52,
-        "portraitY": 28
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -24716,7 +24742,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2340",
@@ -25349,18 +25375,20 @@
       "claimed": false,
       "primaryCategory": "Hindi",
       "photo": {
-        "url": "https://www.gossipcenters.com/wp-content/uploads/2024/02/tamannaahspeaks-20240224_150230-429560388_768820071975094_3700846333256511913_n.jpeg",
+        "url": "https://vimods-app.github.io/vimods-data/models/tamannaah-bhatia.svg",
         "verified": true,
-        "zoom": 1.2,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 28,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 28,
-        "avatarZoom": 1.56,
-        "focalPoint": "50% 28%",
-        "portraitZoom": 1.2,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 28
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -25373,7 +25401,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2360",
@@ -26776,18 +26804,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://filmfare.wwmindia.com/photogallery/2023/oct/shehnaazgill81696506923.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/shehnaaz-gill.svg",
         "verified": true,
-        "zoom": 1.2,
-        "horizontal": 54,
-        "vertical": 28,
-        "avatarX": 54,
-        "avatarY": 28,
-        "avatarZoom": 1.56,
-        "focalPoint": "54% 28%",
-        "portraitZoom": 1.2,
-        "portraitX": 54,
-        "portraitY": 28
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -26804,7 +26834,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2407",
@@ -28985,19 +29015,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Anok_Yai_at_Paco_Rabanne_Spring_Summer_2020.jpg/250px-Anok_Yai_at_Paco_Rabanne_Spring_Summer_2020.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/anok-yai.svg",
         "verified": true,
-        "zoom": 1.4,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 28,
-        "focalPoint": "50% 28%",
-        "portraitZoom": 1.4,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 28,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 50.8,
-        "avatarY": 0.7,
-        "avatarZoom": 1.06
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -29010,7 +29041,7 @@
         }
       },
       "addedAt": "2026-12-26",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-brittany-sky",
