@@ -9676,18 +9676,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://dynastyseries.com/wp-content/2018/09/Iesha-Marie-@iesha_mariee-White-Out-Robin-V-63614.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/iesha-marie.svg",
         "verified": true,
-        "zoom": 1.8,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 22,
+        "vertical": 50,
         "avatarX": 50,
         "avatarY": 22,
-        "avatarZoom": 2.34,
-        "focalPoint": "50% 22%",
-        "portraitZoom": 1.8,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 22
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -9696,7 +9698,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-221",
@@ -15058,18 +15060,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://i0.wp.com/dynastyseries.com/wp-content/2022/12/%40thefemmeefatale-x-Renaud-Lucas-%40renaudlucas-49192.jpg?resize=600%2C749&ssl=1",
+        "url": "https://vimods-app.github.io/vimods-data/models/femmee-fatale.svg",
         "verified": true,
-        "zoom": 1.9,
-        "horizontal": 60,
-        "vertical": 16,
-        "avatarX": 60,
-        "avatarY": 16,
-        "avatarZoom": 2.47,
-        "focalPoint": "60% 16%",
-        "portraitZoom": 1.9,
-        "portraitX": 60,
-        "portraitY": 16
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -15078,7 +15082,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-52",
@@ -19586,18 +19590,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://www.wbls.com/wp-content/uploads/sites/3/2025/09/GettyImages-112476995.jpg?w=990",
+        "url": "https://vimods-app.github.io/vimods-data/models/gloria-velez.svg",
         "verified": true,
-        "zoom": 1.2,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 32,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 32,
-        "avatarZoom": 1.56,
-        "focalPoint": "50% 32%",
-        "portraitZoom": 1.2,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 32
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -19614,7 +19620,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2163",
@@ -20936,19 +20942,20 @@
       "claimed": false,
       "primaryCategory": "Latin",
       "photo": {
-        "url": "https://wapa.cronosmedia.glr.pe/migration/imagen/2020/08/12/noticia-1597270387-flavia-laos-instagram-inspira-kylie-jenner-lucir-fina-manicure-complementar-look.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/flavia-laos.svg",
         "verified": true,
-        "zoom": 1.4,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 25,
-        "focalPoint": "50% 25%",
-        "portraitZoom": 1.4,
-        "portraitX": 50,
-        "portraitY": 25,
-        "portraitLocked": true,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 25,
-        "avatarZoom": 1.82
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -20961,7 +20968,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2209",
@@ -21278,19 +21285,20 @@
       "claimed": false,
       "primaryCategory": "Latin",
       "photo": {
-        "url": "https://pro-photoworks.com/cdn/shop/collections/Heloine_Moreno-153A9985-S-Edit.jpg?v=1683250555&width=1500",
+        "url": "https://vimods-app.github.io/vimods-data/models/heloine-moreno.svg",
         "verified": true,
-        "zoom": 1.6,
-        "horizontal": 55,
-        "vertical": 28,
-        "focalPoint": "55% 28%",
-        "portraitZoom": 1.6,
-        "portraitX": 55,
-        "portraitY": 28,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 52.7,
-        "avatarY": 0.3,
-        "avatarZoom": 1.51
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -21303,7 +21311,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2220",
