@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.29-letter-l-done",
- "generatedAt": "2026-12-29T18:09:56Z",
+ "version": "2026.12.29-letter-k-done",
+ "generatedAt": "2026-12-29T18:22:32Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -15882,18 +15882,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://liverampup.com/uploads/images/celebrity/K_%20D_%20Aubert.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/k-d-aubert.svg",
     "verified": true,
-    "zoom": 1.25,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 25,
-    "avatarX": 50,
-    "avatarY": 25,
-    "avatarZoom": 1.62,
-    "focalPoint": "50% 25%",
-    "portraitZoom": 1.25,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 25
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -15902,7 +15904,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-205",
@@ -15913,18 +15915,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://dynastyseries.com/wp-content/2024/10/Kaelyn-Marie-@misskaelynmarie-033352.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kaelyn-marie.svg",
     "verified": true,
-    "zoom": 1.5,
-    "horizontal": 54,
-    "vertical": 30,
-    "avatarX": 54,
-    "avatarY": 30,
-    "avatarZoom": 1.95,
-    "focalPoint": "54% 30%",
-    "portraitZoom": 1.5,
-    "portraitX": 54,
-    "portraitY": 30
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -15941,7 +15945,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-16",
@@ -15983,18 +15987,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://images-cdn.ispot.tv/ad/fJAj/default-large.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kalay-moore.svg",
     "verified": true,
-    "zoom": 1.7,
-    "horizontal": 34,
-    "vertical": 36,
-    "avatarX": 34,
-    "avatarY": 36,
-    "avatarZoom": 2.21,
-    "focalPoint": "34% 36%",
-    "portraitZoom": 1.7,
-    "portraitX": 34,
-    "portraitY": 36
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16003,7 +16009,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-145",
@@ -16019,14 +16025,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -16055,18 +16061,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://collegepill.com/wp-content/uploads/2024/02/kaley-hatfield-feet-1-scaled.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kaley-hatfield.svg",
     "verified": true,
-    "zoom": 2.6,
-    "horizontal": 52,
-    "vertical": 15,
-    "avatarX": 52,
-    "avatarY": 15,
-    "avatarZoom": 3,
-    "focalPoint": "52% 15%",
-    "portraitZoom": 2.6,
-    "portraitX": 52,
-    "portraitY": 15
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16079,7 +16087,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2009",
@@ -16090,18 +16098,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://thefader-res.cloudinary.com/private_images/w_1260,c_limit,f_auto,q_auto:best/kali-uchis-orquideas_eoo556/kali-uchis-photo-by-coughs-press.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kali-uchis.svg",
     "verified": true,
-    "zoom": 1.35,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 28,
-    "avatarX": 50,
-    "avatarY": 28,
-    "avatarZoom": 1.76,
-    "focalPoint": "50% 28%",
-    "portraitZoom": 1.35,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 28
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16114,7 +16124,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2378",
@@ -16125,18 +16135,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://bollywooddadi.com/public/uploads/2026/08/profile-kalyani-priyadarshan-1787214304.webp",
+    "url": "https://vimods-app.github.io/vimods-data/models/kalyani-priyadarshan.svg",
     "verified": true,
-    "zoom": 1.4,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 25,
-    "avatarX": 50,
-    "avatarY": 25,
-    "avatarZoom": 1.82,
-    "focalPoint": "50% 25%",
-    "portraitZoom": 1.4,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 25
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16145,7 +16157,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2130",
@@ -16188,22 +16200,24 @@
    "claimed": false,
    "primaryCategory": "UK",
    "photo": {
-    "url": "https://5thmanagement.com/wp-content/uploads/2025/06/IMG_3465.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kamilla-iskairova.svg",
     "verified": true,
-    "zoom": 1.2,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 30,
-    "focalPoint": "50% 30%",
-    "portraitZoom": 1.2,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 30,
+    "portraitY": 50,
+    "portraitLocked": true,
     "avatarX": 50,
-    "avatarY": 30,
-    "avatarZoom": 1.56
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {},
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-349",
@@ -16214,18 +16228,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://nappyafro.com/wp-content/uploads/2021/10/kamrydalia_-nappyafro-07-1200x1500.jpeg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kamry-dalia.svg",
     "verified": true,
-    "zoom": 1.8,
-    "horizontal": 55,
-    "vertical": 30,
-    "avatarX": 55,
-    "avatarY": 30,
-    "avatarZoom": 2.34,
-    "focalPoint": "55% 30%",
-    "portraitZoom": 1.8,
-    "portraitX": 55,
-    "portraitY": 30
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16234,7 +16250,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2453",
@@ -16245,18 +16261,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://d3d92s7oewgbjx.cloudfront.net/assets/img/02fbhypd.png",
+    "url": "https://vimods-app.github.io/vimods-data/models/kanchan-bahughuna.svg",
     "verified": true,
-    "zoom": 1.6,
-    "horizontal": 44,
-    "vertical": 32,
-    "focalPoint": "44% 32%",
-    "portraitZoom": 1.6,
-    "portraitX": 44,
-    "portraitY": 32,
-    "avatarX": 44,
-    "avatarY": 32,
-    "avatarZoom": 2.08
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16265,7 +16283,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2388",
@@ -16276,18 +16294,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://files-raftaar-wp.s3.ap-south-1.amazonaws.com/wp-content/uploads/1777133460/1777113660-kwu591sz2ygr8y2b68m4.webp",
+    "url": "https://vimods-app.github.io/vimods-data/models/kangna-sharma.svg",
     "verified": true,
-    "zoom": 1.2,
-    "horizontal": 48,
-    "vertical": 32,
-    "avatarX": 48,
-    "avatarY": 32,
-    "avatarZoom": 1.56,
-    "focalPoint": "48% 32%",
-    "portraitZoom": 1.2,
-    "portraitX": 48,
-    "portraitY": 32
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16296,7 +16316,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2457",
@@ -16307,18 +16327,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://www.gethucinema.com/wp-content/uploads/2023/07/KanikaMann-6-1068x1335.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kanika-mann.svg",
     "verified": true,
-    "zoom": 1.5,
-    "horizontal": 55,
-    "vertical": 24,
-    "avatarX": 55,
-    "avatarY": 24,
-    "avatarZoom": 1.95,
-    "focalPoint": "55% 24%",
-    "portraitZoom": 1.5,
-    "portraitX": 55,
-    "portraitY": 24
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16327,7 +16349,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2149",
@@ -16384,18 +16406,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Karen_elson1.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/karen-elson.svg",
     "verified": true,
-    "zoom": 1.47,
-    "horizontal": 77.2,
-    "vertical": 8.3,
-    "avatarX": 68.7,
-    "avatarY": 19.0,
-    "avatarZoom": 1.87,
-    "focalPoint": "77.2% 8.3%",
-    "portraitZoom": 1.47,
-    "portraitX": 77.2,
-    "portraitY": 8.3
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16404,7 +16428,7 @@
     }
    },
    "addedAt": "2026-12-26",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2405",
@@ -16415,18 +16439,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://www.aajkireport.com/wp-content/uploads/2017/01/11karishma-sharma8.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/karishma-sharma.svg",
     "verified": true,
-    "zoom": 1.5,
-    "horizontal": 58,
-    "vertical": 25,
-    "avatarX": 58,
-    "avatarY": 25,
-    "avatarZoom": 1.95,
-    "focalPoint": "58% 25%",
-    "portraitZoom": 1.5,
-    "portraitX": 58,
-    "portraitY": 25
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16435,7 +16461,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2265",
@@ -16446,22 +16472,24 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": "https://idmphsmkuxkn.compat.objectstorage.us-ashburn-1.oraclecloud.com/pandora-bucket/uploads/2024/03/IMG_0011-740x1109.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/karla-alvarez.svg",
     "verified": true,
-    "zoom": 1.4,
-    "horizontal": 52,
-    "vertical": 30,
-    "focalPoint": "52% 30%",
-    "portraitZoom": 1.4,
-    "portraitX": 52,
-    "portraitY": 30,
-    "avatarX": 52,
-    "avatarY": 30,
-    "avatarZoom": 1.82
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {},
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-165",
@@ -16477,14 +16505,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -16513,18 +16541,20 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": "https://ilarge.lisimg.com/image/8280176/740full-karolina-kurkova.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/karolina-kurkova.svg",
     "verified": true,
-    "zoom": 1.15,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 32,
-    "avatarX": 50,
-    "avatarY": 32,
-    "avatarZoom": 1.49,
-    "focalPoint": "50% 32%",
-    "portraitZoom": 1.15,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 32
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16533,7 +16563,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2185",
@@ -16544,19 +16574,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://townsquare.media/site/625/files/2016/04/Karrine-Steffans-Charley-Gallay.jpg?w=980&q=75",
+    "url": "https://vimods-app.github.io/vimods-data/models/karrine-steffans.svg",
     "verified": true,
-    "zoom": 1.35,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 38,
-    "focalPoint": "50% 38%",
-    "portraitZoom": 1.35,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 38,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 43.4,
-    "avatarY": 2.2,
-    "avatarZoom": 1.11
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16569,7 +16600,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2129",
@@ -16580,18 +16611,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://celebmafia.com/wp-content/uploads/2016/12/karrueche-tran-gq-men-of-the-year-awards-2016-in-west-hollywood-7.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/karrueche-tran.svg",
     "verified": true,
-    "zoom": 1.25,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 26,
-    "avatarX": 50,
-    "avatarY": 26,
-    "avatarZoom": 1.62,
-    "focalPoint": "50% 26%",
-    "portraitZoom": 1.25,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 26
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16600,7 +16633,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-kash-doll",
@@ -16611,19 +16644,19 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://i0.wp.com/allhiphop.com/wp-content/uploads/2024/03/kash-doll.jpg?fit=1200%2C800&ssl=1",
+    "url": "https://vimods-app.github.io/vimods-data/models/kash-doll.svg",
     "verified": true,
-    "zoom": 1.2,
-    "horizontal": 62,
-    "vertical": 28,
-    "focalPoint": "62% 28%",
-    "portraitZoom": 1.2,
-    "portraitX": 62,
-    "portraitY": 28,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 62,
-    "avatarY": 25,
-    "avatarZoom": 1.6,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -16633,7 +16666,7 @@
     }
    },
    "addedAt": "2026-12-28",
-   "updatedAt": "2026-12-28"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-303",
@@ -16737,18 +16770,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://dynastyseries.com/wp-content/2020/12/Kathryn-Celestre-@kathryn.celestre-x-Zavier-DeAngelo-001037.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kathryn-celestre.svg",
     "verified": true,
-    "zoom": 1.4,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 25,
-    "avatarX": 50,
-    "avatarY": 25,
-    "avatarZoom": 1.82,
-    "focalPoint": "50% 25%",
-    "portraitZoom": 1.4,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 25
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16757,7 +16792,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2358",
@@ -16773,14 +16808,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -16863,19 +16898,20 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": "https://cdn.shopify.com/s/files/1/1709/5253/files/Screen_Shot_2026-02-11_at_5.25.45_PM.png?v=1770859683",
+    "url": "https://vimods-app.github.io/vimods-data/models/kelsie-smeby.svg",
     "verified": true,
-    "zoom": 1.2,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 25,
-    "focalPoint": "50% 25%",
-    "portraitZoom": 1.2,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 25,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 94.9,
-    "avatarY": 27.4,
-    "avatarZoom": 1.03
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16884,7 +16920,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-123",
@@ -16932,18 +16968,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Kendra_Wilkinson_2011.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kendra-wilkinson.svg",
     "verified": true,
-    "zoom": 1.12,
-    "horizontal": 28.8,
-    "vertical": 0,
-    "avatarX": 28.7,
-    "avatarY": 9.9,
-    "avatarZoom": 1.12,
-    "focalPoint": "28.8% 0%",
-    "portraitZoom": 1.12,
-    "portraitX": 28.8,
-    "portraitY": 0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16952,7 +16990,7 @@
     }
    },
    "addedAt": "2026-12-26",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2379",
@@ -16963,19 +17001,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://img-cdn.thepublive.com/filters:format(webp)/bollyy/media/media_files/uploads/2022/02/IMG-20220213-WA0004.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kenisha-awasthi.svg",
     "verified": true,
-    "zoom": 1.15,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 40,
-    "focalPoint": "50% 40%",
-    "portraitZoom": 1.15,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 40,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 0.7,
-    "avatarY": 50.1,
-    "avatarZoom": 1.23
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -16984,7 +17023,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2165",
@@ -16995,18 +17034,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://api.gersh.com/wp-content/uploads/2023/12/KENYA-117-headshot-scaled-e1699630633389.jpeg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kenya-moore.svg",
     "verified": true,
-    "zoom": 1.25,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 30,
-    "avatarX": 50,
-    "avatarY": 30,
-    "avatarZoom": 1.62,
-    "focalPoint": "50% 30%",
-    "portraitZoom": 1.25,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 30
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17015,7 +17056,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2195",
@@ -17031,14 +17072,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -17063,18 +17104,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Keri_Hilson_2009-04-10_Adam-Bielawski.jpg/250px-Keri_Hilson_2009-04-10_Adam-Bielawski.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/keri-hilson.svg",
     "verified": true,
-    "zoom": 1.4,
-    "horizontal": 63.2,
-    "vertical": 0,
-    "avatarX": 63.7,
-    "avatarY": 0.1,
-    "avatarZoom": 1.38,
-    "focalPoint": "63.2% 0%",
-    "portraitZoom": 1.4,
-    "portraitX": 63.2,
-    "portraitY": 0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17083,7 +17126,7 @@
     }
    },
    "addedAt": "2026-12-26",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-57",
@@ -17094,18 +17137,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "http://dynastyseries.com/wp-content/2020/12/Keshwan-@_keshwanclark-x-Didier-Hatungimana-000772.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/keshwan-clark.svg",
     "verified": true,
-    "zoom": 1.1,
-    "horizontal": 55,
-    "vertical": 35,
-    "avatarX": 55,
-    "avatarY": 35,
-    "avatarZoom": 1.43,
-    "focalPoint": "55% 35%",
-    "portraitZoom": 1.1,
-    "portraitX": 55,
-    "portraitY": 35
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17114,7 +17159,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-370",
@@ -17156,18 +17201,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://shoutingstars.net/wp-content/uploads/2023/09/image-5-819x1024.png",
+    "url": "https://vimods-app.github.io/vimods-data/models/khushboo-khan.svg",
     "verified": true,
-    "zoom": 1.3,
-    "horizontal": 52,
-    "vertical": 28,
-    "focalPoint": "52% 28%",
-    "portraitZoom": 1.3,
-    "portraitX": 52,
-    "portraitY": 28,
-    "avatarX": 52,
-    "avatarY": 28,
-    "avatarZoom": 1.69
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17176,7 +17223,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-97",
@@ -17218,18 +17265,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://d2e1hu1ktur9ur.cloudfront.net/wp-content/uploads/2024/10/kiara-advani-12-1.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kiara-advani.svg",
     "verified": true,
-    "zoom": 1.25,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 30,
-    "avatarX": 50,
-    "avatarY": 30,
-    "avatarZoom": 1.62,
-    "focalPoint": "50% 30%",
-    "portraitZoom": 1.25,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 30
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17238,7 +17287,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-63",
@@ -17304,14 +17353,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -17398,19 +17447,20 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": "https://static.sociofyme.com/photo/78412408/78412408.jpg?imgsize-55959",
+    "url": "https://vimods-app.github.io/vimods-data/models/kimberly-jimenez.svg",
     "verified": true,
-    "zoom": 1.5,
-    "horizontal": 42,
-    "vertical": 24,
-    "focalPoint": "42% 24%",
-    "portraitZoom": 1.5,
-    "portraitX": 42,
-    "portraitY": 24,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 51.1,
-    "avatarY": 3.6,
-    "avatarZoom": 1.89
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17419,7 +17469,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-287",
@@ -17430,18 +17480,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://d26oc3sg82pgk3.cloudfront.net/files/media/uploads/casting_call/b113a901-7bf8-4959-af7a-0074bf48586c-c3F1YXJlX3RodW1iLW4tbi0wLS00LTE1NS03OTYtOTU1.jpeg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kimberly-nieves.svg",
     "verified": true,
-    "zoom": 1.2,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 35,
-    "avatarX": 50,
-    "avatarY": 35,
-    "avatarZoom": 1.56,
-    "focalPoint": "50% 35%",
-    "portraitZoom": 1.2,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 35
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17450,7 +17502,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-378",
@@ -17466,14 +17518,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -17517,18 +17569,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://spieglergirl.com/media/stars/kira-noir/photo-01.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kira-noir.svg",
     "verified": true,
-    "zoom": 1.3,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 30,
-    "avatarX": 50,
-    "avatarY": 30,
-    "avatarZoom": 1.69,
-    "focalPoint": "50% 30%",
-    "portraitZoom": 1.3,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 30
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17541,7 +17595,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-23",
@@ -17583,18 +17637,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://parade.com/.image/MTkwNTc4NzM3NTMxNTkzODUz/America's%20Next%20Top%20Model%202016.jpg?profile=w2560&ar=4-3&x=50&y=50",
+    "url": "https://vimods-app.github.io/vimods-data/models/krislian-rodriguez.svg",
     "verified": true,
-    "zoom": 1.3,
-    "horizontal": 55,
-    "vertical": 32,
-    "avatarX": 55,
-    "avatarY": 32,
-    "avatarZoom": 1.69,
-    "focalPoint": "55% 32%",
-    "portraitZoom": 1.3,
-    "portraitX": 55,
-    "portraitY": 32
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17603,7 +17659,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-200",
@@ -17614,18 +17670,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://cdn.voyagela.com/wp-content/uploads/2025/12/c-1763023249273-personal_1763023248879_1763023248879_kristinamenissov_img_6314.jpeg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kristina-menissov.svg",
     "verified": true,
-    "zoom": 1.3,
-    "horizontal": 55,
-    "vertical": 25,
-    "avatarX": 55,
-    "avatarY": 25,
-    "avatarZoom": 1.69,
-    "focalPoint": "55% 25%",
-    "portraitZoom": 1.3,
-    "portraitX": 55,
-    "portraitY": 25
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17638,7 +17696,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2304",
@@ -17649,19 +17707,20 @@
    "claimed": false,
    "primaryCategory": "UK",
    "photo": {
-    "url": "https://cache.net-a-porter.com/content/images/story-head-content-V1-1664198609483.jpeg/w1900_q65.jpeg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kukua-williams.svg",
     "verified": true,
-    "zoom": 3,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 30,
-    "focalPoint": "50% 30%",
-    "portraitZoom": 3,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 30,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 44.7,
-    "avatarY": 25.3,
-    "avatarZoom": 3.0
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17670,7 +17729,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2175",
@@ -17686,14 +17745,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -17722,19 +17781,20 @@
    "claimed": false,
    "primaryCategory": "UK",
    "photo": {
-    "url": "https://storage-europe.mediaslide.com/nmsmanagement/pictures/29169/655/large-1759625769-449a50f7a47b88e982d43f5f2e52a50c.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/kyra-jaye.svg",
     "verified": true,
-    "zoom": 1.4,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 35,
-    "focalPoint": "50% 35%",
-    "portraitZoom": 1.4,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 35,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 33.1,
-    "avatarY": 1.4,
-    "avatarZoom": 1.13
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -17743,7 +17803,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2020",
