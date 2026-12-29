@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28-viral-37-direct-only",
+  "version": "2026.12.28-viral-38-ibtissem-shelby-direct",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -748,6 +748,26 @@
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-28T22:19:53Z",
       "publishedAt": "2026-12-21T18:02:00Z"
+    },
+    {
+      "id": "x-2137624300504891647",
+      "title": "Ibtissem Shelby",
+      "event": "Viral on X",
+      "category": "Reality",
+      "sourceUrl": "https://x.com/kiingsupa/status/2137624300504891647",
+      "platform": "X",
+      "cast": [
+        {
+          "name": "Ibtissem Shelby",
+          "instagram": null
+        }
+      ],
+      "note": "Caption names Ibtissem Shelby. TikTok handle ibtissem.shelby matches name. Direct video only, playable 206 video/mp4 checked, credit and removal links supplied.",
+      "videoUrl": "https://video.twimg.com/amplify_video/2137624278702940160/vid/avc1/720x1280/9TQfJQNd-mzaqYas.mp4",
+      "creditName": "Ibtissem Shelby",
+      "creditUrl": "https://x.com/kiingsupa/status/2137624300504891647",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T00:33:21Z"
     }
   ]
 }
