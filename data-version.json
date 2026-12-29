@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-trending-circle-up-9pct",
-  "updatedAt": "2026-12-29T04:59:48Z",
+  "version": "2026.12.28-top100-batch-11-30",
+  "updatedAt": "2026-12-29T05:52:45Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1386694,
-      "sha256": "7297e5616f690c81e0bc9a34d90f01ead78a57b3ff2dabf816cb240554bdadf7"
+      "bytes": 1387015,
+      "sha256": "12951e0a0fdc9a0ed0f0cec2c8e8185dd653630787152d863754a9425bd07e98"
     },
     "viral.json": {
       "bytes": 43486,

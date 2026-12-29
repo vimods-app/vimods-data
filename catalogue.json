@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "2026.12.28-trending-better-photos-framing",
-  "generatedAt": "2026-12-29T04:09:33Z",
+  "version": "2026.12.28-top100-batch-11-30",
+  "generatedAt": "2026-12-29T05:52:45Z",
   "isSampleDataset": false,
   "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
   "artists": [
@@ -4089,19 +4089,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://d26oc3sg82pgk3.cloudfront.net/files/media/uploads/casting_call/be343d0c-f489-433e-b907-e45166b40602-c3F1YXJlX3RodW1iLW4tbi0wLTAtMC0wLTA.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/rose-ittner.svg",
         "verified": true,
-        "zoom": 1.2,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 38,
-        "focalPoint": "50% 38%",
-        "portraitZoom": 1.2,
-        "portraitX": 50,
-        "portraitY": 38,
-        "portraitLocked": true,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 38,
-        "avatarZoom": 1.56
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -4110,7 +4111,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-405",
@@ -4768,19 +4769,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://iv1.lisimg.com/image/3259293/740full-alexia-cortez.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/alexia-cortez.svg",
         "verified": true,
-        "zoom": 2.2,
-        "horizontal": 48,
-        "vertical": 24,
-        "focalPoint": "48% 24%",
-        "portraitZoom": 2.2,
-        "portraitX": 48,
-        "portraitY": 24,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 42.7,
-        "avatarY": 12.9,
-        "avatarZoom": 2.11
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -4789,7 +4791,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-379",
@@ -8086,19 +8088,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://www.wikicelebs.com/wp-content/uploads/2021/04/Michaela-Mendez.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/michaela-mendez.svg",
         "verified": true,
-        "zoom": 1.1,
-        "horizontal": 52,
-        "vertical": 38,
-        "focalPoint": "52% 38%",
-        "portraitZoom": 1.1,
-        "portraitX": 52,
-        "portraitY": 38,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 52,
-        "avatarY": 38,
-        "avatarZoom": 1.43
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -8115,7 +8118,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-271",
@@ -14959,19 +14962,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://dynastyseries.com/wp-content/2023/02/Sin-@sinfonyr-x-@anthonyxrated-01304.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/sin.svg",
         "verified": true,
-        "zoom": 1.3,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 30,
-        "focalPoint": "50% 30%",
-        "portraitZoom": 1.3,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 30,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 46.5,
-        "avatarY": 34.2,
-        "avatarZoom": 1.55
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -14984,7 +14988,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-54",
@@ -15526,19 +15530,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://dynastyseries.com/wp-content/2023/04/Mailaysia-@realmailaymailove-x-J.-Alex-Photos-@j_alexphotos_0995.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/mailaysia-mai.svg",
         "verified": true,
-        "zoom": 1.9,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 22,
-        "focalPoint": "50% 22%",
-        "portraitZoom": 1.9,
-        "portraitX": 50,
-        "portraitY": 22,
-        "portraitLocked": true,
+        "vertical": 50,
         "avatarX": 50,
         "avatarY": 22,
-        "avatarZoom": 2.47
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -15547,7 +15552,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-36",
@@ -16328,19 +16333,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://cdn.boldjourney.com/wp-content/uploads/2023/11/c-PersonalBrittaniaJones__IMG5363_1698279706018.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/brittania-jones.svg",
         "verified": true,
-        "zoom": 1.4,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 28,
-        "focalPoint": "50% 28%",
-        "portraitZoom": 1.4,
-        "portraitX": 50,
-        "portraitY": 28,
-        "portraitLocked": true,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 28,
-        "avatarZoom": 1.82
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -16353,7 +16359,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-10",
@@ -16709,19 +16715,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "/vimods/models/rosa-acosta.svg",
+        "url": "https://vimods-app.github.io/vimods-data/models/rosa-acosta.svg",
         "verified": true,
-        "zoom": 1.6,
-        "horizontal": 43,
-        "vertical": 22,
-        "focalPoint": "43% 22%",
-        "portraitZoom": 1.6,
-        "portraitX": 43,
-        "portraitY": 22,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 42.6,
-        "avatarY": 21.2,
-        "avatarZoom": 2.09
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -16734,7 +16741,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2003",
@@ -21083,19 +21090,20 @@
       "claimed": false,
       "primaryCategory": "Latin",
       "photo": {
-        "url": "https://www.thefamousmagazine.com/wp-content/uploads/2024/10/aleskagenesis-model-819x1024.jpg.webp",
+        "url": "https://vimods-app.github.io/vimods-data/models/aleska-genesis.svg",
         "verified": true,
-        "zoom": 1.9,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 24,
-        "focalPoint": "50% 24%",
-        "portraitZoom": 1.9,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 24,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 48.8,
-        "avatarY": 9.0,
-        "avatarZoom": 1.99
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -21112,7 +21120,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2215",
@@ -24519,18 +24527,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://www.gethucinema.com/wp-content/uploads/2023/04/TanuGrewal-111.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/tanu-grewal.svg",
         "verified": true,
-        "zoom": 1.4,
-        "horizontal": 58,
-        "vertical": 28,
-        "avatarX": 58,
-        "avatarY": 28,
-        "avatarZoom": 1.82,
-        "focalPoint": "58% 28%",
-        "portraitZoom": 1.4,
-        "portraitX": 58,
-        "portraitY": 28
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -24539,7 +24549,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2335",
@@ -24849,19 +24859,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://cdn.bollywoodmdb.com/fit-in/celebrities/photol/27-cele-img/nora-fatehi-5.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/nora-fatehi.svg",
         "verified": true,
-        "zoom": 1.2,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 28,
-        "focalPoint": "50% 28%",
-        "portraitZoom": 1.2,
-        "portraitX": 50,
-        "portraitY": 28,
-        "portraitLocked": true,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 28,
-        "avatarZoom": 1.56
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -24878,7 +24889,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2345",
@@ -24982,18 +24993,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://famelifewiki.com/wp-content/uploads/2026/11/swaalina-photo-2-scaled.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/swaalina.svg",
         "verified": true,
-        "zoom": 1.1,
-        "horizontal": 52,
-        "vertical": 30,
-        "avatarX": 52,
-        "avatarY": 30,
-        "avatarZoom": 1.43,
-        "focalPoint": "52% 30%",
-        "portraitZoom": 1.1,
-        "portraitX": 52,
-        "portraitY": 30
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -25002,7 +25015,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2349",
@@ -25013,18 +25026,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://iv1.lisimg.com/image/29153164/740full-elwa-saleh.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/elwa-saleh.svg",
         "verified": true,
-        "zoom": 1.2,
-        "horizontal": 52,
-        "vertical": 30,
-        "avatarX": 52,
-        "avatarY": 30,
-        "avatarZoom": 1.56,
-        "focalPoint": "52% 30%",
-        "portraitZoom": 1.2,
-        "portraitX": 52,
-        "portraitY": 30
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -25037,7 +25052,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2350",
@@ -25048,18 +25063,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://artistsimages.b-cdn.net/jacqueline-fernandez/jacqueline-fernandez-1.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/jacqueline-fernandez.svg",
         "verified": true,
-        "zoom": 1.2,
-        "horizontal": 55,
-        "vertical": 36,
-        "avatarX": 55,
-        "avatarY": 36,
-        "avatarZoom": 1.56,
-        "focalPoint": "55% 36%",
-        "portraitZoom": 1.2,
-        "portraitX": 55,
-        "portraitY": 36
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -25076,7 +25093,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2351",
@@ -25367,18 +25384,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://m.media-amazon.com/images/M/MV5BNzA3M2U2ZGEtNTg1Yy00ZmRhLWE3NzYtYjE4MWIyZjUxYzJiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/samreen-kaur.svg",
         "verified": true,
-        "zoom": 1.3,
-        "horizontal": 55,
-        "vertical": 30,
-        "avatarX": 55,
-        "avatarY": 30,
-        "avatarZoom": 1.69,
-        "focalPoint": "55% 30%",
-        "portraitZoom": 1.3,
-        "portraitX": 55,
-        "portraitY": 30
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -25387,7 +25406,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2361",
@@ -25398,19 +25417,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://andhravilas.net/wp-content/uploads/gallery-hot/2026-12-01/post-608554/photo-2.webp",
+        "url": "https://vimods-app.github.io/vimods-data/models/ruhani-sharma.svg",
         "verified": true,
-        "zoom": 1.1,
-        "horizontal": 56,
-        "vertical": 30,
-        "focalPoint": "56% 30%",
-        "portraitZoom": 1.1,
-        "portraitX": 56,
-        "portraitY": 30,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 100.0,
-        "avatarY": 35.1,
-        "avatarZoom": 1.35
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -25423,7 +25443,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2362",
@@ -27101,18 +27121,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://images.filmibeat.com/ph-big/2023/05/nushrratt-bharuccha_168366638340.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/nushrratt-bharuccha.svg",
         "verified": true,
-        "zoom": 1.2,
-        "horizontal": 52,
-        "vertical": 28,
-        "avatarX": 52,
-        "avatarY": 28,
-        "avatarZoom": 1.56,
-        "focalPoint": "52% 28%",
-        "portraitZoom": 1.2,
-        "portraitX": 52,
-        "portraitY": 28
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -27125,7 +27147,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2418",
@@ -27198,19 +27220,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://cdn.bollywoodmdb.com/post/HimanshiKhurana_1696836236547.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/himanshi-khurana.svg",
         "verified": true,
-        "zoom": 1.15,
-        "horizontal": 48,
-        "vertical": 30,
-        "focalPoint": "48% 30%",
-        "portraitZoom": 1.15,
-        "portraitX": 48,
-        "portraitY": 30,
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
         "portraitLocked": true,
-        "avatarX": 48.0,
-        "avatarY": 0.0,
-        "avatarZoom": 1.27
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -27227,7 +27250,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2421",
@@ -27295,18 +27318,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://www.gethucinema.com/wp-content/uploads/2024/03/RoopiGill-40.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/roopi-gill.svg",
         "verified": true,
-        "zoom": 1.5,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 30,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 30,
-        "avatarZoom": 1.95,
-        "focalPoint": "50% 30%",
-        "portraitZoom": 1.5,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 30
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -27315,7 +27340,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2424",
@@ -28001,18 +28026,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://famoustarz.com/wp-content/uploads/2023/10/Isha-Sharma-Social-Media.webp",
+        "url": "https://vimods-app.github.io/vimods-data/models/isha-sharma.svg",
         "verified": true,
-        "zoom": 1.1,
-        "horizontal": 48,
-        "vertical": 32,
-        "avatarX": 48,
-        "avatarY": 32,
-        "avatarZoom": 1.43,
-        "focalPoint": "48% 32%",
-        "portraitZoom": 1.1,
-        "portraitX": 48,
-        "portraitY": 32
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -28021,7 +28048,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2447",
