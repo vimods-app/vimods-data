@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-53-cristina-tinahxplorez-hosted",
-  "updatedAt": "2026-12-29T15:36:36Z",
+  "version": "2026.12.29-viral-54-iara-tupi-direct",
+  "updatedAt": "2026-12-29T15:54:06Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 53,
+    "viral": 54,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "527c0f4c7a0694a5642b194622290ae7663468b6d730175d35ca6850e8b53134"
     },
     "viral.json": {
-      "bytes": 47570,
-      "sha256": "82fbae75c79e818bc402d3275b2d0c8e23d0c68e97e7b01dce3f745b3c655486"
+      "bytes": 48797,
+      "sha256": "b88ecf49e06e411e118f59417245eddd11c32317feadf61d4ba881dd1ee55a6d"
     },
     "requested.json": {
       "bytes": 578,
