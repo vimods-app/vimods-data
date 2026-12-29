@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28-viral-48-source-validation-fix",
+  "version": "2026.12.28-viral-49-jade-hosted",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -972,6 +972,26 @@
       "creditUrl": "https://www.tiktok.com/@ibtissem.shelby",
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T02:58:02Z"
+    },
+    {
+      "id": "instagram-DbBanxDR5HD",
+      "title": "Jade",
+      "event": "Viral on Instagram",
+      "category": "Reality",
+      "sourceUrl": "https://www.instagram.com/reel/DbBanxDR5HD/",
+      "platform": "Instagram",
+      "cast": [
+        {
+          "name": "Jade",
+          "instagram": "__ohsoyoujade"
+        }
+      ],
+      "note": "Downloaded Instagram file hosted direct, reencoded 540x960 22.2 seconds. Checked frames suggestive swimwear, no nudity or sexual act, not explicit, no AI label or obvious AI signs. Credit Jade @__ohsoyoujade and removal link supplied.",
+      "videoUrl": "https://vimods.app/api/viral-video/jade.mp4",
+      "creditName": "Jade (@__ohsoyoujade)",
+      "creditUrl": "https://www.instagram.com/__ohsoyoujade/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T03:32:33Z"
     }
   ]
 }

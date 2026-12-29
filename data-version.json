@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.28-viral-48-source-validation-fix",
-  "updatedAt": "2026-12-29T02:59:50Z",
+  "version": "2026.12.28-viral-49-jade-hosted",
+  "updatedAt": "2026-12-29T03:32:33Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 48,
+    "viral": 49,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 42635,
-      "sha256": "b46cf686e9745e237f8d1c53478bb23a3189bb7e9726574bb8b3cb15ba750527"
+      "bytes": 43486,
+      "sha256": "7f3df14ee1105ae4cbe455c46a7d0c54387adbf8863291e4e2e215ed21ba0c6e"
     },
     "requested.json": {
       "bytes": 578,
