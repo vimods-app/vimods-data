@@ -27994,18 +27994,20 @@
       "claimed": false,
       "primaryCategory": "Punjabi",
       "photo": {
-        "url": "https://content.tupaki.com/h-upload/2024/10/26/565481-snapinstaapp464675898184775872840446276245711631563677638n1080.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/larissa-bonesi.svg",
         "verified": true,
-        "zoom": 1.4,
-        "horizontal": 72,
-        "vertical": 20,
-        "avatarX": 72,
-        "avatarY": 20,
-        "avatarZoom": 1.82,
-        "focalPoint": "72% 20%",
-        "portraitZoom": 1.4,
-        "portraitX": 72,
-        "portraitY": 20
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -28014,7 +28016,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2442",
