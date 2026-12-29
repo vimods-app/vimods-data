@@ -4838,18 +4838,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://shoutoutatlanta.com/wp-content/uploads/2024/04/c-PersonalKimeyK__IMG1476_1710765378621.jpeg",
+        "url": "https://vimods-app.github.io/vimods-data/models/kimey-k.svg",
         "verified": true,
-        "zoom": 1.2,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 35,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 35,
-        "avatarZoom": 1.56,
-        "focalPoint": "50% 35%",
-        "portraitZoom": 1.2,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 35
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -4862,7 +4864,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-376",
@@ -6361,18 +6363,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://i0.wp.com/dynastyseries.com/wp-content/2022/07/Kimbella-Matos-%40kimbellamatos-435713.jpg?fit=768%2C959&ssl=1",
+        "url": "https://vimods-app.github.io/vimods-data/models/kimbella-matos.svg",
         "verified": true,
-        "zoom": 1.9,
-        "horizontal": 62,
-        "vertical": 20,
-        "avatarX": 62,
-        "avatarY": 20,
-        "avatarZoom": 2.47,
-        "focalPoint": "62% 20%",
-        "portraitZoom": 1.9,
-        "portraitX": 62,
-        "portraitY": 20
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -6385,7 +6389,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-328",
@@ -20574,18 +20578,20 @@
       "claimed": false,
       "primaryCategory": "UK",
       "photo": {
-        "url": "https://i.pinimg.com/originals/2b/40/42/2b40424596aaf0bca2cc2a8e7261973b.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/kenza-boutrif.svg",
         "verified": true,
-        "zoom": 1.5,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 30,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 30,
-        "avatarZoom": 1.95,
-        "focalPoint": "50% 30%",
-        "portraitZoom": 1.5,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 30
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -20598,7 +20604,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2196",
@@ -25381,18 +25387,20 @@
       "claimed": false,
       "primaryCategory": "Hindi",
       "photo": {
-        "url": "https://static.iwmbuzz.com/wp-content/uploads/2022/09/katrina-kaifs-recent-instagram-feeds-are-a-treat-to-watch-check-out-7.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/katrina-kaif.svg",
         "verified": true,
-        "zoom": 1.7,
-        "horizontal": 28,
-        "vertical": 18,
-        "avatarX": 28,
-        "avatarY": 18,
-        "avatarZoom": 2.21,
-        "focalPoint": "28% 18%",
-        "portraitZoom": 1.7,
-        "portraitX": 28,
-        "portraitY": 18
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -25401,7 +25409,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-2359",
