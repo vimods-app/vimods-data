@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.28-viral-40-genesis-escorihuela-direct",
-  "updatedAt": "2026-12-29T01:37:10Z",
+  "version": "2026.12.28-viral-41-melissa-m-direct",
+  "updatedAt": "2026-12-29T01:39:28Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 40,
+    "viral": 41,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 35137,
-      "sha256": "58cb4a97fe0736c2c905f21e9b12b0127b2b63c5614219dba1f7026c8dd3efdc"
+      "bytes": 36095,
+      "sha256": "7ac492d8dfa68a4c39e5a3f77d6fb85d8a1f92541e0a67f09b250c81d71ef3df"
     },
     "requested.json": {
       "bytes": 578,
