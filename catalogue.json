@@ -15893,18 +15893,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://modelhurd.com/picture/33d24bf6ee518bf37f461a9e871f0020.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/jessica-hernandez.svg",
         "verified": true,
-        "zoom": 1.5,
-        "horizontal": 42,
-        "vertical": 18,
-        "avatarX": 42,
-        "avatarY": 18,
-        "avatarZoom": 1.95,
-        "focalPoint": "42% 18%",
-        "portraitZoom": 1.5,
-        "portraitX": 42,
-        "portraitY": 18
+        "zoom": 1,
+        "horizontal": 50,
+        "vertical": 50,
+        "avatarX": 50,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
+        "portraitX": 50,
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -15913,7 +15915,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-26",
