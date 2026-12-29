@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.29-letter-r-done",
- "generatedAt": "2026-12-29T17:43:10Z",
+ "version": "2026.12.29-letter-p-done",
+ "generatedAt": "2026-12-29T17:51:23Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -23110,19 +23110,20 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": "https://img.boredpanda.com/unsafe/rs:fit:750:0/q:70/aHR0cHM6Ly9zdGF0aWMuYm9yZWRwYW5kYS5jb20vYmxvZy93cC1jb250ZW50L3VwbG9hZHMvMjAyNi8wOC82M2FkZjAxMS04MzVjLTRhOGUtYWZiNC0zYjAxMjYwOGM4NmYtNmE3NDUyZmE4NmYyNl9fNzAwLmpwZw.webp",
+    "url": "https://vimods-app.github.io/vimods-data/models/paige-lilian.svg",
     "verified": true,
-    "zoom": 1.4,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 25,
-    "focalPoint": "50% 25%",
-    "portraitZoom": 1.4,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 25,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 15.3,
-    "avatarY": 10.2,
-    "avatarZoom": 1.76
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23131,7 +23132,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2342",
@@ -23142,18 +23143,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://images.filmibeat.com/ph-big/2023/05/palak-tiwari_168295811850.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/palak-tiwari.svg",
     "verified": true,
-    "zoom": 1.3,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 25,
-    "avatarX": 50,
-    "avatarY": 25,
-    "avatarZoom": 1.69,
-    "focalPoint": "50% 25%",
-    "portraitZoom": 1.3,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 25
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23162,7 +23165,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-paloma-elsesser",
@@ -23173,18 +23176,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Guests_at_the_2026_Met_Gala_147_%28cropped%29.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/paloma-elsesser.svg",
     "verified": true,
-    "zoom": 1.05,
-    "horizontal": 7.0,
-    "vertical": 0,
-    "avatarX": 7.2,
-    "avatarY": 10.8,
-    "avatarZoom": 1.05,
-    "focalPoint": "7.0% 0%",
-    "portraitZoom": 1.05,
-    "portraitX": 7.0,
-    "portraitY": 0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23193,7 +23198,7 @@
     }
    },
    "addedAt": "2026-12-26",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-pamela-anderson",
@@ -23204,18 +23209,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg/960px-Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/pamela-anderson.svg",
     "verified": true,
-    "zoom": 1.08,
-    "horizontal": 100,
-    "vertical": 0,
-    "avatarX": 99.6,
-    "avatarY": 18.4,
-    "avatarZoom": 1.14,
-    "focalPoint": "100% 0%",
-    "portraitZoom": 1.08,
-    "portraitX": 100,
-    "portraitY": 0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23224,7 +23231,7 @@
     }
    },
    "addedAt": "2026-12-26",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2259",
@@ -23259,18 +23266,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://vimods.app/vimods/models/mod-361.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/paris-nicole.svg",
     "verified": true,
-    "zoom": 1.3,
-    "horizontal": 51.4,
-    "vertical": 0,
-    "avatarX": 51.3,
-    "avatarY": 8.6,
-    "avatarZoom": 1.73,
-    "focalPoint": "51.4% 0%",
-    "portraitZoom": 1.3,
-    "portraitX": 51.4,
-    "portraitY": 0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23283,7 +23292,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2454",
@@ -23294,18 +23303,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://images.filmibeat.com/ph-big/2021/10/actress-parvati-nair-new-stylish-stills-see-instagram-post_1634646253140.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/parvati-nair.svg",
     "verified": true,
-    "zoom": 1.3,
-    "horizontal": 52,
-    "vertical": 28,
-    "avatarX": 52,
-    "avatarY": 28,
-    "avatarZoom": 1.69,
-    "focalPoint": "52% 28%",
-    "portraitZoom": 1.3,
-    "portraitX": 52,
-    "portraitY": 28
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23314,7 +23325,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2172",
@@ -23402,19 +23413,20 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": "https://i.servimg.com/u/f10/19/61/56/00/23654711.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/paula-montes.svg",
     "verified": true,
-    "zoom": 1.0,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 22,
-    "focalPoint": "50% 22%",
-    "portraitZoom": 1.0,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 22,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 28.0,
-    "avatarY": 5.9,
-    "avatarZoom": 1.29
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23423,7 +23435,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-28",
@@ -23465,18 +23477,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://vimods.app/vimods/models/mod-411.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/paulina-robles.svg",
     "verified": true,
-    "zoom": 1.45,
-    "horizontal": 35.1,
-    "vertical": 0,
-    "avatarX": 37.4,
-    "avatarY": 13.4,
-    "avatarZoom": 1.87,
-    "focalPoint": "35.1% 0%",
-    "portraitZoom": 1.45,
-    "portraitX": 35.1,
-    "portraitY": 0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23489,7 +23503,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-301",
@@ -23531,18 +23545,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://dynastyseries.com/wp-content/2026/02/Queen-Pee-@queenpee-x-Facet-001046.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/pilar.svg",
     "verified": true,
-    "zoom": 1.5,
-    "horizontal": 55,
-    "vertical": 28,
-    "avatarX": 55,
-    "avatarY": 28,
-    "avatarZoom": 1.95,
-    "focalPoint": "55% 28%",
-    "portraitZoom": 1.5,
-    "portraitX": 55,
-    "portraitY": 28
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23551,7 +23567,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-109",
@@ -23593,18 +23609,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://celebcenter.net/wp-content/uploads/2022/09/Pranjal-Dahiya-Model.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/pranjal-dahiya.svg",
     "verified": true,
-    "zoom": 1.25,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 28,
-    "avatarX": 50,
-    "avatarY": 28,
-    "avatarZoom": 1.62,
-    "focalPoint": "50% 28%",
-    "portraitZoom": 1.25,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 28
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23613,7 +23631,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-precious-lee",
@@ -23624,18 +23642,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://imgix.bustle.com/uploads/image/2022/8/22/adb3bec5-5833-4e9c-9435-8ae3851e3856-wm202204covr5.jpg?w=374&h=486&fit=crop&crop=focalpoint&dpr=2&fp-x=0.508&fp-y=0.1118",
+    "url": "https://vimods-app.github.io/vimods-data/models/precious-lee.svg",
     "verified": true,
-    "zoom": 3.0,
-    "horizontal": 50.8,
-    "vertical": 0,
-    "avatarX": 50.8,
-    "avatarY": 0.7,
-    "avatarZoom": 3.0,
-    "focalPoint": "50.8% 0%",
-    "portraitZoom": 3.0,
-    "portraitX": 50.8,
-    "portraitY": 0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23644,7 +23664,7 @@
     }
    },
    "addedAt": "2026-12-26",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2370",
@@ -23655,18 +23675,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://www.suryanfm.in/wp-content/uploads/2025/03/preity-mukhundhan-1.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/preity-mukhundhan.svg",
     "verified": true,
-    "zoom": 1.1,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 32,
-    "avatarX": 50,
-    "avatarY": 32,
-    "avatarZoom": 1.43,
-    "focalPoint": "50% 32%",
-    "portraitZoom": 1.1,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 32
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23675,7 +23697,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-134",
@@ -23686,18 +23708,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://dynastyseries.com/wp-content/2020/08/Sicily-@sicilydabosss-x-Pedro-Rolle-Jr.-000698.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/pretti-sicily.svg",
     "verified": true,
-    "zoom": 1.35,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 25,
-    "avatarX": 50,
-    "avatarY": 25,
-    "avatarZoom": 1.76,
-    "focalPoint": "50% 25%",
-    "portraitZoom": 1.35,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 25
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23706,7 +23730,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-71",
@@ -23748,19 +23772,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://www.iwmbuzz.com/wp-content/uploads/2025/08/priyanka-chahar-choudhary-glows-in-sunshine-yellow-look-5.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/priyanka-chahar-choudhary.svg",
     "verified": true,
-    "zoom": 1.35,
-    "horizontal": 68,
-    "vertical": 28,
-    "focalPoint": "68% 28%",
-    "portraitZoom": 1.35,
-    "portraitX": 68,
-    "portraitY": 28,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 46.9,
-    "avatarY": 0.1,
-    "avatarZoom": 1.23
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -23769,7 +23794,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2382",
