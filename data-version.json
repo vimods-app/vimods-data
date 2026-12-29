@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-top100-batch-96-100",
-  "updatedAt": "2026-12-29T06:17:10Z",
+  "version": "2026.12.28-top100-fix-57",
+  "updatedAt": "2026-12-29T06:17:51Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1387902,
-      "sha256": "6413869808f5231252b6e2aca03a9897ef85b4a25c375985d25eb8efcaaa6800"
+      "bytes": 1387932,
+      "sha256": "ea319bc1106e57df917b68ac954180f251dc10a61ffcc9a8af12dd97547813f6"
     },
     "viral.json": {
       "bytes": 43486,
