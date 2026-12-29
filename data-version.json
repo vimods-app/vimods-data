@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-viral-48-ibtissem-shelby-2-hosted",
-  "updatedAt": "2026-12-29T02:58:02Z",
+  "version": "2026.12.28-viral-48-source-validation-fix",
+  "updatedAt": "2026-12-29T02:59:50Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 42591,
-      "sha256": "f64cac1014c76909ce9d088caca43cf3ace2b87449adf17ebb5ef040f9cba5ac"
+      "bytes": 42635,
+      "sha256": "b46cf686e9745e237f8d1c53478bb23a3189bb7e9726574bb8b3cb15ba750527"
     },
     "requested.json": {
       "bytes": 578,

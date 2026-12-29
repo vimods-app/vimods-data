@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28-viral-48-ibtissem-shelby-2-hosted",
+  "version": "2026.12.28-viral-48-source-validation-fix",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -730,9 +730,9 @@
     {
       "id": "x-2135073555943407926",
       "title": "Lady Tassha",
-      "event": "Viral on X",
+      "event": "Viral on TikTok",
       "category": "Reality",
-      "sourceUrl": "https://x.com/notildagain/status/2135073555943407926",
+      "sourceUrl": "https://www.tiktok.com/@ukukfunny0/video/7723152264629701918",
       "platform": "TikTok",
       "cast": [
         {
@@ -774,7 +774,7 @@
       "title": "Ayisha Diaz",
       "event": "Viral on TikTok",
       "category": "Reality",
-      "sourceUrl": "https://www.tiktok.com/@ayishadiaz0",
+      "sourceUrl": "https://www.tiktok.com/@therealroc/video/7242666754793573674",
       "platform": "TikTok",
       "cast": [
         {
@@ -856,7 +856,7 @@
       "title": "Jada Kingdom",
       "event": "Viral on X",
       "category": "Reality",
-      "sourceUrl": "https://www.instagram.com/jadakingdom/",
+      "sourceUrl": "https://x.com/ddun88/status/2134428177212604877",
       "platform": "X",
       "cast": [
         {
