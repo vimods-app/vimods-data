@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-69-mamijayx2-hosted",
-  "updatedAt": "2026-12-29T22:32:58Z",
+  "version": "2026.12.29-viral-70-willow-harper-hosted",
+  "updatedAt": "2026-12-29T22:34:18Z",
   "counts": {
     "videos": 743,
     "models": 920,
     "artists": 395,
-    "viral": 69,
+    "viral": 70,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "18cc35165832a6193fc4060de64439095f5fc577cf0bb3994f719c3fe0b6a33e"
     },
     "viral.json": {
-      "bytes": 66720,
-      "sha256": "e742351f5e093628dd7524abc893b3c7d520a6ece41d2022f9604b0a24fea03d"
+      "bytes": 68073,
+      "sha256": "1f3ea1330c53a8367590ad25ca529fa0d03187c1132870da2b0edbb03f43f805"
     },
     "requested.json": {
       "bytes": 578,

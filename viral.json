@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29-viral-69-mamijayx2-hosted",
+  "version": "2026.12.29-viral-70-willow-harper-hosted",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -1409,6 +1409,27 @@
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T22:32:58Z",
       "publishedAt": "2026-10-31T00:00:00Z"
+    },
+    {
+      "id": "instagram-Dcw-mlvJbui",
+      "title": "Willow Harper",
+      "event": "Viral on Instagram",
+      "category": "Influencer",
+      "sourceUrl": "https://www.instagram.com/reel/Dcw-mlvJbui/",
+      "platform": "Instagram",
+      "cast": [
+        {
+          "name": "Willow Harper",
+          "instagram": "thewilllowharper"
+        }
+      ],
+      "note": "Marzan supplied IG reel, own page exception. Verified uploader Willow Harper @thewilllowharper, caption hiii @thewilllowharper, Sep 2 2026, 144,983 likes, 2,137 comments. Highest source checked yt-dlp DASH 1440x2560 vp9 12,178k video 67k audio, 60fps. Hosted direct h264 1080x1920 HD, 3,755k video, 7.3 seconds, downscaled from 1440 source only for hosted push size. Checked frames adult tattooed woman walking outdoor mall in clothed patterned mini dress, cleavage, no nudity or sexual act, not explicit, background adults only no prominent minor, real footage, no AI label or obvious AI signs. Credit and removal link supplied.",
+      "videoUrl": "https://vimods.app/api/viral-video/willow-harper.mp4",
+      "creditName": "Willow Harper (@thewilllowharper)",
+      "creditUrl": "https://www.instagram.com/thewilllowharper/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T22:34:18Z",
+      "publishedAt": "2026-09-02T00:00:00Z"
     }
   ]
 }
