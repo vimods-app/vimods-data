@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.28-viral-47-kelly-jammy-madison-direct",
-  "updatedAt": "2026-12-29T02:16:07Z",
+  "version": "2026.12.28-viral-48-ibtissem-shelby-2-hosted",
+  "updatedAt": "2026-12-29T02:58:02Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 47,
+    "viral": 48,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 41639,
-      "sha256": "bbb49c6e280c1e9a5611d791c5ae5859c95af983d8055dd9bf812ba9942826d6"
+      "bytes": 42591,
+      "sha256": "f64cac1014c76909ce9d088caca43cf3ace2b87449adf17ebb5ef040f9cba5ac"
     },
     "requested.json": {
       "bytes": 578,
