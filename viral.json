@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29-viral-70-willow-harper-hosted",
+  "version": "2026.12.29-viral-71-larissa-lopez-hosted",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -1430,6 +1430,27 @@
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T22:34:18Z",
       "publishedAt": "2026-09-02T00:00:00Z"
+    },
+    {
+      "id": "instagram-Dha8NZNJE-Y",
+      "title": "Larissa Lopez",
+      "event": "Viral on Instagram",
+      "category": "Athlete",
+      "sourceUrl": "https://www.instagram.com/reel/Dha8NZNJE-Y/",
+      "platform": "Instagram",
+      "cast": [
+        {
+          "name": "Larissa Lopez",
+          "instagram": "eularissalopez_"
+        }
+      ],
+      "note": "Marzan supplied IG reel, own page exception. Verified @eularissalopez_, uploader Larissa Lopez, on screen text Larissa 19 anos Amo volei, Dec 26 2026, 14954 likes, 339 comments. Highest source yt-dlp DASH 1080x1920, 1248k video, 83k audio, 7.0 seconds. Hosted direct h264 720x1280 HD, 2067k video, 97k audio, downscaled from 1080 source for hosted push size. Checked frames adult volleyball player in clothed black top and white shorts playing indoor match, background players distant no minor focus, no nudity or sexual act, not explicit, real footage, no AI label or obvious AI signs. Credit and removal link supplied.",
+      "videoUrl": "https://vimods.app/api/viral-video/larissa-lopez.mp4",
+      "creditName": "Larissa Lopez (@eularissalopez_)",
+      "creditUrl": "https://www.instagram.com/eularissalopez_/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T22:39:55Z",
+      "publishedAt": "2026-12-26T00:00:00Z"
     }
   ]
 }
