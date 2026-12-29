@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.29-rosa-manni-kendal-framed-v2-done",
- "generatedAt": "2026-12-29T07:20:07Z",
+ "version": "2026.12.29-alysa-liu-daphne-joy-done",
+ "generatedAt": "2026-12-29T07:41:54Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -3881,7 +3881,7 @@
     }
    },
    "addedAt": "2026-12-28",
-   "updatedAt": "2026-12-28"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-233",
