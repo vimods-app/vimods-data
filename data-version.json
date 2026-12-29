@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-75-giuliana-cabrazia-hosted",
-  "updatedAt": "2026-12-29T22:58:28Z",
+  "version": "2026.12.29-viral-76-aishah-sofey-hosted",
+  "updatedAt": "2026-12-29T23:00:03Z",
   "counts": {
     "videos": 743,
     "models": 920,
     "artists": 395,
-    "viral": 75,
+    "viral": 76,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "9e5b15755a89ab6369e43a8aa209190e485e3e13b89c0d7c7a0ec06134e4346a"
     },
     "viral.json": {
-      "bytes": 74316,
-      "sha256": "42c347acd86e57c9a6be46299c8cfa1439b9eb462b976a7d88b48a974fd7163b"
+      "bytes": 75679,
+      "sha256": "9b6df0edcff022320bd50c14015b631bde9bb66c0a2eb271fe6432942dbb01ce"
     },
     "requested.json": {
       "bytes": 578,

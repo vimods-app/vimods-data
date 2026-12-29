@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29-viral-75-giuliana-cabrazia-hosted",
+  "version": "2026.12.29-viral-76-aishah-sofey-hosted",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -1534,6 +1534,26 @@
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T22:49:41Z",
       "publishedAt": "2026-12-23T00:00:00Z"
+    },
+    {
+      "id": "instagram-DhOvkbqpUcd",
+      "title": "Aishah Sofey",
+      "event": "Viral on Instagram",
+      "category": "Influencer",
+      "sourceUrl": "https://www.instagram.com/reel/DhOvkbqpUcd/",
+      "platform": "Instagram",
+      "cast": [
+        {
+          "name": "Aishah Sofey",
+          "instagram": "aishahssofey"
+        }
+      ],
+      "note": "Marzan supplied IG reel, own page exception. Reel metadata Aishah Sofey @aishahssofey, Dec 17 2026, 27K likes, 292 comments. Adult influencer age 24 per public bios. Second woman in clip unidentified, cast and reveal Aishah only. Highest source checked: yt-dlp audience restricted, gallery-dl 401, social lookup empty author, IG reel download tool returned 720x1280 h264 30fps, 1554k video, 83k audio, 7.1 seconds, hosted original quality stream copy no downscale no upscale. Checked frames two adult women dancing indoors in clothed long fitted dresses, suggestive fit, no nudity or sexual act, not explicit, no minor in frame, real footage, no AI label or obvious AI signs. Credit and removal link supplied.",
+      "videoUrl": "https://vimods.app/api/viral-video/aishah-sofey.mp4",
+      "creditName": "Aishah Sofey (@aishahssofey)",
+      "creditUrl": "https://www.instagram.com/aishahssofey/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T23:00:03Z"
     }
   ]
 }
