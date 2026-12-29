@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.29-letters-j-a-holds-done",
- "generatedAt": "2026-12-29T19:08:23Z",
+ "version": "2026.12.29-daily-adds",
+ "generatedAt": "2026-12-29T19:17:45Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -2723,9 +2723,84 @@
    "name": "Tems",
    "primaryCategory": "UK",
    "addedAt": "2026-12-28"
+  },
+  {
+   "id": "art-f3miii",
+   "slug": "f3miii",
+   "name": "F3miii",
+   "primaryCategory": "UK",
+   "addedAt": "2026-12-29"
+  },
+  {
+   "id": "art-shreya-ghoshal",
+   "slug": "shreya-ghoshal",
+   "name": "Shreya Ghoshal",
+   "primaryCategory": "Hindi",
+   "addedAt": "2026-12-29"
+  },
+  {
+   "id": "art-sajjan-adeeb",
+   "slug": "sajjan-adeeb",
+   "name": "Sajjan Adeeb",
+   "primaryCategory": "Punjabi",
+   "addedAt": "2026-12-29"
+  },
+  {
+   "id": "art-victony",
+   "slug": "victony",
+   "name": "Victony",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2026-12-29"
+  },
+  {
+   "id": "art-summer-walker",
+   "slug": "summer-walker",
+   "name": "Summer Walker",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2026-12-29"
+  },
+  {
+   "id": "art-ed-sheeran",
+   "slug": "ed-sheeran",
+   "name": "Ed Sheeran",
+   "primaryCategory": "Hindi",
+   "addedAt": "2026-12-29"
   }
  ],
  "models": [
+  {
+   "id": "mod-aanvi-khaira",
+   "slug": "aanvi-khaira",
+   "name": "Aanvi Khaira",
+   "initials": "AK",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Punjabi",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/aanvi-khaira.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "portraitLocked": true,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "aanvikhaira",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-29",
+   "updatedAt": "2026-12-29"
+  },
   {
    "id": "mod-2364",
    "slug": "aastha-gill",
@@ -21690,6 +21765,39 @@
    "updatedAt": "2026-12-26"
   },
   {
+   "id": "mod-missy-keating",
+   "slug": "missy-keating",
+   "name": "Missy Keating",
+   "initials": "MK",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "UK",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/missy-keating.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "portraitLocked": true,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "missyykeating",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-29",
+   "updatedAt": "2026-12-29"
+  },
+  {
    "id": "mod-mona-tougaard",
    "slug": "mona-tougaard",
    "name": "Mona Tougaard",
@@ -22289,6 +22397,39 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-26"
+  },
+  {
+   "id": "mod-nancy-isime",
+   "slug": "nancy-isime",
+   "name": "Nancy Isime",
+   "initials": "NI",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/nancy-isime.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "portraitLocked": true,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "nancyisimeofficial",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-29",
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-naomi-campbell",
@@ -27685,6 +27826,39 @@
     }
    },
    "addedAt": "2026-12-22",
+   "updatedAt": "2026-12-29"
+  },
+  {
+   "id": "mod-shraddha-kapoor",
+   "slug": "shraddha-kapoor",
+   "name": "Shraddha Kapoor",
+   "initials": "SK",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hindi",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/shraddha-kapoor.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "portraitLocked": true,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "shraddhakapoor",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-29",
    "updatedAt": "2026-12-29"
   },
   {
@@ -56414,6 +56588,157 @@
      "label": "Confirmed",
      "sourceUrl": "https://www.instagram.com/p/DTTXlXbjHVN/",
      "sourceName": "Candice"
+    }
+   ],
+   "isThrowback": false
+  },
+  {
+   "id": "vid-f3miii-miss-gorgeous",
+   "slug": "f3miii-miss-gorgeous",
+   "title": "MISS GORGEOUS",
+   "youtubeId": "n1jAN-pThTA",
+   "category": "UK",
+   "artistIds": [
+    "art-f3miii"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2026-12-25",
+   "addedAt": "2026-12-29",
+   "duration": "0:00",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/n1jAN-pThTA/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-missy-keating",
+     "role": "Lead",
+     "label": "Confirmed"
+    }
+   ],
+   "isThrowback": false
+  },
+  {
+   "id": "vid-shreya-ghoshal-tu-hai-maya",
+   "slug": "shreya-ghoshal-tu-hai-maya",
+   "title": "Tu Hai Maya",
+   "youtubeId": "XFG9xjrq4EE",
+   "category": "Hindi",
+   "artistIds": [
+    "art-shreya-ghoshal"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2026-12-17",
+   "addedAt": "2026-12-29",
+   "duration": "0:00",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/XFG9xjrq4EE/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-shraddha-kapoor",
+     "role": "Lead",
+     "label": "Confirmed"
+    }
+   ],
+   "isThrowback": false
+  },
+  {
+   "id": "vid-arijit-singh-tu-mil-jaaye",
+   "slug": "arijit-singh-tu-mil-jaaye",
+   "title": "Tu Mil Jaaye",
+   "youtubeId": "BPZkZpGMpXA",
+   "category": "Hindi",
+   "artistIds": [
+    "art-332"
+   ],
+   "featuredArtistIds": [
+    "art-ed-sheeran",
+    "art-341"
+   ],
+   "releaseDate": "2026-11-02",
+   "addedAt": "2026-12-29",
+   "duration": "0:00",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/BPZkZpGMpXA/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2356",
+     "role": "Lead",
+     "label": "Confirmed"
+    }
+   ],
+   "isThrowback": false
+  },
+  {
+   "id": "vid-sajjan-adeeb-yaar-jeonde-rehn",
+   "slug": "sajjan-adeeb-yaar-jeonde-rehn",
+   "title": "Yaar Jeonde Rehn",
+   "youtubeId": "R79ONX93p14",
+   "category": "Punjabi",
+   "artistIds": [
+    "art-sajjan-adeeb"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2026-12-02",
+   "addedAt": "2026-12-29",
+   "duration": "0:00",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/R79ONX93p14/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-aanvi-khaira",
+     "role": "Female Lead",
+     "label": "Confirmed"
+    }
+   ],
+   "isThrowback": false
+  },
+  {
+   "id": "vid-victony-slick-remix",
+   "slug": "victony-slick-remix",
+   "title": "SLICK Remix",
+   "youtubeId": "ksnN8PMf30I",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-victony"
+   ],
+   "featuredArtistIds": [
+    "art-117",
+    "art-summer-walker"
+   ],
+   "releaseDate": "2026-10-16",
+   "addedAt": "2026-12-29",
+   "duration": "0:00",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/ksnN8PMf30I/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-nancy-isime",
+     "role": "Lead",
+     "label": "Confirmed"
     }
    ],
    "isThrowback": false
