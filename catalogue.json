@@ -11583,18 +11583,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://www.tinyfacet.com/wp-content/uploads/2017/11/Karla-Jara.jpg",
+        "url": "https://vimods-app.github.io/vimods-data/models/karla-jara.svg",
         "verified": true,
-        "zoom": 1.4,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 25,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 25,
-        "avatarZoom": 1.82,
-        "focalPoint": "50% 25%",
-        "portraitZoom": 1.4,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 25
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -11611,7 +11613,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-164",
