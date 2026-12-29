@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.28-viral-44-aleaa-rose-direct",
-  "updatedAt": "2026-12-29T01:47:44Z",
+  "version": "2026.12.28-viral-47-kelly-jammy-madison-direct",
+  "updatedAt": "2026-12-29T02:16:07Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 44,
+    "viral": 47,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 38845,
-      "sha256": "24c1450891f98c0a98be935c124a694887a71987426b614c43670d8f93cfa966"
+      "bytes": 41639,
+      "sha256": "bbb49c6e280c1e9a5611d791c5ae5859c95af983d8055dd9bf812ba9942826d6"
     },
     "requested.json": {
       "bytes": 578,
