@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-top100-batch-51-70",
-  "updatedAt": "2026-12-29T06:13:06Z",
+  "version": "2026.12.28-top100-angela-xandra",
+  "updatedAt": "2026-12-29T06:13:24Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1387585,
-      "sha256": "71eeada07d357cb100099722de927a0cefe0a8da30855a0870c298c5f076df8a"
+      "bytes": 1387584,
+      "sha256": "7f97c7f20e5ba95aeabf8760ac2b0617aed0063f540d7c6f95963505dd60a67b"
     },
     "viral.json": {
       "bytes": 43486,
