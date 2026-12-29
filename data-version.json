@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-trending-better-photos-framing",
-  "updatedAt": "2026-12-29T04:09:33Z",
+  "version": "2026.12.28-trending-face-target-redo",
+  "updatedAt": "2026-12-29T04:35:00Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1194278,
-      "sha256": "820edced02ba947faa011e220df9600e53055c246be3be92bd38d40f0d2e3bec"
+      "bytes": 1386904,
+      "sha256": "78b1e69523d68e2931dc02c280cbe11217cd9186d73287dd8b11a8f0fae5ef90"
     },
     "viral.json": {
       "bytes": 43486,
