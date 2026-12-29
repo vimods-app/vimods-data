@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.28-viral-43-jada-kingdom-direct",
-  "updatedAt": "2026-12-29T01:47:04Z",
+  "version": "2026.12.28-viral-44-aleaa-rose-direct",
+  "updatedAt": "2026-12-29T01:47:44Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 43,
+    "viral": 44,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "96c1a5ebec3ff2e22e517bc3fab7a0563958befc13d8481816c68d40395f10fe"
     },
     "viral.json": {
-      "bytes": 37865,
-      "sha256": "a3a17a877d6d5943c78a306a48a6f70a023dcf373aa29341c00335125526842f"
+      "bytes": 38845,
+      "sha256": "24c1450891f98c0a98be935c124a694887a71987426b614c43670d8f93cfa966"
     },
     "requested.json": {
       "bytes": 578,
