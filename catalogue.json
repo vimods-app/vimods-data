@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.29-letter-o-done",
- "generatedAt": "2026-12-29T17:52:05Z",
+ "version": "2026.12.29-letter-n-done",
+ "generatedAt": "2026-12-29T17:52:28Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -21721,18 +21721,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://www.theviralunion.com/wp-content/uploads/2025/12/Nagma-Mirajkar.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/nagma-mirajkar.svg",
     "verified": true,
-    "zoom": 1.4,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 28,
-    "avatarX": 50,
-    "avatarY": 28,
-    "avatarZoom": 1.82,
-    "focalPoint": "50% 28%",
-    "portraitZoom": 1.4,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 28
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -21741,7 +21743,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-201",
@@ -21783,18 +21785,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Naomi_Campbell_Cannes_2018.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/naomi-campbell.svg",
     "verified": true,
-    "zoom": 1.11,
-    "horizontal": 39.3,
-    "vertical": 0,
-    "avatarX": 0.7,
-    "avatarY": 0.9,
-    "avatarZoom": 1.02,
-    "focalPoint": "39.3% 0%",
-    "portraitZoom": 1.11,
-    "portraitX": 39.3,
-    "portraitY": 0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -21803,7 +21807,7 @@
     }
    },
    "addedAt": "2026-12-26",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-naomika-saran",
@@ -21814,18 +21818,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://cf-images.assettype.com/deccanherald%2F2026-11-23%2Fixobswr5%2FNaomika.jpg?rect=0%2C0%2C1350%2C1800",
+    "url": "https://vimods-app.github.io/vimods-data/models/naomika-saran.svg",
     "verified": true,
-    "zoom": 1.2,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 32,
-    "focalPoint": "50% 32%",
-    "portraitZoom": 1.2,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 32,
+    "portraitY": 50,
+    "portraitLocked": true,
     "avatarX": 50,
-    "avatarY": 27,
-    "avatarZoom": 1.6
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -21834,7 +21840,7 @@
     }
    },
    "addedAt": "2026-12-28",
-   "updatedAt": "2026-12-28"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-385",
@@ -21876,18 +21882,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://filmymantra.com/wp-content/uploads/2015/04/Nargis-Fakhri-filmymantra.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/nargis-fakhri.svg",
     "verified": true,
-    "zoom": 1.4,
-    "horizontal": 52,
-    "vertical": 35,
-    "avatarX": 52,
-    "avatarY": 35,
-    "avatarZoom": 1.82,
-    "focalPoint": "52% 35%",
-    "portraitZoom": 1.4,
-    "portraitX": 52,
-    "portraitY": 35
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -21896,7 +21904,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-362",
@@ -21907,18 +21915,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://fanpagepress.net/m/N/Nastassia-Smith-picture-1.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/nastassia-smith.svg",
     "verified": true,
-    "zoom": 1.4,
-    "horizontal": 55,
-    "vertical": 32,
-    "avatarX": 55,
-    "avatarY": 32,
-    "avatarZoom": 1.82,
-    "focalPoint": "55% 32%",
-    "portraitZoom": 1.4,
-    "portraitX": 55,
-    "portraitY": 32
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -21931,7 +21941,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-300",
@@ -21942,18 +21952,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://www.acmodasi.in/amdb/images/persons/w1280/266/26/nastasya-generalova-337092.webp",
+    "url": "https://vimods-app.github.io/vimods-data/models/nastasya-generalova.svg",
     "verified": true,
-    "zoom": 1.3,
-    "horizontal": 52,
-    "vertical": 32,
-    "avatarX": 52,
-    "avatarY": 32,
-    "avatarZoom": 1.69,
-    "focalPoint": "52% 32%",
-    "portraitZoom": 1.3,
-    "portraitX": 52,
-    "portraitY": 32
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -21962,7 +21974,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-natacha-ellie",
@@ -21973,18 +21985,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://m.media-amazon.com/images/M/MV5BYTZhYTMzYzEtY2VjYy00NzBiLWIzZmQtYmNmMmE5NjAwY2IyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/natacha-ellie.svg",
     "verified": true,
-    "zoom": 1.6,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 25,
-    "focalPoint": "50% 25%",
-    "portraitZoom": 1.6,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 25,
+    "portraitY": 50,
+    "portraitLocked": true,
     "avatarX": 50,
-    "avatarY": 25,
-    "avatarZoom": 2
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -21993,7 +22007,7 @@
     }
    },
    "addedAt": "2026-12-27",
-   "updatedAt": "2026-12-27"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-177",
@@ -22031,18 +22045,20 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": "https://allstarbio.com/wp-content/uploads/2018/12/Natalia-Barulich-Photo.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/natalia-barulich.svg",
     "verified": true,
-    "zoom": 1.6,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 36,
-    "avatarX": 50,
-    "avatarY": 36,
-    "avatarZoom": 2.08,
-    "focalPoint": "50% 36%",
-    "portraitZoom": 1.6,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 36
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22051,7 +22067,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-226",
@@ -22062,18 +22078,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://vimods.app/vimods/models/mod-226.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/natalia-skye.svg",
     "verified": true,
-    "zoom": 1.43,
-    "horizontal": 53.6,
-    "vertical": 0,
-    "avatarX": 54.4,
-    "avatarY": 0.3,
-    "avatarZoom": 1.39,
-    "focalPoint": "53.6% 0%",
-    "portraitZoom": 1.43,
-    "portraitX": 53.6,
-    "portraitY": 0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22082,7 +22100,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-413",
@@ -22093,18 +22111,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://vimods.app/vimods/models/mod-413.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/natalie-salcedo.svg",
     "verified": true,
-    "zoom": 1.4,
-    "horizontal": 73.0,
-    "vertical": 0,
-    "avatarX": 65.4,
-    "avatarY": 12.9,
-    "avatarZoom": 1.74,
-    "focalPoint": "73.0% 0%",
-    "portraitZoom": 1.4,
-    "portraitX": 73.0,
-    "portraitY": 0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22113,7 +22133,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2365",
@@ -22124,18 +22144,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://antmgmt-bucket.s3.eu-north-1.amazonaws.com/ant-talent-backend/uploads/documents/images/8896/webp/1793296115_6ae386f3231f3.webp",
+    "url": "https://vimods-app.github.io/vimods-data/models/natasa-stankovic.svg",
     "verified": true,
-    "zoom": 1.15,
-    "horizontal": 45,
-    "vertical": 25,
-    "avatarX": 45,
-    "avatarY": 25,
-    "avatarZoom": 1.49,
-    "focalPoint": "45% 25%",
-    "portraitZoom": 1.15,
-    "portraitX": 45,
-    "portraitY": 25
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22144,7 +22166,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2367",
@@ -22160,14 +22182,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -22177,7 +22199,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-28"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-168",
@@ -22188,18 +22210,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://www.gethucinema.com/wp-content/uploads/2024/06/Nathalia-Castellon-2-NQwUL57714.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/nathalia-castellon.svg",
     "verified": true,
-    "zoom": 1.4,
-    "horizontal": 52,
-    "vertical": 30,
-    "avatarX": 52,
-    "avatarY": 30,
-    "avatarZoom": 1.82,
-    "focalPoint": "52% 30%",
-    "portraitZoom": 1.4,
-    "portraitX": 52,
-    "portraitY": 30
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22208,7 +22232,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2109",
@@ -22219,18 +22243,20 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": "https://m.media-amazon.com/images/M/MV5BZTU3NjVmMmUtZjc2Ni00ZjE3LWIxZTctNGY2NWI5Mzk2NGRjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/natti-natasha.svg",
     "verified": true,
-    "zoom": 1.2,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 28,
-    "avatarX": 50,
-    "avatarY": 28,
-    "avatarZoom": 1.56,
-    "focalPoint": "50% 28%",
-    "portraitZoom": 1.2,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 28
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22243,7 +22269,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2275",
@@ -22320,14 +22346,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -22345,7 +22371,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-28"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2346",
@@ -22356,18 +22382,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://www.desibeauties.com/storage/2021/06/nehamalik335_178519699_949928512476101_7887736698609685600_n.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/neha-malik.svg",
     "verified": true,
-    "zoom": 1.25,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 28,
-    "avatarX": 50,
-    "avatarY": 28,
-    "avatarZoom": 1.62,
-    "focalPoint": "50% 28%",
-    "portraitZoom": 1.25,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 28
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22376,7 +22404,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2404",
@@ -22392,14 +22420,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -22409,7 +22437,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-28"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-363",
@@ -22456,14 +22484,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -22477,7 +22505,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-28"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-79",
@@ -22488,18 +22516,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://image.tmdb.org/t/p/original/iFyJM5kvWuiPNAIQNEM6lsDuBL6.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/nia-nacci.svg",
     "verified": true,
-    "zoom": 1.2,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 28,
-    "avatarX": 50,
-    "avatarY": 28,
-    "avatarZoom": 1.56,
-    "focalPoint": "50% 28%",
-    "portraitZoom": 1.2,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 28
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22508,7 +22538,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-27"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-330",
@@ -22609,18 +22639,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://storage-europe.mediaslide.com/models1/pictures/4913/24956/large-1675954438-ac1f39d25afe24987537232d0871fa82.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/nidhi-sunil.svg",
     "verified": true,
-    "zoom": 1.1,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 32,
-    "avatarX": 50,
-    "avatarY": 32,
-    "avatarZoom": 1.43,
-    "focalPoint": "50% 32%",
-    "portraitZoom": 1.1,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 32
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22629,7 +22661,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-358",
@@ -22640,18 +22672,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://d5ik1gor6xydq.cloudfront.net/sellers/1871283/179440109839253.webp",
+    "url": "https://vimods-app.github.io/vimods-data/models/niki-mcelroy.svg",
     "verified": true,
-    "zoom": 1.6,
-    "horizontal": 66,
-    "vertical": 40,
-    "avatarX": 66,
-    "avatarY": 40,
-    "avatarZoom": 2.08,
-    "focalPoint": "66% 40%",
-    "portraitZoom": 1.6,
-    "portraitX": 66,
-    "portraitY": 40
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22660,7 +22694,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2460",
@@ -22671,18 +22705,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://www.gethucinema.com/wp-content/uploads/2024/06/NikkeshaRangwala89-3nSiCl4448-1068x1335.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/nikkesha.svg",
     "verified": true,
-    "zoom": 1.8,
-    "horizontal": 52,
-    "vertical": 18,
-    "avatarX": 52,
-    "avatarY": 18,
-    "avatarZoom": 2.34,
-    "focalPoint": "52% 18%",
-    "portraitZoom": 1.8,
-    "portraitX": 52,
-    "portraitY": 18
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22695,7 +22731,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-27"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2407",
@@ -22706,18 +22742,20 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://jswtv.tv/wp-content/uploads/2022/09/10-Nikki-Tamboli-sizzling-pics-2.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/nikki-tamboli.svg",
     "verified": true,
-    "zoom": 1.6,
+    "zoom": 1,
     "horizontal": 50,
-    "vertical": 20,
-    "avatarX": 50,
-    "avatarY": 20,
-    "avatarZoom": 2.08,
-    "focalPoint": "50% 20%",
-    "portraitZoom": 1.6,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 20
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22726,7 +22764,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2344",
@@ -22742,14 +22780,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -22767,7 +22805,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-28"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2176",
@@ -22778,18 +22816,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://thatgrapejuice.net/wp-content/uploads/2019/08/normani.jpg.webp",
+    "url": "https://vimods-app.github.io/vimods-data/models/normani.svg",
     "verified": true,
-    "zoom": 1.3,
-    "horizontal": 55,
-    "vertical": 28,
-    "avatarX": 55,
-    "avatarY": 28,
-    "avatarZoom": 1.69,
-    "focalPoint": "55% 28%",
-    "portraitZoom": 1.3,
-    "portraitX": 55,
-    "portraitY": 28
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22798,7 +22838,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2341",
@@ -22809,18 +22849,20 @@
    "claimed": false,
    "primaryCategory": "Punjabi",
    "photo": {
-    "url": "https://media.chitrajyothy.com/media/2023/20230730/n_5_bb15310127.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/nupur-sanon.svg",
     "verified": true,
-    "zoom": 1.3,
-    "horizontal": 58,
-    "vertical": 26,
-    "avatarX": 58,
-    "avatarY": 26,
-    "avatarZoom": 1.69,
-    "focalPoint": "58% 26%",
-    "portraitZoom": 1.3,
-    "portraitX": 58,
-    "portraitY": 26
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22829,7 +22871,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-27"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-438",
@@ -22840,18 +22882,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://iv1.lisimg.com/image/20228510/740full-nurys-mateo.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/nurys-mateo.svg",
     "verified": true,
-    "zoom": 1.1,
-    "horizontal": 55,
-    "vertical": 35,
-    "avatarX": 55,
-    "avatarY": 35,
-    "avatarZoom": 1.43,
-    "focalPoint": "55% 35%",
-    "portraitZoom": 1.1,
-    "portraitX": 55,
-    "portraitY": 35
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -22868,7 +22912,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-2417",
@@ -22884,14 +22928,14 @@
     "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
     "focalPoint": "50% 50%",
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
     "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "avatarLocked": true
    },
    "handles": {
@@ -22905,7 +22949,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-28"
+   "updatedAt": "2026-12-29"
   },
   {
    "id": "mod-347",
