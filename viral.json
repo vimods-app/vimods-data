@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29-viral-52-cardi-india-megan",
+  "version": "2026.12.29-viral-53-cristina-tinahxplorez-hosted",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -1055,6 +1055,26 @@
       "creditUrl": "https://www.instagram.com/meganfox/",
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T15:26:02Z"
+    },
+    {
+      "id": "instagram-DhWEicLxgGe",
+      "title": "Cristina",
+      "event": "Viral on Instagram",
+      "category": "Reality",
+      "sourceUrl": "https://www.instagram.com/reel/DhWEicLxgGe/",
+      "platform": "Instagram",
+      "cast": [
+        {
+          "name": "Cristina",
+          "instagram": "tinahxplorez"
+        }
+      ],
+      "note": "Marzan supplied Instagram clip. Author Cristina @tinahxplorez, caption New Christmas Star Wars. Downloaded file hosted direct, reencoded 540x960 8.7 seconds. Checked frames clothed cosplay bodysuit at convention, suggestive, no nudity or sexual act, not explicit, consistent real footage, no AI label or obvious AI signs. Credit and removal link supplied.",
+      "videoUrl": "https://vimods.app/api/viral-video/cristina-tinahxplorez.mp4",
+      "creditName": "Cristina (@tinahxplorez)",
+      "creditUrl": "https://www.instagram.com/tinahxplorez/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T15:36:36Z"
     }
   ]
 }

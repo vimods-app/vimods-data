@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-52-cardi-india-megan",
-  "updatedAt": "2026-12-29T15:29:34Z",
+  "version": "2026.12.29-viral-53-cristina-tinahxplorez-hosted",
+  "updatedAt": "2026-12-29T15:36:36Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 52,
+    "viral": 53,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "527c0f4c7a0694a5642b194622290ae7663468b6d730175d35ca6850e8b53134"
     },
     "viral.json": {
-      "bytes": 46551,
-      "sha256": "90e08a633405d817ba012263844fc2a9b9df0160e15697d8bd456ac0f132a6e0"
+      "bytes": 47570,
+      "sha256": "82fbae75c79e818bc402d3275b2d0c8e23d0c68e97e7b01dce3f745b3c655486"
     },
     "requested.json": {
       "bytes": 578,
