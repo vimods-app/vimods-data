@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29-rosa-manni-kendal-framed-v2-done",
-  "updatedAt": "2026-12-29T07:20:07Z",
+  "version": "2026.12.29-letter-z-done",
+  "updatedAt": "2026-12-29T07:31:58Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1388857,
-      "sha256": "f3d5eb82cabe699811d87a4494963bbdbdfd4eb513af3fffa79045bd0a0357ed"
+      "bytes": 1195362,
+      "sha256": "e8fa5d877fb8c2cb5a7bee20f8763f6d21d56e2c468856a965b33a037708414d"
     },
     "viral.json": {
       "bytes": 43486,
