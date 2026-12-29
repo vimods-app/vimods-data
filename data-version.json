@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-62-athlete-abbeyprkr-erika",
-  "updatedAt": "2026-12-29T20:51:56Z",
+  "version": "2026.12.29-viral-63-anissa-tiktok-hosted",
+  "updatedAt": "2026-12-29T21:21:35Z",
   "counts": {
     "videos": 743,
     "models": 920,
     "artists": 395,
-    "viral": 62,
+    "viral": 63,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "18cc35165832a6193fc4060de64439095f5fc577cf0bb3994f719c3fe0b6a33e"
     },
     "viral.json": {
-      "bytes": 58196,
-      "sha256": "31ec1464b10fdf690ccc6509b7e899c57799cc144f59c611e7681be3a57756ea"
+      "bytes": 59251,
+      "sha256": "ea36072cd69c78749d39f06c7657e50a6f2b52190e5cc4be10194d57c7188088"
     },
     "requested.json": {
       "bytes": 578,
