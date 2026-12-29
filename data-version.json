@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-daily-adds",
-  "updatedAt": "2026-12-29T19:17:45Z",
+  "version": "2026.12.29-viral-62-nabila-direct",
+  "updatedAt": "2026-12-29T20:33:55Z",
   "counts": {
     "videos": 743,
     "models": 920,
     "artists": 395,
-    "viral": 61,
+    "viral": 62,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "18cc35165832a6193fc4060de64439095f5fc577cf0bb3994f719c3fe0b6a33e"
     },
     "viral.json": {
-      "bytes": 56960,
-      "sha256": "e1e5f000a10fdb45e9d97c468e0f44eb1acaf6c6ed47766517da7c823d6dd694"
+      "bytes": 58187,
+      "sha256": "46ee568b8187749611bd2b07c02ec3e8971abb6a85ba46ebff35b413e24c1e4a"
     },
     "requested.json": {
       "bytes": 578,
