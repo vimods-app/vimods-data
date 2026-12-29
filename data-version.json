@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28-trending-face-target-redo",
-  "updatedAt": "2026-12-29T04:35:00Z",
+  "version": "2026.12.28-trending-head-top20",
+  "updatedAt": "2026-12-29T04:43:50Z",
   "counts": {
     "videos": 738,
     "models": 916,
@@ -10,8 +10,8 @@
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1386904,
-      "sha256": "78b1e69523d68e2931dc02c280cbe11217cd9186d73287dd8b11a8f0fae5ef90"
+      "bytes": 1386710,
+      "sha256": "3e40ea1a8748d7c96d776f56c535e2009af1ae487224c9ac688506d74c09e2e2"
     },
     "viral.json": {
       "bytes": 43486,
