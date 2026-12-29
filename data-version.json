@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-65-jutta-leerdam-hosted",
-  "updatedAt": "2026-12-29T21:37:50Z",
+  "version": "2026.12.29-viral-66-melissa-avendano-hosted",
+  "updatedAt": "2026-12-29T21:44:38Z",
   "counts": {
     "videos": 743,
     "models": 920,
     "artists": 395,
-    "viral": 65,
+    "viral": 66,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "18cc35165832a6193fc4060de64439095f5fc577cf0bb3994f719c3fe0b6a33e"
     },
     "viral.json": {
-      "bytes": 61664,
-      "sha256": "4af409a0712350317274156c5925ec3ea286e46616364f58320065fb7da1708a"
+      "bytes": 62946,
+      "sha256": "372af422d9d342ed9d3cfc6d8c825ca08fd1e88e12b64599747f031bc30b2ed5"
     },
     "requested.json": {
       "bytes": 578,
