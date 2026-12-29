@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29-viral-64-juanita-belle-hosted",
+  "version": "2026.12.29-viral-65-jutta-leerdam-hosted",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -1304,6 +1304,27 @@
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T21:23:36Z",
       "publishedAt": "2022-11-22T18:29:00Z"
+    },
+    {
+      "id": "instagram-Cm3rtiJthmy",
+      "title": "Jutta Leerdam",
+      "event": "Viral on Instagram",
+      "category": "Athlete",
+      "sourceUrl": "https://www.instagram.com/reel/Cm3rtiJthmy/",
+      "platform": "Instagram",
+      "cast": [
+        {
+          "name": "Jutta Leerdam",
+          "instagram": "juttaleerdam"
+        }
+      ],
+      "note": "Marzan supplied IG reel, own page exception. Verified @juttaleerdam, caption Family, Friends, Fans. You made my year, Jan 1 2023, 11.97M views, 565K likes. Highest source checked multiple tools: yt-dlp DASH and progressive both 720x1280 1934k video, 93k audio, gallery-dl 401. Hosted direct at original 720x1280, 2028k total, 14.6 seconds, no downscale or upscale. Checked frames speed skating suit celebration on ice, clothed, no nudity or sexual act, not explicit, real broadcast footage, no AI label or obvious AI signs. Credit and removal link supplied.",
+      "videoUrl": "https://vimods.app/api/viral-video/jutta-leerdam.mp4",
+      "creditName": "Jutta Leerdam (@juttaleerdam)",
+      "creditUrl": "https://www.instagram.com/juttaleerdam/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T21:37:50Z",
+      "publishedAt": "2023-01-01T00:00:00Z"
     }
   ]
 }
