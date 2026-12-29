@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28-viral-49-jade-hosted",
+  "version": "2026.12.29-viral-52-cardi-india-megan",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -992,6 +992,69 @@
       "creditUrl": "https://www.instagram.com/__ohsoyoujade/",
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T03:32:33Z"
+    },
+    {
+      "id": "x-2137895723018461503",
+      "title": "Cardi B",
+      "event": "Viral on X",
+      "category": "Reality",
+      "sourceUrl": "https://x.com/boujeencvnt/status/2137895723018461503",
+      "platform": "X",
+      "cast": [
+        {
+          "name": "Cardi B",
+          "instagram": "iamcardib"
+        }
+      ],
+      "note": "Marzan directed add despite AI flag, recorded as his direction, not independent verification. Caption names Cardi B. Direct video only, playable 206 video/mp4 checked 720x1280, 4.9 seconds, not marked sensitive. Credit and removal links supplied.",
+      "videoUrl": "https://video.twimg.com/amplify_video/2137895704232079360/vid/avc1/720x1280/OEjDTny24xXRgisK.mp4",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137895704232079360/img/PQ2NVwRYn-fKYQh0.jpg",
+      "creditName": "Cardi B (@iamcardib)",
+      "creditUrl": "https://www.instagram.com/iamcardib/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T15:24:52Z"
+    },
+    {
+      "id": "x-2133991981843931191",
+      "title": "India Love",
+      "event": "Viral on X",
+      "category": "Reality",
+      "sourceUrl": "https://x.com/boujeencvnt/status/2133991981843931191",
+      "platform": "X",
+      "cast": [
+        {
+          "name": "India Love",
+          "instagram": "indialove"
+        }
+      ],
+      "note": "Caption identity flag: source caption names India Love, identity not independently verified from clip. Direct video only, playable 206 video/mp4 checked 1206x2150, 23.5 seconds, not marked sensitive. Credit and removal links supplied.",
+      "videoUrl": "https://video.twimg.com/amplify_video/2133991876592066561/vid/avc1/1206x2150/utYs9uVSnKHnOOkB.mp4",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2133991876592066561/img/5fP1susZcVib9UF6.jpg",
+      "creditName": "India Love (@indialove)",
+      "creditUrl": "https://www.instagram.com/indialove/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T15:24:52Z"
+    },
+    {
+      "id": "x-2137253693565125060",
+      "title": "Megan Fox",
+      "event": "Viral on X",
+      "category": "Reality",
+      "sourceUrl": "https://x.com/seanohhhh/status/2137253693565125060",
+      "platform": "X",
+      "cast": [
+        {
+          "name": "Megan Fox",
+          "instagram": "meganfox"
+        }
+      ],
+      "note": "Marzan directed Megan Fox identification, source caption does not name her, recorded as his direction. Direct video only, playable 206 video/mp4 checked 720x960, 20.7 seconds, not marked sensitive. Credit and removal links supplied.",
+      "videoUrl": "https://video.twimg.com/amplify_video/2137253673432485888/vid/avc1/720x960/XD6tIgnE6Qqy9AZf.mp4",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2137253673432485888/img/QWgPPDgjIDrRb-li.jpg",
+      "creditName": "Megan Fox (@meganfox)",
+      "creditUrl": "https://www.instagram.com/meganfox/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T15:26:02Z"
     }
   ]
 }
