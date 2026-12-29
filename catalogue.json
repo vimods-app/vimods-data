@@ -12202,18 +12202,20 @@
       "claimed": false,
       "primaryCategory": "Hip-Hop & R&B",
       "photo": {
-        "url": "https://kaleilaj.com/wp-content/uploads/sqaut-hands-up-809x1920.webp",
+        "url": "https://vimods-app.github.io/vimods-data/models/kaleila-jordan.svg",
         "verified": true,
-        "zoom": 2.6,
+        "zoom": 1,
         "horizontal": 50,
-        "vertical": 14,
+        "vertical": 50,
         "avatarX": 50,
-        "avatarY": 14,
-        "avatarZoom": 3,
-        "focalPoint": "50% 14%",
-        "portraitZoom": 2.6,
+        "avatarY": 22,
+        "avatarZoom": 1.4,
+        "focalPoint": "50% 50%",
+        "portraitZoom": 1,
         "portraitX": 50,
-        "portraitY": 14
+        "portraitY": 50,
+        "portraitLocked": true,
+        "avatarLocked": true
       },
       "handles": {
         "instagram": {
@@ -12230,7 +12232,7 @@
         }
       },
       "addedAt": "2026-12-22",
-      "updatedAt": "2026-12-27"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "mod-144",
