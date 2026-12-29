@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29-viral-77-jacqueline-g-castro-hosted",
+  "version": "2026.12.29-viral-78-sofia-pallavolo-hosted",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -1575,6 +1575,27 @@
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T23:00:47Z",
       "publishedAt": "2026-10-31T10:26:39Z"
+    },
+    {
+      "id": "instagram-DekHofJt_Kq",
+      "title": "Sofia",
+      "event": "Viral on Instagram",
+      "category": "Athlete",
+      "sourceUrl": "https://www.instagram.com/reel/DekHofJt_Kq/",
+      "platform": "Instagram",
+      "cast": [
+        {
+          "name": "Sofia",
+          "instagram": "sofia.pallavolo"
+        }
+      ],
+      "note": "Marzan supplied IG share IpiBw58VZ, own page exception. Uploader Sofia @sofia.pallavolo, Italian volleyball athlete, caption Ogni giorno si spinge piu forte, Oct 16 2026, 120617 likes, 1436 comments. No surname or age stated in public metadata, adult apparent, reveal Sofia only. Highest source yt-dlp DASH 1080x1920 vp9 4467k video 72k audio 60fps 7.1 seconds. Hosted h264 720x1280 HD 3780k video 81k audio. Checked frames adult woman playing volleyball indoors in clothed white athletic kit, teammates background distant no minor focus, no nudity or sexual act, not explicit, real footage, no AI label or obvious AI signs. Credit and removal link supplied.",
+      "videoUrl": "https://vimods.app/api/viral-video/sofia-pallavolo.mp4",
+      "creditName": "Sofia (@sofia.pallavolo)",
+      "creditUrl": "https://www.instagram.com/sofia.pallavolo/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T23:03:13Z",
+      "publishedAt": "2026-10-16T00:00:00Z"
     }
   ]
 }

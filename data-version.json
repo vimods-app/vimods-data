@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-77-jacqueline-g-castro-hosted",
-  "updatedAt": "2026-12-29T23:00:47Z",
+  "version": "2026.12.29-viral-78-sofia-pallavolo-hosted",
+  "updatedAt": "2026-12-29T23:03:13Z",
   "counts": {
     "videos": 743,
     "models": 920,
     "artists": 395,
-    "viral": 77,
+    "viral": 78,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "9e5b15755a89ab6369e43a8aa209190e485e3e13b89c0d7c7a0ec06134e4346a"
     },
     "viral.json": {
-      "bytes": 77056,
-      "sha256": "95559ab5c35d1ba66b195d1a977245e055afabc6ee4b5a7828322e89f5a9e019"
+      "bytes": 78402,
+      "sha256": "29241f1ad25ed043f499b9a0c4ac513aff3536f20ecdc24a6d201fd71748798f"
     },
     "requested.json": {
       "bytes": 578,
