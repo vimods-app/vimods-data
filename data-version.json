@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-74-sindy-lopez-hosted",
-  "updatedAt": "2026-12-29T22:49:30Z",
+  "version": "2026.12.29-viral-75-giuliana-cabrazia-hosted",
+  "updatedAt": "2026-12-29T22:58:28Z",
   "counts": {
     "videos": 743,
     "models": 920,
     "artists": 395,
-    "viral": 74,
+    "viral": 75,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "9e5b15755a89ab6369e43a8aa209190e485e3e13b89c0d7c7a0ec06134e4346a"
     },
     "viral.json": {
-      "bytes": 73077,
-      "sha256": "7bbe49acfd4af2c571d2ee38fe26498a11da53a227e0dd646d180d3d56244f5c"
+      "bytes": 74316,
+      "sha256": "42c347acd86e57c9a6be46299c8cfa1439b9eb462b976a7d88b48a974fd7163b"
     },
     "requested.json": {
       "bytes": 578,
