@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-62-sarah-jane-dias-direct",
-  "updatedAt": "2026-12-29T18:00:52Z",
+  "version": "2026.12.29-viral-61-remove-nicole-me-nicole-o",
+  "updatedAt": "2026-12-29T18:08:50Z",
   "counts": {
     "videos": 738,
     "models": 916,
     "artists": 389,
-    "viral": 62,
+    "viral": 61,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "2838d74c9e3130027ca8e1d8a8691ede520562c1093a6d1c72f5cad669c0d6e1"
     },
     "viral.json": {
-      "bytes": 53883,
-      "sha256": "893184020556d82a28485ef01d6c0d8c7a32c5e90b5475cd91ed1a6876f529a5"
+      "bytes": 53030,
+      "sha256": "c8a8674af711e38864d764d2a31b083e8b85c18a7bc73e67f3d58a5e253a194a"
     },
     "requested.json": {
       "bytes": 578,
