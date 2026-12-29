@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28-viral-39-ayisha-diaz-hosted",
+  "version": "2026.12.28-viral-40-genesis-escorihuela-direct",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -788,6 +788,26 @@
       "creditUrl": "https://www.tiktok.com/@ayishadiaz0",
       "removalUrl": "https://vimods.app/opt-out",
       "addedAt": "2026-12-29T01:27:34Z"
+    },
+    {
+      "id": "x-2135109587074199653",
+      "title": "Génesis Escorihuela",
+      "event": "Viral on X",
+      "category": "Reality",
+      "sourceUrl": "https://x.com/zonareality26/status/2135109587074199653",
+      "platform": "X",
+      "cast": [
+        {
+          "name": "Génesis Escorihuela",
+          "instagram": "gennesise"
+        }
+      ],
+      "note": "Caption names Genesis from La Casa de Alofoke 3. Coverage identifies Génesis Escorihuela and Instagram @gennesise. Direct video only, playable 206 video/mp4 checked, not explicit in checked frame, no AI label or obvious AI signs. Credit and removal links supplied.",
+      "videoUrl": "https://video.twimg.com/amplify_video/2135109472741650432/vid/avc1/720x1280/l9i8nWGxqgmG5WNm.mp4?tag=29",
+      "creditName": "Génesis Escorihuela (@gennesise)",
+      "creditUrl": "https://www.instagram.com/gennesise/",
+      "removalUrl": "https://vimods.app/opt-out",
+      "addedAt": "2026-12-29T01:37:10Z"
     }
   ]
 }
