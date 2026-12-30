@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.29-cast-sources-batch3",
+ "version": "2026.12.29-cast-sources-batch4",
  "generatedAt": "2026-12-29T19:17:45Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
@@ -20852,6 +20852,24 @@
    "updatedAt": "2026-12-26"
   },
   {
+   "id": "mod-massy-arias",
+   "slug": "massy-arias",
+   "name": "Massy Arias",
+   "initials": "MA",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": null,
+   "handles": {
+    "instagram": {
+     "handle": "massy.arias",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-29",
+   "updatedAt": "2026-12-29"
+  },
+  {
    "id": "mod-2231",
    "slug": "mataya-sweeting",
    "name": "Mataya Sweeting",
@@ -35891,7 +35909,9 @@
     {
      "modelId": "mod-269",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Private_Show_(T.I._song)",
+     "sourceName": "Wikipedia (Private Show)"
     },
     {
      "modelId": "mod-271",
@@ -36993,7 +37013,9 @@
     {
      "modelId": "mod-65",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://blog.lyricallemonade.com/p/wrong-the-kid-laroi-ft-lil-mosey/",
+     "sourceName": "Lyrical Lemonade"
     }
    ],
    "isThrowback": false
@@ -37081,7 +37103,9 @@
     {
      "modelId": "mod-117",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/lira-galore-is-moving-beyond-her-past-and-into-her-tomorrow/",
+     "sourceName": "XXL"
     },
     {
      "modelId": "mod-118",
@@ -38824,7 +38848,9 @@
     {
      "modelId": "mod-81",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.pressparty.com/pg/newsdesk/sonymusicuk/view/208091/",
+     "sourceName": "Pressparty / Sony Music UK"
     },
     {
      "modelId": "mod-79",
@@ -40290,7 +40316,9 @@
     {
      "modelId": "mod-2002",
      "role": "Video Vixen",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bongminesentertainment.com/turbo-gunna-bachelor-music-video/",
+     "sourceName": "Bongminesentertainment"
     },
     {
      "modelId": "mod-2003",
@@ -40316,7 +40344,9 @@
     {
      "modelId": "mod-2006",
      "role": "Video Vixen",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bongminesentertainment.com/turbo-gunna-bachelor-music-video/",
+     "sourceName": "Bongminesentertainment"
     },
     {
      "modelId": "mod-2007",
@@ -40422,7 +40452,9 @@
     {
      "modelId": "mod-2012",
      "role": "Appearance",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.etonline.com/kendrick-lamars-fiancee-whitney-alford-and-kids-make-rare-appearance-in-not-like-us-music-video",
+     "sourceName": "Entertainment Tonight"
     },
     {
      "modelId": "mod-2013",
@@ -40434,7 +40466,9 @@
     {
      "modelId": "mod-2014",
      "role": "Dancer",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Not_Like_Us",
+     "sourceName": "Wikipedia song article"
     }
    ],
    "isThrowback": false
@@ -40475,7 +40509,9 @@
     {
      "modelId": "mod-2016",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://24hip-hop.com/latto-drops-brokey-video-featuring-rubi-rose-desi-banks-contest-winner/",
+     "sourceName": "24Hip-Hop"
     }
    ],
    "isThrowback": false
@@ -40502,7 +40538,9 @@
     {
      "modelId": "mod-2014",
      "role": "Dancer",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.rottentomatoes.com/tv/the_jennifer_hudson_show/s03",
+     "sourceName": "Rottentomatoes"
     }
    ],
    "isThrowback": false
@@ -40637,7 +40675,9 @@
     {
      "modelId": "mod-2023",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hiphopdx.com/news/tyler-the-creator-recruits-lauren-london-nia-long-for-darling-i-video/",
+     "sourceName": "HipHopDX"
     },
     {
      "modelId": "mod-2024",
@@ -40649,12 +40689,16 @@
     {
      "modelId": "mod-2025",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hot97.com/news/tyler-the-creator-taps-lauren-london-nia-long-willow-smith-for-darling-i-video/",
+     "sourceName": "Hot 97"
     },
     {
      "modelId": "mod-2026",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hiphopdx.com/news/tyler-the-creator-recruits-lauren-london-nia-long-for-darling-i-video/",
+     "sourceName": "HipHopDX"
     },
     {
      "modelId": "mod-2027",
@@ -41553,7 +41597,9 @@
     {
      "modelId": "mod-2002",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/eye-candy-of-the-year-popular-demand/",
+     "sourceName": "XXL"
     }
    ],
    "isThrowback": true
@@ -41582,7 +41628,9 @@
     {
      "modelId": "mod-2002",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/eye-candy-of-the-year-popular-demand/",
+     "sourceName": "XXL"
     }
    ],
    "isThrowback": true
@@ -41642,7 +41690,9 @@
     {
      "modelId": "mod-2002",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://mikeposner.net/in-flex-we-trust-mike-posner-your-favorite-rappers-favorite-singer/",
+     "sourceName": "Mikeposner"
     }
    ],
    "isThrowback": true
@@ -41671,7 +41721,16 @@
     {
      "modelId": "mod-2002",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.broadwayworld.com/bwwmusic/article/Trey-Songz-New-Album-TRIGGANew-Album-Debuts-at-1-on-SoundScanBillboard-200-20140710",
+     "sourceName": "BroadwayWorld / Atlantic label release"
+    },
+    {
+     "modelId": "mod-massy-arias",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.broadwayworld.com/bwwmusic/article/Trey-Songz-New-Album-TRIGGANew-Album-Debuts-at-1-on-SoundScanBillboard-200-20140710",
+     "sourceName": "Broadwayworld"
     }
    ],
    "isThrowback": true
@@ -41924,7 +41983,9 @@
     {
      "modelId": "mod-2134",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/No_Mediocre",
+     "sourceName": "Wikipedia (No Mediocre)"
     }
    ],
    "isThrowback": true
@@ -42176,7 +42237,9 @@
     {
      "modelId": "mod-2006",
      "role": "Female Cop",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bongminesentertainment.com/turbo-gunna-bachelor-music-video/",
+     "sourceName": "Bongminesentertainment"
     },
     {
      "modelId": "mod-2149",
@@ -42302,7 +42365,9 @@
     {
      "modelId": "mod-2153",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Aston_Martin_Music",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -42362,7 +42427,9 @@
     {
      "modelId": "mod-2155",
      "role": "Lead Actress",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.thewrap.com/dominic-monaghan-eminem-love-the-way-you-lie-rihanna-megan-fox/",
+     "sourceName": "TheWrap"
     }
    ],
    "isThrowback": true
@@ -42460,7 +42527,9 @@
     {
      "modelId": "mod-2163",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Big_Pimpin%27",
+     "sourceName": "Wikipedia (Big Pimpin')"
     },
     {
      "modelId": "mod-2164",
@@ -42501,7 +42570,9 @@
     {
      "modelId": "mod-2166",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://boardroom.tv/the-business-behind-money-aint-a-thang/",
+     "sourceName": "Boardroom"
     }
    ],
    "isThrowback": true
@@ -42530,7 +42601,9 @@
     {
      "modelId": "mod-2167",
      "role": "Lead Dancer",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.wmagazine.com/story/teyana-taylor-kanye-west-fade-video-dancer",
+     "sourceName": "W Magazine"
     }
    ],
    "isThrowback": false
@@ -42618,7 +42691,9 @@
     {
      "modelId": "mod-2169",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Number_One_Spot",
+     "sourceName": "Wikipedia (Number One Spot)"
     }
    ],
    "isThrowback": true
@@ -42647,12 +42722,16 @@
     {
      "modelId": "mod-2170",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/What_Them_Girls_Like",
+     "sourceName": "Wikipedia song article"
     },
     {
      "modelId": "mod-209",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/What_Them_Girls_Like",
+     "sourceName": "Wikipedia song article"
     }
    ],
    "isThrowback": true
@@ -42772,7 +42851,9 @@
     {
      "modelId": "mod-2026",
      "role": "Appearance",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nbc.com/nbc-insider/snoop-dogg-pharrell-drop-it-like-its-hot",
+     "sourceName": "NBC Insider"
     }
    ],
    "isThrowback": true
@@ -42801,7 +42882,9 @@
     {
      "modelId": "mod-2164",
      "role": "Tenika",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/How%27s_It_Goin%27_Down",
+     "sourceName": "Wikipedia song article"
     }
    ],
    "isThrowback": true
@@ -42892,7 +42975,9 @@
     {
      "modelId": "mod-2170",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Amber_Rose",
+     "sourceName": "Wikipedia model profile"
     }
    ],
    "isThrowback": true
@@ -42921,7 +43006,9 @@
     {
      "modelId": "mod-2175",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/news/music/cardi-b-defends-casting-of-kylie-jenner-in-wap-music-video-2724320",
+     "sourceName": "NME"
     },
     {
      "modelId": "mod-2176",
@@ -42940,7 +43027,9 @@
     {
      "modelId": "mod-2178",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Latto",
+     "sourceName": "Wikipedia (Latto)"
     },
     {
      "modelId": "mod-2179",
@@ -42983,7 +43072,9 @@
     {
      "modelId": "mod-2180",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.polygon.com/2023/1/11/23550214/szas-kill-bill-music-video-quentin-tarantino",
+     "sourceName": "Polygon"
     }
    ],
    "isThrowback": false
@@ -52989,7 +53080,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -53667,7 +53760,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -53789,7 +53884,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -54660,7 +54757,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -54906,7 +55005,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -56276,7 +56377,9 @@
     {
      "modelId": "mod-2175",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/news/music/travis-scott-stop-trying-to-be-god-video-james-blake-2363972",
+     "sourceName": "NME"
     }
    ],
    "isThrowback": false
@@ -56479,7 +56582,9 @@
     {
      "modelId": "mod-ming-xi",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.universalmusic.ca/2026/11/13/the-weeknd-debuts-hong-kong-music-video-makes-history-in-china/",
+     "sourceName": "Universal Music Canada"
     }
    ],
    "isThrowback": false
@@ -56522,7 +56627,9 @@
     {
      "modelId": "mod-victoria-lejonhjarta",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.wmagazine.com/story/drake-nice-for-what-video-celebrity-cameos",
+     "sourceName": "W Magazine"
     }
    ],
    "isThrowback": false
@@ -56553,7 +56660,9 @@
     {
      "modelId": "mod-2170",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Amber_Rose",
+     "sourceName": "Wikipedia model profile"
     }
    ],
    "isThrowback": true
@@ -56624,7 +56733,9 @@
     {
      "modelId": "mod-meagan-good",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.siriusxm.com/blog/meagan-good-21-questions-50-cent-busta-rhymes",
+     "sourceName": "SiriusXM"
     }
    ],
    "isThrowback": true
@@ -56702,12 +56813,16 @@
     {
      "modelId": "mod-2023",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/tracee-ellis-ross-relationship-hip-hop/",
+     "sourceName": "XXL"
     },
     {
      "modelId": "mod-tracee-ellis-ross",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://rollingstoneindia.com/the-150-greatest-hip-hop-videos-of-all-time/",
+     "sourceName": "Rolling Stone India"
     }
    ],
    "isThrowback": true
