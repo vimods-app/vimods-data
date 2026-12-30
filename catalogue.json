@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.29-daily-adds",
+ "version": "2026.12.29-cast-sources-batch1",
  "generatedAt": "2026-12-29T19:17:45Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
@@ -32717,7 +32717,9 @@
     {
      "modelId": "mod-manni-l-perez",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hotnewhiphop.com/1018868-gta-6-manni-l-perez-travis-scott-burn-this-down-video",
+     "sourceName": "HotNewHipHop"
     }
    ],
    "isThrowback": false
@@ -33884,7 +33886,9 @@
     {
      "modelId": "mod-123",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=rs0K-KDH09s",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -36642,7 +36646,9 @@
     {
      "modelId": "mod-195",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://clutchpoints.com/nba/nba-stories/cory-josephs-girlfriend-damaris-lopez",
+     "sourceName": "ClutchPoints"
     }
    ],
    "isThrowback": true
@@ -37173,7 +37179,9 @@
     {
      "modelId": "mod-183",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://parlemag.com/2017/06/bernice-burgos/",
+     "sourceName": "Parlé Mag"
     },
     {
      "modelId": "mod-181",
@@ -37251,7 +37259,9 @@
     {
      "modelId": "mod-183",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://parlemag.com/2017/06/bernice-burgos/",
+     "sourceName": "Parlé Mag"
     }
    ],
    "isThrowback": true
@@ -41160,7 +41170,9 @@
     {
      "modelId": "mod-183",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://parlemag.com/2017/06/bernice-burgos/",
+     "sourceName": "Parlé Mag"
     }
    ],
    "isThrowback": true
@@ -41189,7 +41201,9 @@
     {
      "modelId": "mod-183",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://parlemag.com/2017/06/bernice-burgos/",
+     "sourceName": "Parlé Mag"
     }
    ],
    "isThrowback": true
@@ -41218,7 +41232,9 @@
     {
      "modelId": "mod-183",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://parlemag.com/2017/06/bernice-burgos/",
+     "sourceName": "Parlé Mag"
     }
    ],
    "isThrowback": true
@@ -54949,7 +54965,9 @@
     {
      "modelId": "mod-danyy-blonde",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://chismecito.cl/arsmate-chilenas-famosas-fotos-y-todo-sobre-quienes-triunfan-en-la-plataforma-hot/",
+     "sourceName": "Chismecito"
     }
    ],
    "isThrowback": false
@@ -54978,7 +54996,9 @@
     {
      "modelId": "mod-195",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://clutchpoints.com/nba/nba-stories/cory-josephs-girlfriend-damaris-lopez",
+     "sourceName": "ClutchPoints"
     }
    ],
    "isThrowback": true
@@ -55007,7 +55027,9 @@
     {
      "modelId": "mod-195",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://clutchpoints.com/nba/nba-stories/cory-josephs-girlfriend-damaris-lopez",
+     "sourceName": "ClutchPoints"
     }
    ],
    "isThrowback": true
@@ -55038,7 +55060,9 @@
     {
      "modelId": "mod-195",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://clutchpoints.com/nba/nba-stories/cory-josephs-girlfriend-damaris-lopez",
+     "sourceName": "ClutchPoints"
     }
    ],
    "isThrowback": true
@@ -55674,7 +55698,9 @@
     {
      "modelId": "mod-alysa-liu",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nwNaStW1xNc",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -55703,7 +55729,9 @@
     {
      "modelId": "mod-jely-reategui",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.kwowmusic.com/2026/12/jean-paul-medroa-recupera-el-pop-de.html",
+     "sourceName": "Kwow Music"
     }
    ],
    "isThrowback": false
@@ -55732,7 +55760,9 @@
     {
      "modelId": "mod-geet-goraya",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=96cDSONh5XA",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -55761,7 +55791,9 @@
     {
      "modelId": "mod-sapna-choudhary",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=ju9ziWo9VPY",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -55790,7 +55822,9 @@
     {
      "modelId": "mod-naomika-saran",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=t9S8MH3PVCE",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -55850,12 +55884,16 @@
     {
      "modelId": "mod-angelica-jane-yap",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=8kQDUetYMVg",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-siobe-lim",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=8kQDUetYMVg",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -55884,7 +55922,9 @@
     {
      "modelId": "mod-mariah-deborah",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.wheninmanila.com/leanne-mariah-deborah-saphhic-romance/",
+     "sourceName": "When In Manila"
     }
    ],
    "isThrowback": false
@@ -55913,7 +55953,9 @@
     {
      "modelId": "mod-mari-macleod",
      "role": "Dancer",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://imvdb.com/video/soulidified/repeat",
+     "sourceName": "IMVDb"
     }
    ],
    "isThrowback": false
@@ -55942,7 +55984,9 @@
     {
      "modelId": "mod-valentina-concha",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.13.cl/ar13/noticias/pailita-dejo-un-coqueto-comentario-a-exchica-reality-y-sus-fans-reaccionaron-tremendo",
+     "sourceName": "Canal 13 Chile"
     }
    ],
    "isThrowback": false
@@ -55971,12 +56015,16 @@
     {
      "modelId": "mod-julieta-poggio",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.instagram.com/p/DhHC9N0iswN/",
+     "sourceName": "El 9 Televida"
     },
     {
      "modelId": "mod-marta-fort",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.instagram.com/p/DhHC9N0iswN/",
+     "sourceName": "El 9 Televida"
     }
    ],
    "isThrowback": false
@@ -56007,7 +56055,9 @@
     {
      "modelId": "mod-gauri-virdi",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=DWFcVqY9nqY",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -56036,7 +56086,9 @@
     {
      "modelId": "mod-seerat-bajwa",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=tIvVc87vu20",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -56066,7 +56118,9 @@
     {
      "modelId": "mod-2446",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=1ddA4r6BFT8",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -56097,7 +56151,9 @@
     {
      "modelId": "mod-jaanvir-kaur",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=YhZyztm4fLE",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -56616,7 +56672,9 @@
     {
      "modelId": "mod-missy-keating",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://cinderblock.tv/video/miss-gorgeous--n1jAN-pThTA",
+     "sourceName": "Cinderblock TV"
     }
    ],
    "isThrowback": false
@@ -56645,7 +56703,9 @@
     {
      "modelId": "mod-shraddha-kapoor",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=XFG9xjrq4EE",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -56677,7 +56737,9 @@
     {
      "modelId": "mod-2356",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=l4zqpwsNqX4",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -56706,7 +56768,9 @@
     {
      "modelId": "mod-aanvi-khaira",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://lyricsvin.com/yaar-jeonde-rehn-lyrics/",
+     "sourceName": "LyricsVin"
     }
    ],
    "isThrowback": false

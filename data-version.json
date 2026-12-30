@@ -1,25 +1,25 @@
 {
-  "version": "2026.12.29-viral-96-chula-ig",
-  "updatedAt": "2026-12-30T02:25:21Z",
-  "counts": {
-    "videos": 743,
-    "models": 920,
-    "artists": 395,
-    "viral": 96,
-    "requested": 2
+ "version": "2026.12.29-cast-sources-batch1",
+ "updatedAt": "2026-12-30T04:51:12Z",
+ "counts": {
+  "videos": 743,
+  "models": 920,
+  "artists": 395,
+  "viral": 96,
+  "requested": 2
+ },
+ "files": {
+  "catalogue.json": {
+   "bytes": 1215105,
+   "sha256": "481abf2851d2347a7bb78b4fc3a78c9785153b055de5a673ab997a1cce8aa083"
   },
-  "files": {
-    "catalogue.json": {
-      "bytes": 1211470,
-      "sha256": "9e5b15755a89ab6369e43a8aa209190e485e3e13b89c0d7c7a0ec06134e4346a"
-    },
-    "viral.json": {
-      "bytes": 108430,
-      "sha256": "c6e8381852cb18c40d7e509639d302c1188047f23de5df9611d52d9668197ea0"
-    },
-    "requested.json": {
-      "bytes": 578,
-      "sha256": "5b491c0ef3f0a8507c8d1547cc63228ea31ee8251785a11ce13987992e40b778"
-    }
+  "viral.json": {
+   "bytes": 108430,
+   "sha256": "c6e8381852cb18c40d7e509639d302c1188047f23de5df9611d52d9668197ea0"
+  },
+  "requested.json": {
+   "bytes": 578,
+   "sha256": "5b491c0ef3f0a8507c8d1547cc63228ea31ee8251785a11ce13987992e40b778"
   }
+ }
 }
