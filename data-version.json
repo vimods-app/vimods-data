@@ -1,6 +1,6 @@
 {
- "version": "2026.12.29-cast-sources-batch4",
- "updatedAt": "2026-12-30T05:48:13Z",
+ "version": "2026.12.30-cast-sources-second-pass",
+ "updatedAt": "2026-12-30T06:15:21.954370Z",
  "counts": {
   "videos": 743,
   "models": 925,
@@ -10,8 +10,8 @@
  },
  "files": {
   "catalogue.json": {
-   "bytes": 1286183,
-   "sha256": "a8f15a0821531fcdbc10ed1eb6ccde04327ff95cd15a2b6bfc0e2d36264099d1"
+   "bytes": 1299803,
+   "sha256": "7440c4eb8d96212bfbf452a89359d9df62dc8d2d68a1e72a979f0d4dd88f7382"
   },
   "viral.json": {
    "bytes": 108430,
