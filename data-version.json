@@ -1,17 +1,17 @@
 {
- "version": "2026.12.29-cast-sources-batch2",
- "updatedAt": "2026-12-30T05:27:56Z",
+ "version": "2026.12.29-cast-sources-batch3",
+ "updatedAt": "2026-12-30T05:39:07Z",
  "counts": {
   "videos": 743,
-  "models": 923,
+  "models": 924,
   "artists": 395,
   "viral": 96,
   "requested": 2
  },
  "files": {
   "catalogue.json": {
-   "bytes": 1267531,
-   "sha256": "42aa46ffa859dd033ac108b4b8a33a951ae533d9597b820378b99f3674ddeda3"
+   "bytes": 1279814,
+   "sha256": "3d03820b7d6307b5a58092674a75c7ea3180933a6dcb25fab4c3890c56aa0f4a"
   },
   "viral.json": {
    "bytes": 108430,

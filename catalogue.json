@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.29-cast-sources-batch2",
+ "version": "2026.12.29-cast-sources-batch3",
  "generatedAt": "2026-12-29T19:17:45Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
@@ -31469,6 +31469,24 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-vida-guerra",
+   "slug": "vida-guerra",
+   "name": "Vida Guerra",
+   "initials": "VG",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": null,
+   "handles": {
+    "instagram": {
+     "handle": "vidaguerra",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-29",
+   "updatedAt": "2026-12-29"
+  },
+  {
    "id": "mod-2210",
    "slug": "violeta-bergonzi",
    "name": "Violeta Bergonzi",
@@ -33026,7 +33044,9 @@
     {
      "modelId": "mod-natacha-ellie",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/name/nm4016253/?ref_=tt_pub_cst_img_13",
+     "sourceName": "credit page (IMDbPro)"
     },
     {
      "modelId": "mod-ivonnah-erskine",
@@ -33045,7 +33065,9 @@
     {
      "modelId": "mod-2007",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/name/nm3052699/",
+     "sourceName": "IMDbPro"
     },
     {
      "modelId": "mod-lisa-visagie",
@@ -33204,7 +33226,9 @@
     {
      "modelId": "mod-238",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bossip.com/1995508/amber-diamond-nurys-mateo-baddies-cardi-b-up-video/9/",
+     "sourceName": "Bossip"
     },
     {
      "modelId": "mod-437",
@@ -33214,7 +33238,9 @@
     {
      "modelId": "mod-438",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/name/nm10445638/?ref_=tt_pub_cst_img_103",
+     "sourceName": "credit page (IMDbPro)"
     }
    ],
    "isThrowback": false
@@ -33318,7 +33344,9 @@
     {
      "modelId": "mod-414",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.monstersandcritics.com/tv/reality-tv/who-is-ravyn-rochelle-on-the-challenge-ride-or-dies-and-where-can-you-find-her-on-instagram/",
+     "sourceName": "Monstersandcritics"
     }
    ],
    "isThrowback": false
@@ -33485,7 +33513,9 @@
     {
      "modelId": "mod-390",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/6ix9ine-tattletales-new-album/",
+     "sourceName": "Xxlmag"
     }
    ],
    "isThrowback": false
@@ -34534,7 +34564,9 @@
     {
      "modelId": "mod-308",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://projectcasting.com/professional/danielle-danea-watkins",
+     "sourceName": "Project Casting professional profile"
     }
    ],
    "isThrowback": false
@@ -35553,7 +35585,9 @@
     {
      "modelId": "mod-325",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=D-ocerKPufk",
+     "sourceName": "official video credits"
     }
    ],
    "isThrowback": false
@@ -36779,7 +36813,9 @@
     {
      "modelId": "mod-196",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/xxl-features-lil-wayne-t-i-and-2-chainz-on-the-cover-of-the-new-issue/",
+     "sourceName": "Xxlmag"
     }
    ],
    "isThrowback": true
@@ -36828,7 +36864,9 @@
     {
      "modelId": "mod-386",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.capitalxtra.com/artists/tekashi-6ix9ine/news/girlfriend-jade-instagram-ohsoyoujade-real-name/",
+     "sourceName": "Capital XTRA"
     },
     {
      "modelId": "mod-387",
@@ -37730,7 +37768,9 @@
     {
      "modelId": "mod-156",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.allmusic.com/artist/rubi-rose-mn0003864660",
+     "sourceName": "AllMusic"
     },
     {
      "modelId": "mod-158",
@@ -38264,7 +38304,9 @@
     {
      "modelId": "mod-122",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/tyga-1-of-1-video/",
+     "sourceName": "XXL"
     }
    ],
    "isThrowback": false
@@ -38351,7 +38393,9 @@
     {
      "modelId": "mod-115",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.elitedaily.com/p/quavos-quotes-about-saweetie-prove-hes-smitten-with-the-icy-grl-32285133",
+     "sourceName": "Elitedaily"
     }
    ],
    "isThrowback": false
@@ -38439,7 +38483,9 @@
     {
      "modelId": "mod-107",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://mn2s.com/booking-agency/talent-roster/ana-montana/",
+     "sourceName": "agency"
     },
     {
      "modelId": "mod-106",
@@ -38574,7 +38620,9 @@
     {
      "modelId": "mod-100",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://fashionweekdaily.com/maluma-the-weekend-hawai-girl/",
+     "sourceName": "Daily Front Row"
     },
     {
      "modelId": "mod-99",
@@ -38791,12 +38839,16 @@
     {
      "modelId": "mod-80",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hotnewhiphop.com/254808-g-eazy-tory-lanez-and-tygas-pornhub-hosted-still-be-friends-is-filled-with-nudity-news",
+     "sourceName": "Hotnewhiphop"
     },
     {
      "modelId": "mod-75",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hotnewhiphop.com/254808-g-eazy-tory-lanez-and-tygas-pornhub-hosted-still-be-friends-is-filled-with-nudity-news",
+     "sourceName": "Hotnewhiphop"
     },
     {
      "modelId": "mod-72",
@@ -38835,7 +38887,9 @@
     {
      "modelId": "mod-2158",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hotnewhiphop.com/254808-g-eazy-tory-lanez-and-tygas-pornhub-hosted-still-be-friends-is-filled-with-nudity-news",
+     "sourceName": "Hotnewhiphop"
     },
     {
      "modelId": "mod-2159",
@@ -40030,7 +40084,9 @@
     {
      "modelId": "mod-231",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://sjlincportal.com/wp-content/uploads/gravity_forms/31-8fcc905f406be703e1948b5af3f84b65/2025/04/Arianne-Ramirez-Talent-Resume-.pdf",
+     "sourceName": "model resume"
     },
     {
      "modelId": "mod-232",
@@ -40253,7 +40309,9 @@
     {
      "modelId": "mod-2005",
      "role": "Video Vixen",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://uproxx.com/music/gunna-turbo-bachelor-video/",
+     "sourceName": "Uproxx"
     },
     {
      "modelId": "mod-2006",
@@ -40263,12 +40321,16 @@
     {
      "modelId": "mod-2007",
      "role": "Video Vixen",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://uproxx.com/music/gunna-turbo-bachelor-video/",
+     "sourceName": "Uproxx"
     },
     {
      "modelId": "mod-2008",
      "role": "Video Vixen",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://top40-charts.com/news.php?nid=185734",
+     "sourceName": "press release via Top40 Charts"
     }
    ],
    "isThrowback": false
@@ -40324,12 +40386,16 @@
     {
      "modelId": "mod-2010",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.shadyrecords.com/2024/05/31/listen-watch-eminem-houdini/",
+     "sourceName": "official label article"
     },
     {
      "modelId": "mod-2011",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.shadyrecords.com/2024/05/31/listen-watch-eminem-houdini/",
+     "sourceName": "official label article"
     }
    ],
    "isThrowback": false
@@ -40395,12 +40461,16 @@
     {
      "modelId": "mod-156",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/latto-shares-brokey-video-featuring-rubi-rose-and-desi-banks",
+     "sourceName": "REVOLT"
     },
     {
      "modelId": "mod-2015",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.promonews.tv/videos/2024/10/28/latto-brokey-laura-marciano/88705",
+     "sourceName": "Promonews"
     },
     {
      "modelId": "mod-2016",
@@ -40531,7 +40601,9 @@
     {
      "modelId": "mod-2021",
      "role": "Love Interest",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/best-rap-rnb-music-videos-2025",
+     "sourceName": "Revolt"
     },
     {
      "modelId": "mod-2022",
@@ -40570,7 +40642,9 @@
     {
      "modelId": "mod-2024",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hiphopdx.com/news/tyler-the-creator-recruits-lauren-london-nia-long-for-darling-i-video/",
+     "sourceName": "Hiphopdx"
     },
     {
      "modelId": "mod-2025",
@@ -40599,7 +40673,9 @@
     {
      "modelId": "mod-2029",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hot97.com/news/tyler-the-creator-taps-lauren-london-nia-long-willow-smith-for-darling-i-video/",
+     "sourceName": "Hot97"
     }
    ],
    "isThrowback": false
@@ -40657,7 +40733,9 @@
     {
      "modelId": "mod-2031",
      "role": "Starring Appearance",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://thatgrapejuice.net/2026/12/new-video-monaleo-parking-lot-pimpin-starring-olandria/",
+     "sourceName": "Thatgrapejuice"
     }
    ],
    "isThrowback": false
@@ -41622,7 +41700,9 @@
     {
      "modelId": "mod-120",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hiphopwired.com/182738/bangin-candy-birthday-songs-big-booty-girl-delianna-urena-photos/",
+     "sourceName": "Hip-Hop Wired"
     }
    ],
    "isThrowback": true
@@ -41651,7 +41731,9 @@
     {
      "modelId": "mod-120",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.vladtv.com/article/177872/vladtvs-vixen-of-the-day-delianna-urena",
+     "sourceName": "VladTV"
     }
    ],
    "isThrowback": true
@@ -41680,7 +41762,9 @@
     {
      "modelId": "mod-2128",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.araqueenbae.com/pages/about-ara",
+     "sourceName": "model website"
     }
    ],
    "isThrowback": false
@@ -41809,7 +41893,9 @@
     {
      "modelId": "mod-2133",
      "role": "Love Interest",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://stereogum.com/2220951/the-number-ones-t-i-s-whatever-you-like/columns/the-number-ones",
+     "sourceName": "Stereogum"
     }
    ],
    "isThrowback": true
@@ -42054,7 +42140,9 @@
     {
      "modelId": "mod-2147",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/15-iconic-video-vixens",
+     "sourceName": "REVOLT"
     },
     {
      "modelId": "mod-2148",
@@ -42243,7 +42331,9 @@
     {
      "modelId": "mod-2154",
      "role": "Love Interest",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/news/music/eminem-161-1274242",
+     "sourceName": "Nme"
     }
    ],
    "isThrowback": true
@@ -42301,7 +42391,9 @@
     {
      "modelId": "mod-2156",
      "role": "Suzanne",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/name/nm7190642/",
+     "sourceName": "credit page (IMDbPro)"
     }
    ],
    "isThrowback": false
@@ -42361,7 +42453,9 @@
     {
      "modelId": "mod-2162",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/15-iconic-video-vixens",
+     "sourceName": "REVOLT"
     },
     {
      "modelId": "mod-2163",
@@ -42465,12 +42559,30 @@
     {
      "modelId": "mod-2005",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.laweekly.com/top-10-sexiest-hip-hop-video-vixens/",
+     "sourceName": "LA Weekly"
     },
     {
      "modelId": "mod-2168",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/news/music/kanye-west-860-1342456",
+     "sourceName": "Nme"
+    },
+    {
+     "modelId": "mod-tracee-ellis-ross",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.jezebel.com/athleisure-is-not-for-you-1785965269",
+     "sourceName": "Jezebel"
+    },
+    {
+     "modelId": "mod-vida-guerra",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.jezebel.com/athleisure-is-not-for-you-1785965269",
+     "sourceName": "Jezebel"
     }
    ],
    "isThrowback": true
@@ -42499,7 +42611,9 @@
     {
      "modelId": "mod-2005",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.grunge.com/1325622/what-happened-these-2000s-video-vixens/",
+     "sourceName": "Grunge"
     },
     {
      "modelId": "mod-2169",
@@ -42596,7 +42710,9 @@
     {
      "modelId": "mod-2172",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://popculture.com/music/news/model-star-nelly-hot-in-herre-video-pasha-bleasdell-dead-38/",
+     "sourceName": "Popculture"
     }
    ],
    "isThrowback": true
@@ -42625,7 +42741,9 @@
     {
      "modelId": "mod-2173",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://madamenoire.com/241042/talk-about-a-come-up-12-models-who-turned-rap-video-appearances-into-acting-careers-and-more/8/",
+     "sourceName": "Madamenoire"
     }
    ],
    "isThrowback": true
@@ -42743,7 +42861,9 @@
     {
      "modelId": "mod-2147",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/15-iconic-video-vixens",
+     "sourceName": "REVOLT"
     }
    ],
    "isThrowback": true
@@ -42806,12 +42926,16 @@
     {
      "modelId": "mod-2176",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.bustle.com/entertainment/all-the-cameos-in-cardi-b-megan-thee-stallion-wap-music-video",
+     "sourceName": "Bustle"
     },
     {
      "modelId": "mod-2177",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.bustle.com/entertainment/all-the-cameos-in-cardi-b-megan-thee-stallion-wap-music-video",
+     "sourceName": "Bustle"
     },
     {
      "modelId": "mod-2178",
@@ -42828,7 +42952,9 @@
     {
      "modelId": "mod-156",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.bustle.com/entertainment/all-the-cameos-in-cardi-b-megan-thee-stallion-wap-music-video",
+     "sourceName": "Bustle"
     }
    ],
    "isThrowback": false
@@ -43175,7 +43301,9 @@
     {
      "modelId": "mod-2195",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.capitalxtra.com/news/central-cee-dating-history-relationship-timeline-girlfriends/",
+     "sourceName": "Capitalxtra"
     }
    ],
    "isThrowback": false
@@ -43204,7 +43332,9 @@
     {
      "modelId": "mod-2196",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.udiscovermusic.com/news/stormzy-onerepublic-spinall-perform-at-the-2022-european-vmas/",
+     "sourceName": "Udiscovermusic"
     }
    ],
    "isThrowback": false
@@ -43262,7 +43392,9 @@
     {
      "modelId": "mod-2007",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://jammerzine.com/krept-konan-release-first-2-tracks-and-videos-from-7-days-and-7-nights-mixtapes/",
+     "sourceName": "Jammerzine"
     }
    ],
    "isThrowback": false
@@ -45975,7 +46107,9 @@
     {
      "modelId": "mod-2279",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://i-d.co/article/stormzy-cigarettes-and-cush-film-inspired-by-album-gang-signs-and-prayer/",
+     "sourceName": "I-D"
     }
    ],
    "isThrowback": false
@@ -46162,7 +46296,9 @@
     {
      "modelId": "mod-2286",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.promonews.tv/videos/2023/10/19/jorja-smith-feelings-femi-ladi/83794",
+     "sourceName": "Promonews"
     }
    ],
    "isThrowback": false
@@ -46221,12 +46357,16 @@
     {
      "modelId": "mod-2288",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.capitalfm.com/news/tv-film/love-island/cast-cameo-music-videos/",
+     "sourceName": "Capitalfm"
     },
     {
      "modelId": "mod-2289",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.capitalfm.com/news/tv-film/love-island/cast-cameo-music-videos/",
+     "sourceName": "Capitalfm"
     }
    ],
    "isThrowback": false
@@ -46319,7 +46459,9 @@
     {
      "modelId": "mod-2293",
      "role": "Dancer Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/blogs/nme-blogs/tiktok-this-is-black-victor-kunda-ehiz-ufuah-dreya-mac-3075112",
+     "sourceName": "Nme"
     }
    ],
    "isThrowback": false
@@ -46406,22 +46548,30 @@
     {
      "modelId": "mod-2296",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/2023-02-16/273720/k-trap-interlude-video",
+     "sourceName": "Revolt"
     },
     {
      "modelId": "mod-2297",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/2023-02-16/273720/k-trap-interlude-video",
+     "sourceName": "Revolt"
     },
     {
      "modelId": "mod-2298",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/2023-02-16/273720/k-trap-interlude-video",
+     "sourceName": "Revolt"
     },
     {
      "modelId": "mod-2299",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/2023-02-16/273720/k-trap-interlude-video",
+     "sourceName": "Revolt"
     }
    ],
    "isThrowback": false
@@ -46451,7 +46601,9 @@
     {
      "modelId": "mod-2300",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.zararichards.co.uk/work",
+     "sourceName": "Zararichards"
     }
    ],
    "isThrowback": true
@@ -46569,7 +46721,9 @@
     {
      "modelId": "mod-2303",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.ok.co.uk/lifestyle/love-islands-ella-thomas-music-30188604.amp",
+     "sourceName": "Ok"
     }
    ],
    "isThrowback": false
@@ -46600,17 +46754,23 @@
     {
      "modelId": "mod-2304",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.brooklynvegan.com/fka-twigs-shares-dont-judge-me-ft-headie-one-fred-again/",
+     "sourceName": "Brooklynvegan"
     },
     {
      "modelId": "mod-2305",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.brooklynvegan.com/fka-twigs-shares-dont-judge-me-ft-headie-one-fred-again/",
+     "sourceName": "Brooklynvegan"
     },
     {
      "modelId": "mod-2306",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.brooklynvegan.com/fka-twigs-shares-dont-judge-me-ft-headie-one-fred-again/",
+     "sourceName": "Brooklynvegan"
     }
    ],
    "isThrowback": false
@@ -46641,7 +46801,9 @@
     {
      "modelId": "mod-2307",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://vimeo.com/channels/taztrondelix/475436056",
+     "sourceName": "Vimeo"
     }
    ],
    "isThrowback": false
@@ -46670,22 +46832,30 @@
     {
      "modelId": "mod-2308",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://cdn1.umg3.net/950/files/2022/09/STORMZY-PRODUCTION-CREDITS-MMMDI.pdf",
+     "sourceName": "Cdn1"
     },
     {
      "modelId": "mod-2309",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://cdn1.umg3.net/950/files/2022/09/STORMZY-PRODUCTION-CREDITS-MMMDI.pdf",
+     "sourceName": "Cdn1"
     },
     {
      "modelId": "mod-2310",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://cdn1.umg3.net/950/files/2022/09/STORMZY-PRODUCTION-CREDITS-MMMDI.pdf",
+     "sourceName": "Cdn1"
     },
     {
      "modelId": "mod-2311",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://cdn1.umg3.net/950/files/2022/09/STORMZY-PRODUCTION-CREDITS-MMMDI.pdf",
+     "sourceName": "Cdn1"
     }
    ],
    "isThrowback": false
@@ -46715,7 +46885,9 @@
     {
      "modelId": "mod-2312",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://djmag.com/news/stormzy-drops-new-single-toxic-trait-featuring-fredo-listen",
+     "sourceName": "Djmag"
     }
    ],
    "isThrowback": false
@@ -46744,12 +46916,23 @@
     {
      "modelId": "mod-2313",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/news/music/listen-to-headie-ones-slick-new-single-socials-3596288",
+     "sourceName": "Nme"
     },
     {
      "modelId": "mod-2314",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/news/music/listen-to-headie-ones-slick-new-single-socials-3596288",
+     "sourceName": "Nme"
+    },
+    {
+     "modelId": "mod-2298",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/news/music/listen-to-headie-ones-slick-new-single-socials-3596288",
+     "sourceName": "NME"
     }
    ],
    "isThrowback": false
@@ -46864,7 +47047,9 @@
     {
      "modelId": "mod-2322",
      "role": "Cameo / Presenter",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hellorayo.co.uk/mfr/entertainment/television/love-island-maya-jama-host",
+     "sourceName": "Hellorayo"
     }
    ],
    "isThrowback": false
@@ -46893,7 +47078,9 @@
     {
      "modelId": "mod-2323",
      "role": "Featured / Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/news/music/aitch-shares-summery-video-for-new-single-baby-3180195",
+     "sourceName": "Nme"
     }
    ],
    "isThrowback": false
@@ -55989,7 +56176,9 @@
     {
      "modelId": "mod-anok-yai",
      "role": "Love Interest",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=X7aF3nZOS98",
+     "sourceName": "Official YouTube description"
     }
    ],
    "isThrowback": false
@@ -56118,7 +56307,9 @@
     {
      "modelId": "mod-precious-lee",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/best-music-videos-starring-supermodels",
+     "sourceName": "Revolt"
     }
    ],
    "isThrowback": false
@@ -56147,12 +56338,16 @@
     {
      "modelId": "mod-alek-wek",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nBJRaflBDBg",
+     "sourceName": "official video credits"
     },
     {
      "modelId": "mod-paloma-elsesser",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.sonymusic.ca/press_release/doja-cat-releases-her-highly-anticipated-fifth-studio-album-vie",
+     "sourceName": "official press release"
     },
     {
      "modelId": "mod-karen-elson",
@@ -56171,12 +56366,16 @@
     {
      "modelId": "mod-alex-consani",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nBJRaflBDBg",
+     "sourceName": "official video credits"
     },
     {
      "modelId": "mod-amelia-gray",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nBJRaflBDBg",
+     "sourceName": "official video credits"
     },
     {
      "modelId": "mod-sora-choi",
@@ -56195,7 +56394,9 @@
     {
      "modelId": "mod-anok-yai",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nBJRaflBDBg",
+     "sourceName": "Official YouTube credits"
     },
     {
      "modelId": "mod-ida-heiner",
@@ -56245,7 +56446,9 @@
     {
      "modelId": "mod-anok-yai",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.papermag.com/offset-anok-yai",
+     "sourceName": "PAPER Magazine"
     }
    ],
    "isThrowback": false
@@ -56452,7 +56655,9 @@
     {
      "modelId": "mod-naomi-campbell",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://fashionista.com/2013/10/the-25-best-model-cameos-in-music-videos",
+     "sourceName": "Fashionista"
     },
     {
      "modelId": "mod-jessica-white",
@@ -56490,7 +56695,9 @@
     {
      "modelId": "mod-pamela-anderson",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/blogs/nme-blogs/kanye-west-his-five-greatest-videos-so-far-7183",
+     "sourceName": "Nme"
     },
     {
      "modelId": "mod-2023",
@@ -57386,7 +57593,9 @@
     {
      "modelId": "mod-alyssa-amazan",
      "role": "Dancer",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://alyssaamazan.com/wp-content/uploads/2026/09/2026-Dance-Resume-Alyssa-Amazan.pdf",
+     "sourceName": "model resume"
     }
    ],
    "isThrowback": false
@@ -57709,7 +57918,9 @@
     {
      "modelId": "mod-nancy-isime",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://rnbsoulsa.com/2026/10/26/victonys-slick-remix-gets-its-close-up-summer-walker/",
+     "sourceName": "Rnbsoulsa"
     }
    ],
    "isThrowback": false
