@@ -1,6 +1,6 @@
 {
- "version": "2026.12.30-cast-sources-social-bts",
- "updatedAt": "2026-12-30T13:11:22-06:00",
+ "version": "2026.12.30-framing-head-hip-metadata",
+ "updatedAt": "2026-12-30T13:44:27-07:00",
  "counts": {
   "videos": 743,
   "models": 925,
@@ -10,8 +10,8 @@
  },
  "files": {
   "catalogue.json": {
-   "bytes": 1306644,
-   "sha256": "e8dddf0653f1545d83b87600c0c24868997e8da04be44add213786c67ccac10d"
+   "bytes": 1306774,
+   "sha256": "e19de5fb5203029604a773ce42c7388cf07bf4b18e9c8503b83fae5cfd0ef0b5"
   },
   "viral.json": {
    "bytes": 109907,
