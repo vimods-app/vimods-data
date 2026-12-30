@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.30-cast-sources-second-pass",
- "generatedAt": "2026-12-30T06:15:21.954370Z",
+ "version": "2026.12.30-cast-sources-sarai-minx",
+ "generatedAt": "2026-12-30T06:20:44.990067Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -38964,7 +38964,9 @@
     {
      "modelId": "mod-2159",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hotnewhiphop.com/254808-g-eazy-tory-lanez-and-tygas-pornhub-hosted-still-be-friends-is-filled-with-nudity-news",
+     "sourceName": "HotNewHipHop"
     }
    ],
    "isThrowback": false

@@ -1,6 +1,6 @@
 {
- "version": "2026.12.30-cast-sources-second-pass",
- "updatedAt": "2026-12-30T06:15:21.954370Z",
+ "version": "2026.12.30-cast-sources-sarai-minx",
+ "updatedAt": "2026-12-30T06:20:44.990067Z",
  "counts": {
   "videos": 743,
   "models": 925,
@@ -10,8 +10,8 @@
  },
  "files": {
   "catalogue.json": {
-   "bytes": 1299803,
-   "sha256": "7440c4eb8d96212bfbf452a89359d9df62dc8d2d68a1e72a979f0d4dd88f7382"
+   "bytes": 1299982,
+   "sha256": "21175e499d30a0edca1404eef1e127dac5b725afa02f3ddaba4ef9731407ecfa"
   },
   "viral.json": {
    "bytes": 108430,
