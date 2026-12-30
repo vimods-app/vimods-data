@@ -1,6 +1,6 @@
 {
- "version": "2026.12.30-photo-rule-no-bikini-no-bw",
- "updatedAt": "2026-12-30T22:20:00Z",
+ "version": "2026.12.30-larissa-castillo-photo",
+ "updatedAt": "2026-12-30T23:05:00Z",
  "counts": {
   "videos": 743,
   "models": 925,
@@ -10,8 +10,8 @@
  },
  "files": {
   "catalogue.json": {
-   "bytes": 995510,
-   "sha256": "81423798cbe1c17036a7668842bbf0aac5885c773922745f2afed804be551710"
+   "bytes": 995520,
+   "sha256": "c68bac697e9d5c2ee42744d026e236f793b79ed8bd139a65d662f8ccf2147953"
   },
   "viral.json": {
    "bytes": 109907,
