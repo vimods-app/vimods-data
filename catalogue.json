@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.30-deepika-trending-photo",
+ "version": "2026.12.30-cast-sources-social-bts",
  "generatedAt": "2026-12-30T07:01:17.404Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
@@ -33229,7 +33229,9 @@
     {
      "modelId": "mod-lisa-visagie",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.imdb.com/name/nm6887265/",
+     "sourceName": "IMDb"
     },
     {
      "modelId": "mod-giulini-wever",
@@ -33282,7 +33284,9 @@
     {
      "modelId": "mod-445",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://skillsnag.com/skl/67df0d3c-2013-438c-897b-5aecf20c7e72/allure-dance-fitness-studio",
+     "sourceName": "SkillSnag Allure Dance & Fitness Studio"
     },
     {
      "modelId": "mod-221",
@@ -33370,7 +33374,9 @@
     {
      "modelId": "mod-214",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://resumes.breakdownexpress.com/1925041-5431678-37713",
+     "sourceName": "Xcel Talent Agency resume"
     },
     {
      "modelId": "mod-435",
@@ -34995,7 +35001,9 @@
     {
      "modelId": "mod-392",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hiphopsince1987.com/2021/fashion/super-model-tiana-musarra-walks-ny-fashion-week-runway/",
+     "sourceName": "HipHopSince1987 Tiana Musarra profile"
     }
    ],
    "isThrowback": false
@@ -36869,7 +36877,9 @@
     {
      "modelId": "mod-191",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.famousbirthdays.com/people/e-dot.html",
+     "sourceName": "Famous Birthdays"
     },
     {
      "modelId": "mod-393",
@@ -37632,7 +37642,9 @@
     {
      "modelId": "mod-176",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.thecityceleb.com/biography/personality/content-creator/sara-orrego-biography-age-net-worth-songs-career-instagram-height-parents-boyfriend/",
+     "sourceName": "TheCityCeleb"
     },
     {
      "modelId": "mod-178",
@@ -37707,7 +37719,9 @@
     {
      "modelId": "mod-172",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://mixtapes.tv/steph-lecor-saturday-video/",
+     "sourceName": "Mixtape TV"
     },
     {
      "modelId": "mod-170",
@@ -37830,7 +37844,9 @@
     {
      "modelId": "mod-162",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://modelhurd.com/person/lea-franchesca",
+     "sourceName": "Model Hurd"
     },
     {
      "modelId": "mod-163",
@@ -39649,7 +39665,9 @@
     {
      "modelId": "mod-54",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/name/nm9908806/?ref_=tt_pub_cst_img_197",
+     "sourceName": "IMDbPro Stephanie Heiner filmography"
     }
    ],
    "isThrowback": false
@@ -40053,7 +40071,9 @@
     {
      "modelId": "mod-15",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://allrapnews.com/featured/cheflodeezy-snaps-on-new-single-buck-the-jack/",
+     "sourceName": "All Rap News"
     }
    ],
    "isThrowback": false
@@ -42737,7 +42757,9 @@
     {
      "modelId": "mod-2164",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Big_Pimpin%27",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
