@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.30-cast-sources-sarai-minx",
- "generatedAt": "2026-12-30T06:20:44.990067Z",
+ "version": "2026.12.30-cast-sources-still-be-friends-imdb",
+ "generatedAt": "2026-12-30T06:22:47.354798Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -38926,7 +38926,9 @@
     {
      "modelId": "mod-78",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.imdb.com/title/tt12092640/fullcredits/",
+     "sourceName": "IMDb"
     },
     {
      "modelId": "mod-77",
