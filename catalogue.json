@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.29-cast-sources-batch1",
+ "version": "2026.12.29-cast-sources-batch2",
  "generatedAt": "2026-12-29T19:17:45Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
@@ -8040,6 +8040,24 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-brooke-bailey",
+   "slug": "brooke-bailey",
+   "name": "Brooke Bailey",
+   "initials": "BB",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": null,
+   "handles": {
+    "instagram": {
+     "handle": "brookebaileyinc",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-29",
+   "updatedAt": "2026-12-29"
+  },
+  {
    "id": "mod-44",
    "slug": "brookell-barber",
    "name": "Brookell Barber",
@@ -11847,6 +11865,24 @@
     }
    },
    "addedAt": "2026-12-22",
+   "updatedAt": "2026-12-29"
+  },
+  {
+   "id": "mod-evelyn-lozada",
+   "slug": "evelyn-lozada",
+   "name": "Evelyn Lozada",
+   "initials": "EL",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": null,
+   "handles": {
+    "instagram": {
+     "handle": "evelynlozada",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-29",
    "updatedAt": "2026-12-29"
   },
   {
@@ -27441,6 +27477,24 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-shaniece-hairston",
+   "slug": "shaniece-hairston",
+   "name": "Shaniece Hairston",
+   "initials": "SH",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": null,
+   "handles": {
+    "instagram": {
+     "handle": "shanieceh",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-29",
+   "updatedAt": "2026-12-29"
+  },
+  {
    "id": "mod-2192",
    "slug": "shanina-shaik",
    "name": "Shanina Shaik",
@@ -32748,7 +32802,9 @@
     {
      "modelId": "mod-jodie-turner-smith",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://thatgrapejuice.net/2026/12/new-video-usher-on-me-starring-jodie-turner-smith/",
+     "sourceName": "Thatgrapejuice"
     }
    ],
    "isThrowback": false
@@ -32778,7 +32834,9 @@
     {
      "modelId": "mod-2237",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.canalcapital.gov.co/actualidad/ryan-castro-musica-diciembre-modita-antigua-y-el-titi/",
+     "sourceName": "Canalcapital"
     }
    ],
    "isThrowback": false
@@ -32810,7 +32868,9 @@
     {
      "modelId": "mod-imaray-ulloa",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.cubanosfamosos.com/es/imaray-ulloa-sazon-videoclip-dany-ome-kevincito-el-13-zurdo-mc-2026",
+     "sourceName": "Cubanosfamosos"
     }
    ],
    "isThrowback": false
@@ -32872,7 +32932,9 @@
     {
      "modelId": "mod-ginni-kapoor",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=u1C3tCqIZvg",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -32969,12 +33031,16 @@
     {
      "modelId": "mod-ivonnah-erskine",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.clipland.com/Summary/701013837/",
+     "sourceName": "Clipland"
     },
     {
      "modelId": "mod-daphne-joy",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.clipland.com/Summary/701013837/",
+     "sourceName": "Clipland"
     },
     {
      "modelId": "mod-2007",
@@ -32989,7 +33055,9 @@
     {
      "modelId": "mod-giulini-wever",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.clipland.com/Summary/701013837/",
+     "sourceName": "Clipland"
     }
    ],
    "isThrowback": true
@@ -33028,7 +33096,9 @@
     {
      "modelId": "mod-446",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.tinyfacet.com/tag/jessica-kylie/",
+     "sourceName": "Tinyfacet"
     },
     {
      "modelId": "mod-445",
@@ -33043,7 +33113,9 @@
     {
      "modelId": "mod-449",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Demi_Rose",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -33072,22 +33144,30 @@
     {
      "modelId": "mod-428",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/title/tt13993066/?ref_=tt_pub_cst_kf_103",
+     "sourceName": "Pro"
     },
     {
      "modelId": "mod-429",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/title/tt13993066/?ref_=tt_pub_cst_kf_103",
+     "sourceName": "Pro"
     },
     {
      "modelId": "mod-430",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/title/tt13993066/?ref_=tt_pub_cst_kf_103",
+     "sourceName": "Pro"
     },
     {
      "modelId": "mod-431",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/title/tt13993066/?ref_=tt_pub_cst_kf_103",
+     "sourceName": "Pro"
     },
     {
      "modelId": "mod-432",
@@ -33117,7 +33197,9 @@
     {
      "modelId": "mod-436",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/title/tt13993066/?ref_=tt_pub_cst_kf_103",
+     "sourceName": "Pro"
     },
     {
      "modelId": "mod-238",
@@ -34707,7 +34789,9 @@
     {
      "modelId": "mod-287",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://marianainla.com/2021/07/26/meet-dakitis-model-kimberly-secrets-of-the-video-her-vintage-brand-kimberlys-rose-beauty-routine-life-in-la/",
+     "sourceName": "Marianainla"
     },
     {
      "modelId": "mod-392",
@@ -35284,12 +35368,16 @@
     {
      "modelId": "mod-339",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.listal.com/krislian-rodriguez",
+     "sourceName": "Listal"
     },
     {
      "modelId": "mod-338",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nssmag.com/en/beauty/20066/cindy-kimberly-style",
+     "sourceName": "Nssmag"
     }
    ],
    "isThrowback": false
@@ -35694,7 +35782,9 @@
     {
      "modelId": "mod-274",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://ifann.net/wiki/kathryn-celestre",
+     "sourceName": "Ifann"
     }
    ],
    "isThrowback": false
@@ -35772,7 +35862,9 @@
     {
      "modelId": "mod-271",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://wild-n-out.fandom.com/wiki/Tee",
+     "sourceName": "Wild-N-Out"
     }
    ],
    "isThrowback": true
@@ -35992,7 +36084,9 @@
     {
      "modelId": "mod-2161",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://theblast.com/53990/dj-khaled-music-video-lawsuit/",
+     "sourceName": "Theblast"
     }
    ],
    "isThrowback": false
@@ -36089,7 +36183,9 @@
     {
      "modelId": "mod-239",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://thesource.com/2020/02/13/tx-stripper-who-fell-off-pole-says-she-never-wants-to-dance-again/",
+     "sourceName": "Thesource"
     }
    ],
    "isThrowback": false
@@ -36237,7 +36333,9 @@
     {
      "modelId": "mod-213",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bookingagentinfo.com/celebrity/shaquira-mendez/",
+     "sourceName": "Bookingagentinfo"
     },
     {
      "modelId": "mod-223",
@@ -36466,7 +36564,9 @@
     {
      "modelId": "mod-200",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://sessionmag.com/kristina-menissov/",
+     "sourceName": "Sessionmag"
     },
     {
      "modelId": "mod-201",
@@ -36525,7 +36625,9 @@
     {
      "modelId": "mod-225",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://networthpost.com/amanda-trivizas-wiki-age-measurements-boyfriend-height/",
+     "sourceName": "Networthpost"
     }
    ],
    "isThrowback": false
@@ -37033,7 +37135,9 @@
     {
      "modelId": "mod-190",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/name/nm7642239/",
+     "sourceName": "Pro"
     }
    ],
    "isThrowback": false
@@ -37254,7 +37358,9 @@
     {
      "modelId": "mod-182",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hiphopwired.com/188202/bangin-candy-rick-ross-diced-pineapples-stunner-bernice-burgos-photos/0",
+     "sourceName": "Hiphopwired"
     },
     {
      "modelId": "mod-183",
@@ -37407,7 +37513,9 @@
     {
      "modelId": "mod-169",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.modelhurd.com/person/suzette-james",
+     "sourceName": "Modelhurd"
     },
     {
      "modelId": "mod-168",
@@ -37456,7 +37564,9 @@
     {
      "modelId": "mod-164",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://glammagazine.co.uk/sveta-bilyalova/",
+     "sourceName": "Glammagazine"
     }
    ],
    "isThrowback": false
@@ -37553,7 +37663,9 @@
     {
      "modelId": "mod-160",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/quavo-bubble-gum-video-watch-draya-michele-cameo/",
+     "sourceName": "Xxlmag"
     }
    ],
    "isThrowback": false
@@ -37582,7 +37694,9 @@
     {
      "modelId": "mod-159",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=Yv8e8h2xFCA",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": true
@@ -37919,7 +38033,9 @@
     {
      "modelId": "mod-135",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://modelhurd.com/person/taylor-hing",
+     "sourceName": "Modelhurd"
     }
    ],
    "isThrowback": false
@@ -38328,7 +38444,9 @@
     {
      "modelId": "mod-106",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://modelhurd.com/person/kimberly-hoy",
+     "sourceName": "Modelhurd"
     }
    ],
    "isThrowback": false
@@ -38683,7 +38801,9 @@
     {
      "modelId": "mod-72",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://allhiphop.com/news/g-eazy-taps-tyga-tory-lanez-for-nsfw-still-be-friends-music-video/",
+     "sourceName": "Allhiphop"
     },
     {
      "modelId": "mod-78",
@@ -38703,7 +38823,9 @@
     {
      "modelId": "mod-73",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://allhiphop.com/news/g-eazy-taps-tyga-tory-lanez-for-nsfw-still-be-friends-music-video/",
+     "sourceName": "Allhiphop"
     },
     {
      "modelId": "mod-2157",
@@ -39221,7 +39343,9 @@
     {
      "modelId": "mod-383",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bmedia.castingnetworks.com/cn-hot//7ebcc4e6-ff6e-11ef-9fc5-355439fb714e",
+     "sourceName": "Bmedia"
     }
    ],
    "isThrowback": false
@@ -39279,7 +39403,9 @@
     {
      "modelId": "mod-59",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://acousticmd.com/daraja-superstar-puts-industry-on-notice-with-new-single-putting-on-for-my-city/",
+     "sourceName": "AcousticMD article"
     },
     {
      "modelId": "mod-123",
@@ -39416,7 +39542,9 @@
     {
      "modelId": "mod-40",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.uvn.news/crowning-glory-sisily-marin-reigns-as-universal-woman-cuba-2026/",
+     "sourceName": "Uvn"
     },
     {
      "modelId": "mod-39",
@@ -40099,7 +40227,9 @@
     {
      "modelId": "mod-2001",
      "role": "Video Vixen",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Bachelor_(song)",
+     "sourceName": "Wikipedia"
     },
     {
      "modelId": "mod-2002",
@@ -40109,12 +40239,16 @@
     {
      "modelId": "mod-2003",
      "role": "Video Vixen",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://uproxx.com/music/gunna-turbo-bachelor-video/",
+     "sourceName": "Uproxx"
     },
     {
      "modelId": "mod-2004",
      "role": "Video Vixen",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://top40-charts.com/news.php?nid=185734",
+     "sourceName": "Top40-Charts"
     },
     {
      "modelId": "mod-2005",
@@ -40161,7 +40295,9 @@
     {
      "modelId": "mod-2009",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Bandit_(Don_Toliver_song)",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -40225,7 +40361,9 @@
     {
      "modelId": "mod-2013",
      "role": "Choreographer",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=H58vbez_m4E",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-2014",
@@ -40321,7 +40459,9 @@
     {
      "modelId": "mod-2017",
      "role": "Lead Actress",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=KNxv88wUgnM",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -40348,17 +40488,23 @@
     {
      "modelId": "mod-2018",
      "role": "Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=L_VyOB474oA",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-2019",
      "role": "Roller Girl",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=L_VyOB474oA",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-2020",
      "role": "Roller Girl",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=L_VyOB474oA",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -40390,7 +40536,9 @@
     {
      "modelId": "mod-2022",
      "role": "Love Interest",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://winners.webbyawards.com/2026/video-film/general-video-film/music-video/362659/kendrick-lamar-sza-luther",
+     "sourceName": "Winners"
     }
    ],
    "isThrowback": false
@@ -40437,12 +40585,16 @@
     {
      "modelId": "mod-2027",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hot97.com/news/tyler-the-creator-taps-lauren-london-nia-long-willow-smith-for-darling-i-video/",
+     "sourceName": "Hot97"
     },
     {
      "modelId": "mod-2028",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hot97.com/news/tyler-the-creator-taps-lauren-london-nia-long-willow-smith-for-darling-i-video/",
+     "sourceName": "Hot97"
     },
     {
      "modelId": "mod-2029",
@@ -40474,7 +40626,9 @@
     {
      "modelId": "mod-2030",
      "role": "Starring Appearance",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://athlonsports.com/tennis/coco-gauff-opens-up-about-her-parents-disapproval-of-gunna-music-video-cameo",
+     "sourceName": "Athlonsports"
     }
    ],
    "isThrowback": false
@@ -40533,7 +40687,9 @@
     {
      "modelId": "mod-2101",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Despacito",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -40562,7 +40718,9 @@
     {
      "modelId": "mod-2102",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Felices_los_4",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -40591,7 +40749,9 @@
     {
      "modelId": "mod-2103",
      "role": "Lead Dancer",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://es.wikipedia.org/wiki/Bailando_(canci%C3%B3n_de_Enrique_Iglesias)",
+     "sourceName": "Es"
     }
    ],
    "isThrowback": true
@@ -40620,7 +40780,9 @@
     {
      "modelId": "mod-2104",
      "role": "Lead Actress",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.sonymusic.es/lanzamientos/romeo-santos-estrena-el-videoclip-de-su-nuevo-single-propuesta-indecente/",
+     "sourceName": "Sonymusic"
     }
    ],
    "isThrowback": true
@@ -40650,7 +40812,9 @@
     {
      "modelId": "mod-2105",
      "role": "Lead Actress",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.universalmusic.ca/2020/07/24/j-balvin-dua-lipa-bad-bunny-and-tainy-share-new-single-video-un-dia-one-day/",
+     "sourceName": "Universalmusic"
     }
    ],
    "isThrowback": false
@@ -40679,7 +40843,9 @@
     {
      "modelId": "mod-100",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Haw%C3%A1i_(song)",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -40708,32 +40874,44 @@
     {
      "modelId": "mod-2106",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.sonymusic.es/actualidad/shakira-presenta-el-esperado-video-de-soltera/",
+     "sourceName": "Sonymusic"
     },
     {
      "modelId": "mod-2107",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.sonymusic.es/actualidad/shakira-presenta-el-esperado-video-de-soltera/",
+     "sourceName": "Sonymusic"
     },
     {
      "modelId": "mod-2108",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebmix.com/shakira-shares-star-studded-music-video-for-latest-single-soltera/",
+     "sourceName": "Celebmix"
     },
     {
      "modelId": "mod-2109",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebmix.com/shakira-shares-star-studded-music-video-for-latest-single-soltera/",
+     "sourceName": "Celebmix"
     },
     {
      "modelId": "mod-2110",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebmix.com/shakira-shares-star-studded-music-video-for-latest-single-soltera/",
+     "sourceName": "Celebmix"
     },
     {
      "modelId": "mod-2111",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebmix.com/shakira-shares-star-studded-music-video-for-latest-single-soltera/",
+     "sourceName": "Celebmix"
     }
    ],
    "isThrowback": false
@@ -40762,7 +40940,9 @@
     {
      "modelId": "mod-2112",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://remezcla.com/music/watch-karol-g-shares-romance-with-young-miko-on-contigo-music-video/",
+     "sourceName": "Remezcla"
     }
    ],
    "isThrowback": false
@@ -40791,7 +40971,9 @@
     {
      "modelId": "mod-2113",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Caro_(Bad_Bunny_song)",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -40820,17 +41002,23 @@
     {
      "modelId": "mod-2114",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.thefader.com/2023/05/19/bad-bunny-where-she-goes-video-frank-ocean",
+     "sourceName": "Thefader"
     },
     {
      "modelId": "mod-2115",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.thefader.com/2023/05/19/bad-bunny-where-she-goes-video-frank-ocean",
+     "sourceName": "Thefader"
     },
     {
      "modelId": "mod-2116",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.thefader.com/2023/05/19/bad-bunny-where-she-goes-video-frank-ocean",
+     "sourceName": "Thefader"
     }
    ],
    "isThrowback": false
@@ -40859,7 +41047,9 @@
     {
      "modelId": "mod-2117",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://radiocosmonova.com/sebastian-yatra-lanzo-el-video-de-tacones-rojos-protagonizado-por-la-actriz-que-decian-era-su-nueva-novia/",
+     "sourceName": "Radiocosmonova"
     }
    ],
    "isThrowback": false
@@ -40888,7 +41078,9 @@
     {
      "modelId": "mod-2118",
      "role": "Featured Dancer",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hellomagazine.com/celebrities/875965/meet-joe-jonas-rumored-girlfriend-model-tatiana-gabriela",
+     "sourceName": "Hellomagazine"
     }
    ],
    "isThrowback": false
@@ -40919,7 +41111,9 @@
     {
      "modelId": "mod-100",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Bella_y_Sensual",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -40949,12 +41143,16 @@
     {
      "modelId": "mod-2119",
      "role": "Lead Actress",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.filmaffinity.com/en/fullcredits.php?movie_id=701582",
+     "sourceName": "Filmaffinity"
     },
     {
      "modelId": "mod-2198",
      "role": "Featured Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.soho.co/entretenimiento/articulo/mia-khalifa-aparece-en-nuevo-y-sensual-video-de-karol-g/202254/",
+     "sourceName": "Soho"
     }
    ],
    "isThrowback": false
@@ -40983,7 +41181,9 @@
     {
      "modelId": "mod-2120",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://es.wikipedia.org/wiki/El_pr%C3%A9stamo",
+     "sourceName": "Es"
     }
    ],
    "isThrowback": false
@@ -41012,7 +41212,9 @@
     {
      "modelId": "mod-2121",
      "role": "Lead Actress",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://elperiodicousa.com/myke-towers-estrena-video-para-lala/",
+     "sourceName": "Elperiodicousa"
     }
    ],
    "isThrowback": false
@@ -41070,7 +41272,9 @@
     {
      "modelId": "mod-2123",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.cmtv.com.ar/noticias/noticia_completa.php?bnid=2498&nid=30355&artista=Bad_Bunny&titulo=Bad_Bunny_estrena_un_nuevo_videoclip",
+     "sourceName": "Cmtv"
     }
    ],
    "isThrowback": false
@@ -41102,7 +41306,9 @@
     {
      "modelId": "mod-2124",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.ondacero.com.pe/modelo-peruana-protagoniza-el-ultimo-videoclip-de-feid-y-j-balvin/",
+     "sourceName": "Ondacero"
     }
    ],
    "isThrowback": false
@@ -41131,17 +41337,23 @@
     {
      "modelId": "mod-2125",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://canaltrece.com.co/noticias/lo-nuevo-de-maluma-bronceador-ya-suena-como-el-hit-del-verano-2025/",
+     "sourceName": "Canaltrece"
     },
     {
      "modelId": "mod-2126",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://elperiodicousa.com/maluma-celebra-el-verano-con-bronceador-y-un-video-grabado-en-cartagena-de-indias/",
+     "sourceName": "Elperiodicousa"
     },
     {
      "modelId": "mod-2127",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://canaltrece.com.co/noticias/lo-nuevo-de-maluma-bronceador-ya-suena-como-el-hit-del-verano-2025/",
+     "sourceName": "Canaltrece"
     }
    ],
    "isThrowback": false
@@ -41321,7 +41533,9 @@
     {
      "modelId": "mod-2002",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Back_to_the_Crib",
+     "sourceName": "Wikipedia song article"
     }
    ],
    "isThrowback": true
@@ -41495,7 +41709,9 @@
     {
      "modelId": "mod-2129",
      "role": "Love Interest",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://imvdb.com/video/chris-brown/autumn-leaves",
+     "sourceName": "IMVDb"
     }
    ],
    "isThrowback": true
@@ -41524,12 +41740,16 @@
     {
      "modelId": "mod-2130",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://imvdb.com/video/chris-brown/sweet-love",
+     "sourceName": "IMVDb"
     },
     {
      "modelId": "mod-2131",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://imvdb.com/video/chris-brown/sweet-love",
+     "sourceName": "IMVDb"
     }
    ],
    "isThrowback": true
@@ -41558,7 +41778,9 @@
     {
      "modelId": "mod-2132",
      "role": "Lead Dancer",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hellobeautiful.com/4440609/who-is-terry-taylor/",
+     "sourceName": "Hellobeautiful"
     }
    ],
    "isThrowback": false
@@ -41645,42 +41867,58 @@
     {
      "modelId": "mod-2135",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://tejiendocultura.org/karol-g-provenza-official-video/",
+     "sourceName": "Tejiendocultura"
     },
     {
      "modelId": "mod-2136",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://tejiendocultura.org/karol-g-provenza-official-video/",
+     "sourceName": "Tejiendocultura"
     },
     {
      "modelId": "mod-2137",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://tejiendocultura.org/karol-g-provenza-official-video/",
+     "sourceName": "Tejiendocultura"
     },
     {
      "modelId": "mod-2138",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=X1gxo3Pfwzc",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-2139",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://tejiendocultura.org/karol-g-provenza-official-video/",
+     "sourceName": "Tejiendocultura"
     },
     {
      "modelId": "mod-2140",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=X1gxo3Pfwzc",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-2141",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=X1gxo3Pfwzc",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-2142",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://tejiendocultura.org/karol-g-provenza-official-video/",
+     "sourceName": "Tejiendocultura"
     }
    ],
    "isThrowback": false
@@ -41771,7 +42009,9 @@
     {
      "modelId": "mod-2144",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://es.wikipedia.org/wiki/Dile_que_t%C3%BA_me_quieres",
+     "sourceName": "Es"
     }
    ],
    "isThrowback": false
@@ -41800,12 +42040,16 @@
     {
      "modelId": "mod-2145",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/eye-candy-desire/",
+     "sourceName": "Xxlmag"
     },
     {
      "modelId": "mod-2146",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://musicvideo.fandom.com/wiki/Candy_Shop",
+     "sourceName": "Musicvideo"
     },
     {
      "modelId": "mod-2147",
@@ -41849,7 +42093,9 @@
     {
      "modelId": "mod-2149",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hiphopwired.com/196897/bangin-candy-jamaican-vixen-kara-allison-photos/11/",
+     "sourceName": "Hiphopwired"
     }
    ],
    "isThrowback": true
@@ -41878,7 +42124,9 @@
     {
      "modelId": "mod-2150",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bossip.com/1120440/reality-stars-featured-in-popular-music-videos-throwback/",
+     "sourceName": "Bossip"
     }
    ],
    "isThrowback": true
@@ -41907,12 +42155,37 @@
     {
      "modelId": "mod-2151",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hellobeautiful.com/playlist/nicki-minaj-cardi-b-enemies-good-form-video/",
+     "sourceName": "Hellobeautiful"
     },
     {
      "modelId": "mod-2152",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hellobeautiful.com/playlist/nicki-minaj-cardi-b-enemies-good-form-video/",
+     "sourceName": "Hellobeautiful"
+    },
+    {
+     "modelId": "mod-evelyn-lozada",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/nicki-minaj-good-form-remix-video-lil-wayne-lauren-london/",
+     "sourceName": "Xxlmag"
+    },
+    {
+     "modelId": "mod-brooke-bailey",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/nicki-minaj-good-form-remix-video-lil-wayne-lauren-london/",
+     "sourceName": "Xxlmag"
+    },
+    {
+     "modelId": "mod-shaniece-hairston",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://thejasminebrand.com/2018/11/29/nicki-minaj-gets-milky-with-lil-wayne-for-good-form-video/",
+     "sourceName": "Thejasminebrand"
     }
    ],
    "isThrowback": false
@@ -42057,7 +42330,9 @@
     {
      "modelId": "mod-65",
      "role": "Appearance",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/TQM_(song)",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -42125,7 +42400,9 @@
     {
      "modelId": "mod-2165",
      "role": "Love Interest",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://boardroom.tv/the-business-behind-money-aint-a-thang/",
+     "sourceName": "Boardroom"
     },
     {
      "modelId": "mod-2166",
@@ -42435,7 +42712,9 @@
     {
      "modelId": "mod-2162",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://theboombox.com/where-are-they-now-gloria-velez/",
+     "sourceName": "Theboombox"
     }
    ],
    "isThrowback": true
@@ -42542,7 +42821,9 @@
     {
      "modelId": "mod-2179",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/WAP_%28song%29",
+     "sourceName": "Wikipedia"
     },
     {
      "modelId": "mod-156",
@@ -42606,12 +42887,16 @@
     {
      "modelId": "mod-2181",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://es.wikipedia.org/wiki/Ella_baila_sola_(canci%C3%B3n)",
+     "sourceName": "Es"
     },
     {
      "modelId": "mod-2182",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://portaldelsurcancun.com/2024/04/03/premian-a-eslabon-armado-en-los-iheart-music-awards-por-ella-baila-sola/",
+     "sourceName": "Portaldelsurcancun"
     }
    ],
    "isThrowback": false
@@ -42669,7 +42954,9 @@
     {
      "modelId": "mod-2187",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://es.wikipedia.org/wiki/Todo_de_ti",
+     "sourceName": "Es"
     }
    ],
    "isThrowback": false
@@ -42698,7 +42985,9 @@
     {
      "modelId": "mod-2188",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.lasestrellas.tv/famosos/rauw-alejandro-y-valeria-duque-quien-es-la-modelo-con-quien-el-habria-sido-infiel-a-rosalia",
+     "sourceName": "Lasestrellas"
     }
    ],
    "isThrowback": false
@@ -42727,7 +43016,9 @@
     {
      "modelId": "mod-2189",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.cine.com/peliculas.php?pelicula=127471",
+     "sourceName": "Cine"
     }
    ],
    "isThrowback": true
@@ -42785,12 +43076,16 @@
     {
      "modelId": "mod-2191",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.sonymusic.ca/press_release/maluma-releases-new-single-and-video-sobrio",
+     "sourceName": "Sonymusic"
     },
     {
      "modelId": "mod-2192",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.sonymusic.ca/press_release/maluma-releases-new-single-and-video-sobrio",
+     "sourceName": "Sonymusic"
     }
    ],
    "isThrowback": false
@@ -42820,7 +43115,9 @@
     {
      "modelId": "mod-2193",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.backstage.com/u/elinahsiung/",
+     "sourceName": "Backstage"
     }
    ],
    "isThrowback": false
@@ -43024,7 +43321,9 @@
     {
      "modelId": "mod-2200",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.ipauta.com/nicky-jam-graba-en-colombia-el-video-de-su-mas-reciente-exito-travesuras/",
+     "sourceName": "Ipauta"
     }
    ],
    "isThrowback": true
@@ -43082,7 +43381,9 @@
     {
      "modelId": "mod-2202",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.elnuevodia.com/entretenimiento/musica/notas/fogosa-monic-perez-en-video-de-yandel/",
+     "sourceName": "Elnuevodia"
     }
    ],
    "isThrowback": true
@@ -43142,7 +43443,9 @@
     {
      "modelId": "mod-2205",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.hispanicallyyours.com/nicky-jam-releases-new-single-polvo-featuring-myke-towers/",
+     "sourceName": "Hispanicallyyours"
     }
    ],
    "isThrowback": false
@@ -43172,7 +43475,9 @@
     {
      "modelId": "mod-2206",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://digital58.com.ve/site/2022/09/14/caterine-baker-protagoniza-videoclip-de-reik-con-sech/",
+     "sourceName": "Digital58"
     }
    ],
    "isThrowback": false
@@ -43203,7 +43508,9 @@
     {
      "modelId": "mod-2207",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://fangea.com/virginia-sanhouse",
+     "sourceName": "Fangea"
     }
    ],
    "isThrowback": false
@@ -43234,7 +43541,9 @@
     {
      "modelId": "mod-2208",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.lazona.com.pe/espectaculos/flavia-laos-sorprende-siendo-la-protagonista-del-nuevo-video-musical-de-farruko-kevvo-y-wisin-ag-noticia-1396944",
+     "sourceName": "Lazona"
     }
    ],
    "isThrowback": false
@@ -43293,7 +43602,9 @@
     {
      "modelId": "mod-2210",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.moda.com.pe/noticias/musica/chyno-miranda-mau-ricky-estreno-carino-mio-video-40081/",
+     "sourceName": "Moda"
     }
    ],
    "isThrowback": false
@@ -43322,7 +43633,9 @@
     {
      "modelId": "mod-2208",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://elbocon.pe/boconvip/flavia-laos-participa-en-el-videoclip-de-problema-la-nueva-cancion-de-daddy-yankee-nndc-noticia/",
+     "sourceName": "Elbocon"
     }
    ],
    "isThrowback": false
@@ -43380,7 +43693,9 @@
     {
      "modelId": "mod-2212",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://amariemagazine.com/2021/07/08/la-superestrella-de-la-musica-latina-ozuna-estrena-el-video-musical-de-su-nuevo-sencillo-este-loko/",
+     "sourceName": "Amariemagazine"
     }
    ],
    "isThrowback": false
@@ -43409,7 +43724,9 @@
     {
      "modelId": "mod-2213",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://rumberos.net/fefi-oliveira-sera-homosexual-en-la-nueva-produccion-de-telemundo/",
+     "sourceName": "Rumberos"
     }
    ],
    "isThrowback": false
@@ -43468,7 +43785,9 @@
     {
      "modelId": "mod-2215",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://elgeneroplus.com/page/200/?s=RB",
+     "sourceName": "Elgeneroplus"
     }
    ],
    "isThrowback": false
@@ -43498,7 +43817,9 @@
     {
      "modelId": "mod-2216",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://walterkolm.com/esp/wisin-recibe-nominacion-a-los-billboard-music-awards-2018-a-la-cancion-top-latina-por-escapate-conmigo-ft-ozuna/",
+     "sourceName": "Walterkolm"
     }
    ],
    "isThrowback": false
@@ -43616,7 +43937,9 @@
     {
      "modelId": "mod-2219",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.backstage.com/u/heloine-moreno",
+     "sourceName": "Backstage"
     }
    ],
    "isThrowback": false
@@ -43645,7 +43968,9 @@
     {
      "modelId": "mod-2220",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://es.wikipedia.org/wiki/Virtual_Diva",
+     "sourceName": "Es"
     }
    ],
    "isThrowback": true
@@ -43674,7 +43999,9 @@
     {
      "modelId": "mod-2221",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://ia800708.us.archive.org/18/items/gov.uscourts.nysd.448545/gov.uscourts.nysd.448545.81.0.pdf",
+     "sourceName": "Ia800708"
     }
    ],
    "isThrowback": true
@@ -43704,7 +44031,9 @@
     {
      "modelId": "mod-2222",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.ipauta.com/wisin-y-oneill-le-cantan-cumpleanos-a-la-modelo-michelle-lopez/",
+     "sourceName": "Ipauta"
     }
    ],
    "isThrowback": true
@@ -43733,7 +44062,9 @@
     {
      "modelId": "mod-2223",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://farandula.co/zion-lennox-estreno-mundial-de-su-nuevo-sencillo-y-video-la-player-bandolera/",
+     "sourceName": "Farandula"
     }
    ],
    "isThrowback": false
@@ -43762,7 +44093,9 @@
     {
      "modelId": "mod-2224",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.pronto.com.ar/espectaculos/2018/8/31/zion-lennox-presentan-el-lanzamiento-mundial-de-su-nuevo-sencillo-video-hola-48667.html",
+     "sourceName": "Pronto"
     }
    ],
    "isThrowback": false
@@ -43792,7 +44125,9 @@
     {
      "modelId": "mod-2225",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.telehit.com/noticias/j-balvin-estreno-video",
+     "sourceName": "Telehit"
     }
    ],
    "isThrowback": false
@@ -43822,7 +44157,9 @@
     {
      "modelId": "mod-2125",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.tvynovelas.com/prince-royce-se-une-a-zion-lennox-y-lanzan-trampa",
+     "sourceName": "Tvynovelas"
     }
    ],
    "isThrowback": false
@@ -43851,7 +44188,9 @@
     {
      "modelId": "mod-2226",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://es.wikipedia.org/wiki/Agustina_Palma",
+     "sourceName": "Es"
     }
    ],
    "isThrowback": false
@@ -43881,7 +44220,9 @@
     {
      "modelId": "mod-2227",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.oigo.com/noticias/musica/khe-rauw-alejandro-y-romeo-santos-barbara-ramirez-ex-micro-tdh-protagonista-del-videoclip-cancion-youtube/",
+     "sourceName": "Oigo"
     }
    ],
    "isThrowback": false
@@ -43941,7 +44282,9 @@
     {
      "modelId": "mod-2229",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.ipauta.com/karol-g-estrena-cancion-video-pineapple/",
+     "sourceName": "Ipauta"
     }
    ],
    "isThrowback": false
@@ -43971,7 +44314,9 @@
     {
      "modelId": "mod-2230",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://imvdb.com/video/tainy/monstruo",
+     "sourceName": "IMVDb"
     }
    ],
    "isThrowback": false
@@ -44000,7 +44345,9 @@
     {
      "modelId": "mod-2231",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.filmaffinity.com/ie/name.php?name-id=453367278",
+     "sourceName": "Filmaffinity"
     }
    ],
    "isThrowback": false
@@ -44032,7 +44379,9 @@
     {
      "modelId": "mod-2232",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://audibletreats.com/tainy_pr3/",
+     "sourceName": "Audibletreats"
     }
    ],
    "isThrowback": false
@@ -44061,12 +44410,16 @@
     {
      "modelId": "mod-2233",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Yo_Visto_As%C3%AD",
+     "sourceName": "Wikipedia"
     },
     {
      "modelId": "mod-2234",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Yo_Visto_As%C3%AD",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -44095,12 +44448,16 @@
     {
      "modelId": "mod-2235",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nuevamujer.com/espectaculos/2025/12/11/karol-g-estrena-en-youtube-la-version-completa-de-la-premiere/",
+     "sourceName": "Nuevamujer"
     },
     {
      "modelId": "mod-2236",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://lado.mx/noticia/19789426/?id_trending=3624",
+     "sourceName": "Lado"
     }
    ],
    "isThrowback": false
@@ -44130,7 +44487,9 @@
     {
      "modelId": "mod-2237",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.superlike.com/famosos-y-celebridades/el-videoclip-de-karol-g-en-el-que-aparece-lina-tejeiro-y-es-tendencia-207285",
+     "sourceName": "Superlike"
     }
    ],
    "isThrowback": true
@@ -44159,7 +44518,9 @@
     {
      "modelId": "mod-2238",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.colombia.com/musica/noticias/sdi/169056/maluma-sorprende-con-video-x-y-tres-nuevas-canciones-de-trap",
+     "sourceName": "Colombia"
     }
    ],
    "isThrowback": false
@@ -44188,7 +44549,9 @@
     {
      "modelId": "mod-2239",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://canaltrece.com.co/noticias/myke-towers-estrena-carita-feliz-una-cancion-sobre-lo-que-esconde-una-sonrisa/",
+     "sourceName": "Canaltrece"
     }
    ],
    "isThrowback": false
@@ -44253,7 +44616,9 @@
     {
      "modelId": "mod-2240",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=uwkuHHmmjPg",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -44282,7 +44647,9 @@
     {
      "modelId": "mod-2241",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://amariemagazine.com/2021/01/19/camilo-lanza-hoy-su-nuevo-sencillo-y-video-ropa-cara/",
+     "sourceName": "Amariemagazine"
     }
    ],
    "isThrowback": false
@@ -44399,7 +44766,9 @@
     {
      "modelId": "mod-2243",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://tvolima.pe/georgina-rodriguez-protagonizo-un-video-musical-de-sebastian-yatra/",
+     "sourceName": "Tvolima"
     }
    ],
    "isThrowback": false
@@ -44428,7 +44797,9 @@
     {
      "modelId": "mod-2244",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://universalmusic.es/sebastian-yatra-publica-hoy-nueva-cancion-una-noche-sin-pensar/",
+     "sourceName": "Universalmusic"
     }
    ],
    "isThrowback": false
@@ -44457,7 +44828,9 @@
     {
      "modelId": "mod-2239",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://whynotmagazine.es/2021/10/24/sebastian-yatra-estrena-su-nuevo-single-tacones-rojos/",
+     "sourceName": "Whynotmagazine"
     }
    ],
    "isThrowback": false
@@ -44516,7 +44889,9 @@
     {
      "modelId": "mod-2246",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://sipse.com/entretenimiento/sofia-castro-reguetonera-hija-angelica-rivera-nuevo-video-saak-caprichosa-337170.html",
+     "sourceName": "Sipse"
     }
    ],
    "isThrowback": false
@@ -44545,7 +44920,9 @@
     {
      "modelId": "mod-2247",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://fiestalatina.com.ni/2021/08/nio-garcia-lanza-nuevo-tema-y-video-musical-tus-poses/",
+     "sourceName": "Fiestalatina"
     }
    ],
    "isThrowback": false
@@ -44574,7 +44951,9 @@
     {
      "modelId": "mod-2248",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://zonacaptiva.com/entretenimiento/kevin-roldan-revive-el-flow-clasico-del-regueton-con-el-estreno-del-video-oficial-de-cena-elegante/",
+     "sourceName": "Zonacaptiva"
     }
    ],
    "isThrowback": false
@@ -44632,7 +45011,9 @@
     {
      "modelId": "mod-2250",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://blackmediave.com/luz-kelly-pinto-protagoniza-el-nuevo-videoclip-de-chino-y-nacho-junto-a-3am-mosca/",
+     "sourceName": "Blackmediave"
     }
    ],
    "isThrowback": false
@@ -44663,7 +45044,9 @@
     {
      "modelId": "mod-2251",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://avmagz.com/rochy-rd-x-nicki-nicole-x-myke-towers-ella-no-es-tuya-remix/",
+     "sourceName": "Avmagz"
     }
    ],
    "isThrowback": false
@@ -44722,7 +45105,9 @@
     {
      "modelId": "mod-2253",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://rumba100.iheart.com/featured/gaby-calderon/content/2023-05-29-peso-pluma-estrena-nueva-cancin-y-besa-a-dania-mndez-en-el-videoclip/",
+     "sourceName": "Rumba100"
     }
    ],
    "isThrowback": false
@@ -44751,7 +45136,9 @@
     {
      "modelId": "mod-2254",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://amariemagazine.com/2021/03/15/silvestre-dangond-presenta-el-video-oficial-de-estamos-jodidos/",
+     "sourceName": "Amariemagazine"
     }
    ],
    "isThrowback": false
@@ -44839,7 +45226,9 @@
     {
      "modelId": "mod-2257",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.sobre-t.com/como-dormiste-es-el-nuevo-sencillo-de-rels-b-en-colaboracion-con-lali-esposito/",
+     "sourceName": "Sobre-T"
     }
    ],
    "isThrowback": false
@@ -44868,7 +45257,9 @@
     {
      "modelId": "mod-2258",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://jenesaispop.com/category/0/page/1341/",
+     "sourceName": "Jenesaispop"
     }
    ],
    "isThrowback": false
@@ -44897,7 +45288,9 @@
     {
      "modelId": "mod-2105",
      "role": "Lead Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.sonymusic.com.mx/c-tangana-presenta-el-videoclip-de-cuando-me-miras-dirigido-por-eduardo-casanova-y-protagonizado-por-ursula-corbero/",
+     "sourceName": "Sonymusic"
     }
    ],
    "isThrowback": false
@@ -44926,7 +45319,9 @@
     {
      "modelId": "mod-2259",
      "role": "Possible Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.filmaffinity.com/es/reviews2/1/636769.html",
+     "sourceName": "Filmaffinity"
     }
    ],
    "isThrowback": false
@@ -45014,7 +45409,9 @@
     {
      "modelId": "mod-2263",
      "role": "Possible Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.emilianacarvallo.com/about-5",
+     "sourceName": "Emilianacarvallo"
     }
    ],
    "isThrowback": false
@@ -45072,7 +45469,9 @@
     {
      "modelId": "mod-2265",
      "role": "Possible Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://larevistadiaria.com/ozuna-lanzara-su-nuevo-sencillo-sirenita-con-sabor-dominicano/",
+     "sourceName": "Larevistadiaria"
     }
    ],
    "isThrowback": false
@@ -45159,7 +45558,9 @@
     {
      "modelId": "mod-2268",
      "role": "Possible Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.musica.com/letras.asp?letra=2427900",
+     "sourceName": "Musica"
     }
    ],
    "isThrowback": false
@@ -45364,7 +45765,9 @@
     {
      "modelId": "mod-2219",
      "role": "Possible Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.backstage.com/u/heloine-moreno",
+     "sourceName": "Backstage"
     }
    ],
    "isThrowback": false
@@ -45393,7 +45796,9 @@
     {
      "modelId": "mod-2274",
      "role": "Possible Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.backstage.com/u/simone-lecesne",
+     "sourceName": "Backstage"
     }
    ],
    "isThrowback": false
@@ -46641,7 +47046,9 @@
     {
      "modelId": "mod-2324",
      "role": "Possible Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://deets.co.uk/king-nahla/",
+     "sourceName": "Deets"
     }
    ],
    "isThrowback": false
@@ -46670,7 +47077,9 @@
     {
      "modelId": "mod-2324",
      "role": "Possible Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://deets.co.uk/king-nahla/",
+     "sourceName": "Deets"
     }
    ],
    "isThrowback": false
@@ -47026,7 +47435,9 @@
     {
      "modelId": "mod-2334",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=ZWR9U4T8No4",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -47055,7 +47466,9 @@
     {
      "modelId": "mod-2335",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=yRtsDK5faZo",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -47084,7 +47497,9 @@
     {
      "modelId": "mod-2336",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=gPmfXSrmKWc",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -47113,7 +47528,9 @@
     {
      "modelId": "mod-2337",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.bollywoodhungama.com/videos/movie-songs/tauba-tauba-bad-newz-vicky-kaushal-triptii-dimri-karan-aujla/",
+     "sourceName": "Bollywoodhungama"
     }
    ],
    "isThrowback": false
@@ -47142,7 +47559,9 @@
     {
      "modelId": "mod-2339",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=YpkJO_GrCo0",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -47171,7 +47590,9 @@
     {
      "modelId": "mod-2341",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=Wdanm1Ane5w",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -47200,7 +47621,9 @@
     {
      "modelId": "mod-2341",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=DUwlGduupRI",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -47229,7 +47652,9 @@
     {
      "modelId": "mod-2340",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=YPohR_9v6HA",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -47258,7 +47683,9 @@
     {
      "modelId": "mod-2342",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=NwdQx2P_ytk&list=RDMMNwdQx2P_ytk",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -47287,7 +47714,9 @@
     {
      "modelId": "mod-2343",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=G0Hx6uN2AJE",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -47316,7 +47745,9 @@
     {
      "modelId": "mod-2344",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Nora_Fatehi",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -47345,7 +47776,9 @@
     {
      "modelId": "mod-2345",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=bqGtrvcR5ls",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -47374,7 +47807,9 @@
     {
      "modelId": "mod-2346",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=S-ezhTXPVGU",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -47403,7 +47838,9 @@
     {
      "modelId": "mod-2347",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=RKioDWlajvo",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -47432,7 +47869,9 @@
     {
      "modelId": "mod-2348",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Swaalina",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -47461,7 +47900,9 @@
     {
      "modelId": "mod-2344",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Pachtaoge",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -47490,7 +47931,9 @@
     {
      "modelId": "mod-2349",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.5dariyanews.com/news/422694-Who-Is-Elwa-Saleh-the-girl-featured-in-Diljit-Dosanjhs-song-Feel-My-Love-From-The-Album-Ghost",
+     "sourceName": "5Dariyanews"
     }
    ],
    "isThrowback": false
@@ -47519,7 +47962,9 @@
     {
      "modelId": "mod-2349",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.5dariyanews.com/news/422694-Who-Is-Elwa-Saleh-the-girl-featured-in-Diljit-Dosanjhs-song-Feel-My-Love-From-The-Album-Ghost",
+     "sourceName": "5Dariyanews"
     }
    ],
    "isThrowback": false
@@ -47548,7 +47993,9 @@
     {
      "modelId": "mod-2349",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.5dariyanews.com/news/422694-Who-Is-Elwa-Saleh-the-girl-featured-in-Diljit-Dosanjhs-song-Feel-My-Love-From-The-Album-Ghost",
+     "sourceName": "5Dariyanews"
     }
    ],
    "isThrowback": false
@@ -47577,7 +48024,9 @@
     {
      "modelId": "mod-2350",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nFjVlf2r9_Q",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -47606,7 +48055,9 @@
     {
      "modelId": "mod-2350",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://tuneindiaradio.com.au/badshah-genda-phool-jacquelinefernandez-payal-dev-official-music-video-2020/",
+     "sourceName": "Tuneindiaradio"
     }
    ],
    "isThrowback": false
@@ -47635,7 +48086,9 @@
     {
      "modelId": "mod-2351",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://kworb.net/youtube/artist/badshah.html",
+     "sourceName": "Kworb"
     }
    ],
    "isThrowback": false
@@ -47722,7 +48175,9 @@
     {
      "modelId": "mod-2344",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.zoomtventertainment.com/amp/bollywood/article/video-street-dancer-3d-garmi-song-nora-fatehi-and-varun-dhawans-sizzling-chemistry-will-win-you-over/531917",
+     "sourceName": "Zoomtventertainment"
     }
    ],
    "isThrowback": false
@@ -47751,7 +48206,9 @@
     {
      "modelId": "mod-2344",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://radioandmusic.com/news/singer-guru-randhawa-and-zahrah-s-khan-offers-audience-with-a-new-party-number-of-the-year/",
+     "sourceName": "Radioandmusic"
     }
    ],
    "isThrowback": false
@@ -47780,7 +48237,9 @@
     {
      "modelId": "mod-2344",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://axomlyrics.com/chhor-denge-lyrics/",
+     "sourceName": "Axomlyrics"
     }
    ],
    "isThrowback": false
@@ -47809,7 +48268,9 @@
     {
      "modelId": "mod-2344",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=TCx1yMegJ4A",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -47838,7 +48299,9 @@
     {
      "modelId": "mod-2352",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Lahore_(song)",
+     "sourceName": "song article"
     }
    ],
    "isThrowback": false
@@ -47896,7 +48359,9 @@
     {
      "modelId": "mod-2354",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nrisworld.com/jubin-nautiyal-hindi-songs.html",
+     "sourceName": "Nrisworld"
     }
    ],
    "isThrowback": false
@@ -47925,7 +48390,9 @@
     {
      "modelId": "mod-2355",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://punjab2000.com/raataan-lambiyan-official-video-shershaah-sidharth-kiara-tanishk-b-jubin-nautiyal-asees/",
+     "sourceName": "Punjab2000"
     }
    ],
    "isThrowback": false
@@ -47954,7 +48421,9 @@
     {
      "modelId": "mod-2356",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=huxhqphtDrM&list=RD-YGehldC-PA&index=5",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -48012,7 +48481,9 @@
     {
      "modelId": "mod-2358",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://urvrates10.com/2025/09/25/hindi-film-soundtrack-rating-tees-maar-khan/",
+     "sourceName": "Urvrates10"
     }
    ],
    "isThrowback": true
@@ -48041,7 +48512,9 @@
     {
      "modelId": "mod-2358",
      "role": "Lead Actress / Model",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://mirchi.in/stories/music/did-you-know-dhoom-3s-kamli-has-a-folk-music-connection/153593253",
+     "sourceName": "Mirchi"
     }
    ],
    "isThrowback": true
@@ -48128,7 +48601,9 @@
     {
      "modelId": "mod-erika-medina",
      "label": "Confirmed",
-     "role": "Female lead model"
+     "role": "Female lead model",
+     "sourceUrl": "https://lyricsgem.com/blue-eyes-lyrics/",
+     "sourceName": "song page (weak)"
     }
    ],
    "isThrowback": true
@@ -48157,7 +48632,9 @@
     {
      "modelId": "mod-2360",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=zk2Iasc8uIw",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -48215,7 +48692,9 @@
     {
      "modelId": "mod-2360",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=eSZaNuzVBfU&list=RDeSZaNuzVBfU",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -48273,7 +48752,9 @@
     {
      "modelId": "mod-2363",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=9v5-9ovoTGE",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -48331,7 +48812,9 @@
     {
      "modelId": "mod-2365",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=OulN7vTDq1I&list=RDOulN7vTDq1I",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": true
@@ -48360,7 +48843,9 @@
     {
      "modelId": "mod-2366",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://kworb.net/youtube/artist/badshah.html",
+     "sourceName": "Kworb"
     }
    ],
    "isThrowback": false
@@ -48418,7 +48903,9 @@
     {
      "modelId": "mod-2368",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.musicunplugged.in/news/trade_news_info/3532/",
+     "sourceName": "Musicunplugged"
     }
    ],
    "isThrowback": false
@@ -48447,7 +48934,9 @@
     {
      "modelId": "mod-2369",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=Jyst8oIHOAY",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -48534,7 +49023,9 @@
     {
      "modelId": "mod-2349",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://subsrank.com/video/CeFQO9MQNqs",
+     "sourceName": "Subsrank"
     }
    ],
    "isThrowback": false
@@ -48563,7 +49054,9 @@
     {
      "modelId": "mod-2344",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.bandmine.com/thisbandcalledpop/videos/2/1EirCiX2ejU",
+     "sourceName": "Bandmine"
     }
    ],
    "isThrowback": false
@@ -48621,7 +49114,9 @@
     {
      "modelId": "mod-2372",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.peepingmoon.com/entertainment-news/news/20844/Warina-Hussain-to-feature-in-Badshahs-music-video-She-move-it-like.html",
+     "sourceName": "Peepingmoon"
     }
    ],
    "isThrowback": false
@@ -48650,7 +49145,9 @@
     {
      "modelId": "mod-2359",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=0cbXeXP2Wgg",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -48708,7 +49205,9 @@
     {
      "modelId": "mod-2344",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://youtube.openinapp.link/watch?v=3rWL1mavaKQ&list=RD3rWL1mavaKQ&start_radio=1&pp=oAcB0gcJCUcMAYcqIYzv",
+     "sourceName": "Youtube"
     }
    ],
    "isThrowback": false
@@ -48737,7 +49236,9 @@
     {
      "modelId": "mod-2374",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=6Z7tW64jpTM",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -48766,7 +49267,9 @@
     {
      "modelId": "mod-2375",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://popnable.com/india/songs/752330-divine-bornfire",
+     "sourceName": "Popnable"
     }
    ],
    "isThrowback": false
@@ -48795,7 +49298,9 @@
     {
      "modelId": "mod-2376",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=shSUDi4b2y8",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -48882,7 +49387,9 @@
     {
      "modelId": "mod-2348",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.lyricsofgana.com/firse-machayenge-emiway",
+     "sourceName": "Lyricsofgana"
     }
    ],
    "isThrowback": false
@@ -48969,7 +49476,9 @@
     {
      "modelId": "mod-2348",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nu2MOmczxwQ",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -48998,7 +49507,9 @@
     {
      "modelId": "mod-2348",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=ahKLWVnnmUo",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49027,7 +49538,9 @@
     {
      "modelId": "mod-2348",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://gullygangs.com/machayenge-3-rap-lyrics-emiway/",
+     "sourceName": "Gullygangs"
     }
    ],
    "isThrowback": false
@@ -49056,7 +49569,9 @@
     {
      "modelId": "mod-2380",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://imvdb.com/video/emiway-bantai/shy",
+     "sourceName": "IMVDb"
     }
    ],
    "isThrowback": false
@@ -49235,7 +49750,9 @@
     {
      "modelId": "mod-2385",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://tuneindiaradio.com.au/watch-intezaar-official-music-video-themxxnlight-feat-ikka-sledgren-tejasswi-prakash/",
+     "sourceName": "Tuneindiaradio"
     }
    ],
    "isThrowback": false
@@ -49264,7 +49781,9 @@
     {
      "modelId": "mod-2386",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=3LILJEdjVbg",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49322,7 +49841,9 @@
     {
      "modelId": "mod-2388",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=VQBsI4EWu0E",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49409,7 +49930,9 @@
     {
      "modelId": "mod-2360",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=F5jx75KYhNY",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49467,7 +49990,9 @@
     {
      "modelId": "mod-2391",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=5cMRwSno07E",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49496,7 +50021,9 @@
     {
      "modelId": "mod-2392",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.bollywoodhungama.com/news/features/sahher-bambba-joins-king-action-comedy-music-video-kamaal-hai-watch/",
+     "sourceName": "Bollywoodhungama"
     }
    ],
    "isThrowback": false
@@ -49525,7 +50052,9 @@
     {
      "modelId": "mod-2367",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=VuG7ge_8I2Y",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49554,7 +50083,9 @@
     {
      "modelId": "mod-2393",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/channel/UCrtOnzd9dWH9lXTAB-64Hfg?gl=LA",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49728,7 +50259,9 @@
     {
      "modelId": "mod-2344",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://glint.tv/movies/raftaar-says-baby-marvake-maanegi-with-nora-fatehi/",
+     "sourceName": "Glint"
     }
    ],
    "isThrowback": false
@@ -49757,7 +50290,9 @@
     {
      "modelId": "mod-2399",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Raftaar",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -49786,7 +50321,9 @@
     {
      "modelId": "mod-2401",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=Ov6PNYjWYi8",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49815,7 +50352,9 @@
     {
      "modelId": "mod-2402",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/channel/UCMXMp3Lc6v6v8dJH5ZGwtqA",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49844,7 +50383,9 @@
     {
      "modelId": "mod-2403",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://radioandmusic.com/news/raftaar-attempts-to-revive-jooti-kasuri-with-modern-twist-for-phone-mila-ke/",
+     "sourceName": "Radioandmusic"
     }
    ],
    "isThrowback": false
@@ -49873,7 +50414,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=_KZ7S7XIToU",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49902,7 +50445,9 @@
     {
      "modelId": "mod-2404",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Dheeme_Dheeme_(song)",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -49931,7 +50476,9 @@
     {
      "modelId": "mod-2405",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.shazam.com/artist/tony-kakkar/497243574",
+     "sourceName": "Shazam"
     }
    ],
    "isThrowback": false
@@ -49960,7 +50507,9 @@
     {
      "modelId": "mod-2406",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=B_hbJRNInkA&list=RDN9lqbhVVTck&index=3",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -49989,7 +50538,9 @@
     {
      "modelId": "mod-2350",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=MbMsyT0Rx7o",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -50018,7 +50569,9 @@
     {
      "modelId": "mod-2407",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.deezer.com/us/artist/1702976",
+     "sourceName": "Deezer"
     }
    ],
    "isThrowback": false
@@ -50047,7 +50600,9 @@
     {
      "modelId": "mod-2408",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=JyKRjaLv7oo",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -50105,7 +50660,9 @@
     {
      "modelId": "mod-2409",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Desi_Kalakaar",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -50134,7 +50691,9 @@
     {
      "modelId": "mod-2410",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Dheere_Dheere",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -50221,7 +50780,9 @@
     {
      "modelId": "mod-2409",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.bollywoodlife.com/webstories/news-gossip/yo-yo-honey-singhs-top-10-hit-songs-as-he-makes-a-comeback-with-kalaastar-starring-sonakshi-sinha-2616789/",
+     "sourceName": "Bollywoodlife"
     }
    ],
    "isThrowback": false
@@ -50279,7 +50840,9 @@
     {
      "modelId": "mod-2414",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Desi_Kalakaar",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -50337,7 +50900,9 @@
     {
      "modelId": "mod-2416",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://mirchi.in/stories/music/mashooqa-yo-yo-honey-singh-and-charmee-zaveri-team-up-for-fresh-single/152538086",
+     "sourceName": "Mirchi"
     }
    ],
    "isThrowback": false
@@ -50395,7 +50960,9 @@
     {
      "modelId": "mod-2417",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=5v6LQlrUOtY",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -50424,7 +50991,9 @@
     {
      "modelId": "mod-2417",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.peepingmoon.com/entertainment-news/news/52693/Nushrratt-Bharuccha-leaves-Yo-Yo-Honey-Singh-impressed-with-her-sizzling-dance-moves-in-new-song-Saiyaan-Ji.html",
+     "sourceName": "Peepingmoon"
     }
    ],
    "isThrowback": false
@@ -50453,7 +51022,9 @@
     {
      "modelId": "mod-2417",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=-UrwxWot5Sk",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -50482,7 +51053,9 @@
     {
      "modelId": "mod-2418",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://mirchi.in/stories/music/yo-yo-honey-singh-drops-dreamy-song-teri-yaadein-along-with-grini-and-nargis-fakhri/151721186",
+     "sourceName": "Mirchi"
     }
    ],
    "isThrowback": false
@@ -50511,7 +51084,9 @@
     {
      "modelId": "mod-2419",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=CTwabe3wudk",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -50540,7 +51115,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -50569,7 +51146,9 @@
     {
      "modelId": "mod-2360",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://starsunfolded.com/samreen-kaur/",
+     "sourceName": "Starsunfolded"
     }
    ],
    "isThrowback": false
@@ -50598,7 +51177,9 @@
     {
      "modelId": "mod-2421",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=FNxD8nRCCms",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -50627,7 +51208,9 @@
     {
      "modelId": "mod-2422",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bhaneelyrics.com/akhil-khaab/",
+     "sourceName": "song page"
     }
    ],
    "isThrowback": false
@@ -50656,7 +51239,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -50685,7 +51270,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://starbiography.in/himanshi-khurana-wiki-age-boyfriend-family-biography/",
+     "sourceName": "Starbiography"
     }
    ],
    "isThrowback": true
@@ -50714,7 +51301,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -50743,7 +51332,9 @@
     {
      "modelId": "mod-2424",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://todayartists.com/ap-dhillon-thodi-si-daaru/",
+     "sourceName": "Todayartists"
     }
    ],
    "isThrowback": false
@@ -50772,7 +51363,9 @@
     {
      "modelId": "mod-2425",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=wLkCIKfRgTM",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -50801,7 +51394,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -50830,7 +51425,9 @@
     {
      "modelId": "mod-2348",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Swaalina",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -50859,7 +51456,9 @@
     {
      "modelId": "mod-2344",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Nora_Fatehi",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -50888,7 +51487,9 @@
     {
      "modelId": "mod-2408",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=wD2LsBsFJOI",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -50917,7 +51518,9 @@
     {
      "modelId": "mod-2426",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=TYaNfLLOLNY",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -50946,7 +51549,9 @@
     {
      "modelId": "mod-2427",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://hiindia.com/gauahar-khan-features-in-a-punjabi-song/",
+     "sourceName": "Hiindia"
     }
    ],
    "isThrowback": false
@@ -50975,7 +51580,9 @@
     {
      "modelId": "mod-2392",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.bollywoodbubble.com/bollywood-news/ishq-nahi-karte-song-emraan-hashmi-b-praak-collaborate-for-heartbreaking-number/",
+     "sourceName": "Bollywoodbubble"
     }
    ],
    "isThrowback": false
@@ -51004,7 +51611,9 @@
     {
      "modelId": "mod-2350",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=SF9pRQc_fls",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51033,7 +51642,9 @@
     {
      "modelId": "mod-2400",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=cAMHx-m9oh8",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51062,7 +51673,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -51091,7 +51704,9 @@
     {
      "modelId": "mod-2406",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=OBEOPnAO1hc",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51120,7 +51735,9 @@
     {
      "modelId": "mod-2428",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://subsrank.com/video/5KkHLDkPcq8",
+     "sourceName": "Subsrank"
     }
    ],
    "isThrowback": false
@@ -51149,7 +51766,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -51178,7 +51797,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -51207,7 +51828,9 @@
     {
      "modelId": "mod-2349",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.5dariyanews.com/news/422694-Who-Is-Elwa-Saleh-the-girl-featured-in-Diljit-Dosanjhs-song-Feel-My-Love-From-The-Album-Ghost",
+     "sourceName": "5Dariyanews"
     }
    ],
    "isThrowback": false
@@ -51236,7 +51859,9 @@
     {
      "modelId": "mod-2429",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=g-Ij0idc_dk",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -51265,7 +51890,9 @@
     {
      "modelId": "mod-2430",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=CGhGAVH2GqY",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -51294,7 +51921,9 @@
     {
      "modelId": "mod-2349",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.5dariyanews.com/news/422694-Who-Is-Elwa-Saleh-the-girl-featured-in-Diljit-Dosanjhs-song-Feel-My-Love-From-The-Album-Ghost",
+     "sourceName": "5Dariyanews"
     }
    ],
    "isThrowback": false
@@ -51323,7 +51952,9 @@
     {
      "modelId": "mod-2404",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=iydWQVpv8c8",
+     "sourceName": "official video (different upload)"
     }
    ],
    "isThrowback": false
@@ -51352,7 +51983,9 @@
     {
      "modelId": "mod-2425",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=gfYXKP5V-Tc",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51381,7 +52014,9 @@
     {
      "modelId": "mod-2431",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=WVq1siHnPxI",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51410,7 +52045,9 @@
     {
      "modelId": "mod-2349",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.5dariyanews.com/news/422694-Who-Is-Elwa-Saleh-the-girl-featured-in-Diljit-Dosanjhs-song-Feel-My-Love-From-The-Album-Ghost",
+     "sourceName": "5Dariyanews"
     }
    ],
    "isThrowback": false
@@ -51439,7 +52076,9 @@
     {
      "modelId": "mod-2339",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=RQaVzbxZqXY",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51468,7 +52107,9 @@
     {
      "modelId": "mod-2433",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.filmibeat.com/bollywood/viral/2025/miss-india-united-continents-sushmiita-singh-features-in-diljit-dosanjh-s-new-music-video-tension-442455.html",
+     "sourceName": "Filmibeat"
     }
    ],
    "isThrowback": false
@@ -51498,7 +52139,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -51527,7 +52170,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -51556,7 +52201,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -51585,7 +52232,9 @@
     {
      "modelId": "mod-2435",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=mMwzhGnDC9c",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51614,7 +52263,9 @@
     {
      "modelId": "mod-2348",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Swaalina",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -51643,7 +52294,9 @@
     {
      "modelId": "mod-2348",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebzbiography.com/halina-kuchey-biography/",
+     "sourceName": "Celebzbiography"
     }
    ],
    "isThrowback": false
@@ -51672,7 +52325,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -51701,7 +52356,9 @@
     {
      "modelId": "mod-2348",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.edgepedia.org/swaalina",
+     "sourceName": "Edgepedia"
     }
    ],
    "isThrowback": false
@@ -51730,7 +52387,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -51759,7 +52418,9 @@
     {
      "modelId": "mod-2363",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=Nud2Y_Gv2mU",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51788,7 +52449,9 @@
     {
      "modelId": "mod-2436",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=vB0V3iCSzQw",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51817,7 +52480,9 @@
     {
      "modelId": "mod-2437",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=xZQ_Qw2IJOQ",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51846,7 +52511,9 @@
     {
      "modelId": "mod-2414",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=VdTviH5Svzc",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51875,7 +52542,9 @@
     {
      "modelId": "mod-2438",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=klzyuLXNsGE",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51904,7 +52573,9 @@
     {
      "modelId": "mod-2417",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=3KXZduvOfDo",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51933,7 +52604,9 @@
     {
      "modelId": "mod-2419",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=pnMQLrS5sTE",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -51991,7 +52664,9 @@
     {
      "modelId": "mod-2339",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=w0ZILNTOHak",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52020,12 +52695,16 @@
     {
      "modelId": "mod-2402",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=c-FKlE3_kHo",
+     "sourceName": "official YouTube title/description"
     },
     {
      "modelId": "mod-2440",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=c-FKlE3_kHo",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52054,7 +52733,9 @@
     {
      "modelId": "mod-2441",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=FW_3b5iPhIE",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52083,12 +52764,16 @@
     {
      "modelId": "mod-2375",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=adYOfB6xBj4",
+     "sourceName": "official YouTube title/description"
     },
     {
      "modelId": "mod-2442",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=adYOfB6xBj4",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52146,7 +52831,9 @@
     {
      "modelId": "mod-2443",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=l2roguh7gI8",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -52175,7 +52862,9 @@
     {
      "modelId": "mod-2369",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=vXuO3Yg6yKE",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52204,7 +52893,9 @@
     {
      "modelId": "mod-2400",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=e20EFLNwHuQ",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52233,7 +52924,9 @@
     {
      "modelId": "mod-2444",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=fBWUSK-AedE",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52262,7 +52955,9 @@
     {
      "modelId": "mod-2406",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=N5P06AKQfP4",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52291,7 +52986,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -52320,7 +53017,9 @@
     {
      "modelId": "mod-2440",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=lb3qytK1rIk",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52349,7 +53048,9 @@
     {
      "modelId": "mod-2340",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=DZC7zzgtPwM",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52407,7 +53108,9 @@
     {
      "modelId": "mod-2446",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=oEuUYpHn1Rg",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -52436,7 +53139,9 @@
     {
      "modelId": "mod-2447",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=gXAj_i657iM",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52465,7 +53170,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -52494,7 +53201,9 @@
     {
      "modelId": "mod-2348",
      "role": "Possible Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebzbiography.com/halina-kuchey-biography/",
+     "sourceName": "Celebzbiography"
     }
    ],
    "isThrowback": false
@@ -52523,7 +53232,9 @@
     {
      "modelId": "mod-2448",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=b1c6i0VT7ak",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -52552,7 +53263,9 @@
     {
      "modelId": "mod-2449",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=283OEmZItUA",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -52581,7 +53294,9 @@
     {
      "modelId": "mod-2450",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=7wNxB9qaxvo",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -52610,7 +53325,9 @@
     {
      "modelId": "mod-2451",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=_H27Rv7NCX0",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -52639,7 +53356,9 @@
     {
      "modelId": "mod-2348",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Swaalina",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -52668,7 +53387,9 @@
     {
      "modelId": "mod-2360",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://starsunfolded.com/samreen-kaur/",
+     "sourceName": "Starsunfolded"
     }
    ],
    "isThrowback": false
@@ -52697,7 +53418,9 @@
     {
      "modelId": "mod-2441",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=EUq-tNlCo7s",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52726,7 +53449,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -52784,7 +53509,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -52813,7 +53540,9 @@
     {
      "modelId": "mod-2360",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://starsunfolded.com/samreen-kaur/",
+     "sourceName": "Starsunfolded"
     }
    ],
    "isThrowback": false
@@ -52842,7 +53571,9 @@
     {
      "modelId": "mod-2452",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=4OeQhAZaQbc",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -52900,7 +53631,9 @@
     {
      "modelId": "mod-2336",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.mapsofindia.com/my-india/entertainment/kaka-latest-song-aashiq-purana-on-youtube-trending-list-new-punjabi-songs-2021",
+     "sourceName": "Mapsofindia"
     }
    ],
    "isThrowback": false
@@ -52929,7 +53662,9 @@
     {
      "modelId": "mod-2453",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=k2aUyhmz5rY",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -52987,7 +53722,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -53016,7 +53753,9 @@
     {
      "modelId": "mod-2455",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=fWTf-uUyEjU",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -53045,7 +53784,9 @@
     {
      "modelId": "mod-2456",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://lyricsmint.com/kaka/mitti-de-tibbe",
+     "sourceName": "song page"
     }
    ],
    "isThrowback": false
@@ -53074,7 +53815,9 @@
     {
      "modelId": "mod-2457",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=bJOqq6ErK8s",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -53103,7 +53846,9 @@
     {
      "modelId": "mod-2336",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=2lfETGiIDf8",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -53132,7 +53877,9 @@
     {
      "modelId": "mod-2458",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://mirchi.in/stories/music/karan-aujla-drops-5-7-featuring-alankrita-sahai/153645128",
+     "sourceName": "Mirchi"
     }
    ],
    "isThrowback": false
@@ -53161,7 +53908,9 @@
     {
      "modelId": "mod-2459",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=sHI5Mil_nAY",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -53190,7 +53939,9 @@
     {
      "modelId": "mod-2426",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=5GCfYLguTIs",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -53219,7 +53970,9 @@
     {
      "modelId": "mod-2334",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bollyy.com/meet-actress-tanu-grewal-who-was-recently-seen-in-bigg-boss-17/",
+     "sourceName": "Bollyy"
     }
    ],
    "isThrowback": false
@@ -53248,7 +54001,9 @@
     {
      "modelId": "mod-2334",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bollyy.com/meet-actress-tanu-grewal-who-was-recently-seen-in-bigg-boss-17/",
+     "sourceName": "Bollyy"
     }
    ],
    "isThrowback": false
@@ -53277,7 +54032,9 @@
     {
      "modelId": "mod-2460",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=VbOgch_i3qg",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -53306,7 +54063,9 @@
     {
      "modelId": "mod-2461",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=-YlmnPh-6rE",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -53335,7 +54094,9 @@
     {
      "modelId": "mod-2462",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://sirfpanjabiyat.com/karan-aujla-drops-i-really-do-featuring-aveera-singh-masson-a-black-white-visual-delight/",
+     "sourceName": "Sirfpanjabiyat"
     }
    ],
    "isThrowback": false
@@ -53364,7 +54125,9 @@
     {
      "modelId": "mod-2462",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Jhanjar",
+     "sourceName": "song article"
     }
    ],
    "isThrowback": false
@@ -53393,12 +54156,16 @@
     {
      "modelId": "mod-2461",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=x-KbnJ9fvJc",
+     "sourceName": "official YouTube title/description"
     },
     {
      "modelId": "mod-2460",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Nikkesha",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -53427,7 +54194,9 @@
     {
      "modelId": "mod-2334",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://bollyy.com/meet-actress-tanu-grewal-who-was-recently-seen-in-bigg-boss-17/",
+     "sourceName": "Bollyy"
     }
    ],
    "isThrowback": false
@@ -53456,7 +54225,9 @@
     {
      "modelId": "mod-2334",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Tanu_Grewal",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -53485,7 +54256,9 @@
     {
      "modelId": "mod-2463",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.5dariyanews.com/amp/384253-Sheesha-Review-Karan-Aujla-Perfectly-Complimented-Girls-With-The-Help-Of-Sagar-Deol-J-Statik",
+     "sourceName": "5Dariyanews"
     }
    ],
    "isThrowback": false
@@ -53514,7 +54287,9 @@
     {
      "modelId": "mod-2334",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=cWMxCE2HTag",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -53543,7 +54318,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -53572,7 +54349,9 @@
     {
      "modelId": "mod-2446",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebzbiography.com/isha-sharma-biography/",
+     "sourceName": "Celebzbiography"
     }
    ],
    "isThrowback": false
@@ -53601,7 +54380,9 @@
     {
      "modelId": "mod-2360",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://starsunfolded.com/samreen-kaur/",
+     "sourceName": "Starsunfolded"
     }
    ],
    "isThrowback": false
@@ -53630,7 +54411,9 @@
     {
      "modelId": "mod-2464",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=FhRcYjstrRU",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -53659,7 +54442,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -53717,7 +54502,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -53746,7 +54533,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -53775,7 +54564,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -53804,7 +54595,9 @@
     {
      "modelId": "mod-2360",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://starsunfolded.com/samreen-kaur/",
+     "sourceName": "Starsunfolded"
     }
    ],
    "isThrowback": false
@@ -53833,7 +54626,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -53862,7 +54657,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -53891,7 +54688,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -53949,7 +54748,9 @@
     {
      "modelId": "mod-2446",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://famoustarz.com/isha-sharma/",
+     "sourceName": "Famoustarz"
     }
    ],
    "isThrowback": false
@@ -53978,7 +54779,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -54007,7 +54810,9 @@
     {
      "modelId": "mod-2465",
      "role": "Possible Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=b0v-X9pcSos",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": true
@@ -54065,7 +54870,9 @@
     {
      "modelId": "mod-2467",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=7rnaZT_q4fQ",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -54123,7 +54930,9 @@
     {
      "modelId": "mod-2468",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://punjabimania.com/post/ninja-is-all-set-to-release-his-new-love-ballad-satane-lage-ho-1/",
+     "sourceName": "Punjabimania"
     }
    ],
    "isThrowback": false
@@ -54152,7 +54961,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -54181,7 +54992,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -54210,7 +55023,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -54239,7 +55054,9 @@
     {
      "modelId": "mod-2446",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebzbiography.com/isha-sharma-biography/",
+     "sourceName": "Celebzbiography"
     }
    ],
    "isThrowback": false
@@ -54297,7 +55114,9 @@
     {
      "modelId": "mod-2446",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://famoustarz.com/isha-sharma/",
+     "sourceName": "Famoustarz"
     }
    ],
    "isThrowback": false
@@ -54355,7 +55174,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -54384,7 +55205,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -54413,7 +55236,9 @@
     {
      "modelId": "mod-2423",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Roopi_Gill",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -54442,7 +55267,9 @@
     {
      "modelId": "mod-2348",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.edgepedia.org/swaalina",
+     "sourceName": "Edgepedia"
     }
    ],
    "isThrowback": false
@@ -54471,7 +55298,9 @@
     {
      "modelId": "mod-2422",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://punjabimania.com/post/cute-munda-sharry-manns-winsome-victory?src=movie-page",
+     "sourceName": "Punjabimania"
     }
    ],
    "isThrowback": false
@@ -54500,7 +55329,9 @@
     {
      "modelId": "mod-2446",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=l6CwB-9n8WM",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -54529,7 +55360,9 @@
     {
      "modelId": "mod-2446",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebzbiography.com/isha-sharma-biography/",
+     "sourceName": "Celebzbiography"
     }
    ],
    "isThrowback": false
@@ -54558,7 +55391,9 @@
     {
      "modelId": "mod-2469",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=8G8WDft3q5Y",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -54587,7 +55422,9 @@
     {
      "modelId": "mod-2470",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=W5foiI4ETao",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -54616,7 +55453,9 @@
     {
      "modelId": "mod-2471",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://imvdb.com/video/sidhu-moose-wala/barota",
+     "sourceName": "IMVDb"
     }
    ],
    "isThrowback": false
@@ -54645,7 +55484,9 @@
     {
      "modelId": "mod-2472",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=AKg-PRzEuqo",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -54674,7 +55515,9 @@
     {
      "modelId": "mod-2446",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebzbiography.com/isha-sharma-biography/",
+     "sourceName": "Celebzbiography"
     }
    ],
    "isThrowback": false
@@ -54703,7 +55546,9 @@
     {
      "modelId": "mod-2473",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=M8vDwlHigJA",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -54732,7 +55577,9 @@
     {
      "modelId": "mod-2474",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=6vftQQJHgDU",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -54761,7 +55608,9 @@
     {
      "modelId": "mod-2472",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=SSbh67Q8TXs",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -54790,7 +55639,9 @@
     {
      "modelId": "mod-2467",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=4ILzJGtw9sA",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -54819,7 +55670,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -54848,7 +55701,9 @@
     {
      "modelId": "mod-2420",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Himanshi_Khurana",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -54877,7 +55732,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": false
@@ -54906,7 +55763,9 @@
     {
      "modelId": "mod-2361",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Ruhani_Sharma",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -54935,7 +55794,9 @@
     {
      "modelId": "mod-2446",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://celebzbiography.com/isha-sharma-biography/",
+     "sourceName": "Celebzbiography"
     }
    ],
    "isThrowback": false
@@ -55121,7 +55982,9 @@
     {
      "modelId": "mod-emily-ratajkowski",
      "role": "Love Interest",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=X7aF3nZOS98",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-anok-yai",
@@ -55157,7 +56020,9 @@
     {
      "modelId": "mod-brittany-sky",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.ebony.com/beautifully-brown-when-a-rapper-prefers-the-dark-model-394/",
+     "sourceName": "Ebony"
     }
    ],
    "isThrowback": true
@@ -55186,7 +56051,9 @@
     {
      "modelId": "mod-helen-mirren",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.nme.com/news/music/helen-mirren-stars-as-kendrick-lamars-therapist-in-new-video-for-count-me-out-3368251",
+     "sourceName": "Nme"
     }
    ],
    "isThrowback": false
@@ -55290,12 +56157,16 @@
     {
      "modelId": "mod-karen-elson",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.motionaf.com/dojacat",
+     "sourceName": "Motionaf"
     },
     {
      "modelId": "mod-imaan-hammam",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nBJRaflBDBg",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-alex-consani",
@@ -55310,12 +56181,16 @@
     {
      "modelId": "mod-sora-choi",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nBJRaflBDBg",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-ugbad-abdi",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nBJRaflBDBg",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-anok-yai",
@@ -55325,17 +56200,23 @@
     {
      "modelId": "mod-ida-heiner",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nBJRaflBDBg",
+     "sourceName": "Official credits"
     },
     {
      "modelId": "mod-mona-tougaard",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.motionaf.com/dojacat",
+     "sourceName": "Motionaf"
     },
     {
      "modelId": "mod-irina-shayk",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=nBJRaflBDBg",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -55424,12 +56305,16 @@
     {
      "modelId": "mod-jourdan-dunn",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.wmagazine.com/story/drake-nice-for-what-video-celebrity-cameos",
+     "sourceName": "Wmagazine"
     },
     {
      "modelId": "mod-elizabeth-lejonhjarta",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.wmagazine.com/story/drake-nice-for-what-video-celebrity-cameos",
+     "sourceName": "Wmagazine"
     },
     {
      "modelId": "mod-victoria-lejonhjarta",
@@ -55496,12 +56381,16 @@
     {
      "modelId": "mod-criscilla-anderson",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://pro.imdb.com/title/tt6949096/?ref_=nm_pub_filmo",
+     "sourceName": "Pro"
     },
     {
      "modelId": "mod-kendra-wilkinson",
      "role": "Cameo",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Smack_That",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -55568,7 +56457,9 @@
     {
      "modelId": "mod-jessica-white",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Change_Clothes",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -55638,7 +56529,9 @@
     {
      "modelId": "mod-cassie-ventura",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/a-deep-dive-into-13-of-the-most-expensive-hip-hop-music-videos",
+     "sourceName": "Revolt"
     }
    ],
    "isThrowback": true
@@ -55669,7 +56562,9 @@
     {
      "modelId": "mod-keri-hilson",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Love_in_This_Club",
+     "sourceName": "Wikipedia"
     }
    ],
    "isThrowback": true
@@ -56184,7 +57079,9 @@
     {
      "modelId": "mod-geet-goraya",
      "role": "Female Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=oIiyfHQZCOQ",
+     "sourceName": "official YouTube title/description"
     }
    ],
    "isThrowback": false
@@ -56214,7 +57111,9 @@
     {
      "modelId": "mod-2347",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=gLlA2EovYDg&list=RDgLlA2EovYDg&start_radio=1",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -56395,7 +57294,9 @@
     {
      "modelId": "mod-ananya-panday",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://mirchi.in/stories/music/ananya-panday-gurfateh-pirzada-vishal-mishra-aankhein-call-me-bae-2/156672240",
+     "sourceName": "Mirchi"
     }
    ],
    "isThrowback": false
@@ -56454,7 +57355,9 @@
     {
      "modelId": "mod-jordyn-simone",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=6Yg7ahLCXb0",
+     "sourceName": "Official credits"
     }
    ],
    "isThrowback": false
@@ -56512,7 +57415,9 @@
     {
      "modelId": "mod-kash-doll",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.broadwayworld.com/bwwmusic/article/Cardi-B-Releases-Music-Video-for-New-Single-AH-HA-20260828",
+     "sourceName": "Broadwayworld"
     }
    ],
    "isThrowback": false
@@ -56541,7 +57446,9 @@
     {
      "modelId": "mod-amanda-diaz",
      "role": "Lead",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.instagram.com/reel/DezjuXrvEL3/",
+     "sourceName": "Instagram"
     }
    ],
    "isThrowback": false
