@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.30-cecilia-lion-imdb",
- "generatedAt": "2026-12-30T06:27:21.900069Z",
+ "version": "2026.12.30-missing-pic-sheet1",
+ "generatedAt": "2026-12-30T06:55:02.740Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -8047,7 +8047,22 @@
    "label": "Confirmed",
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
-   "photo": null,
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/brooke-bailey.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
+   },
    "handles": {
     "instagram": {
      "handle": "brookebaileyinc",
@@ -8055,7 +8070,7 @@
     }
    },
    "addedAt": "2026-12-29",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-44",
@@ -11875,7 +11890,22 @@
    "label": "Confirmed",
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
-   "photo": null,
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/evelyn-lozada.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
+   },
    "handles": {
     "instagram": {
      "handle": "evelynlozada",
@@ -11883,7 +11913,7 @@
     }
    },
    "addedAt": "2026-12-29",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-376",
@@ -16789,25 +16819,6 @@
    "updatedAt": "2026-12-26"
   },
   {
-   "id": "mod-2465",
-   "slug": "kareena",
-   "name": "Kareena",
-   "initials": "K",
-   "label": "Confirmed",
-   "claimed": false,
-   "primaryCategory": "Punjabi",
-   "photo": {
-    "url": null,
-    "verified": false,
-    "zoom": 1,
-    "horizontal": 50,
-    "vertical": 20
-   },
-   "handles": {},
-   "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
-  },
-  {
    "id": "mod-karen-elson",
    "slug": "karen-elson",
    "name": "Karen Elson",
@@ -16839,6 +16850,39 @@
    },
    "addedAt": "2026-12-26",
    "updatedAt": "2026-12-29"
+  },
+  {
+   "id": "mod-2465",
+   "slug": "karina-krichmar",
+   "name": "Karina Krichmar",
+   "initials": "KK",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Punjabi",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/karina-krichmar.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "karinakrichmar",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-22",
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-2405",
@@ -19533,15 +19577,24 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": null,
-    "verified": false,
+    "url": "https://vimods-app.github.io/vimods-data/models/lucia-altozano.svg",
+    "verified": true,
     "zoom": 1,
     "horizontal": 50,
-    "vertical": 20
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {},
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-2018",
@@ -20859,7 +20912,22 @@
    "label": "Confirmed",
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
-   "photo": null,
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/massy-arias.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
+   },
    "handles": {
     "instagram": {
      "handle": "massy.arias",
@@ -20867,7 +20935,7 @@
     }
    },
    "addedAt": "2026-12-29",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-2231",
@@ -21614,15 +21682,29 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": null,
-    "verified": false,
+    "url": "https://vimods-app.github.io/vimods-data/models/michelle-lopez.svg",
+    "verified": true,
     "zoom": 1,
     "horizontal": 50,
-    "vertical": 20
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
-   "handles": {},
+   "handles": {
+    "instagram": {
+     "handle": "michellelopezpr",
+     "verified": true
+    }
+   },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-268",
@@ -27502,7 +27584,22 @@
    "label": "Confirmed",
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
-   "photo": null,
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/shaniece-hairston.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
+   },
    "handles": {
     "instagram": {
      "handle": "shanieceh",
@@ -27510,7 +27607,7 @@
     }
    },
    "addedAt": "2026-12-29",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-2192",
@@ -30462,15 +30559,24 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": null,
-    "verified": false,
+    "url": "https://vimods-app.github.io/vimods-data/models/tracey-thomas.svg",
+    "verified": true,
     "zoom": 1,
     "horizontal": 50,
-    "vertical": 20
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
    "handles": {},
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-2166",
@@ -31015,15 +31121,29 @@
    "claimed": false,
    "primaryCategory": "Latin",
    "photo": {
-    "url": null,
-    "verified": false,
+    "url": "https://vimods-app.github.io/vimods-data/models/valeria-pambi.svg",
+    "verified": true,
     "zoom": 1,
     "horizontal": 50,
-    "vertical": 20
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
    },
-   "handles": {},
+   "handles": {
+    "instagram": {
+     "handle": "valeria_pambi",
+     "verified": true
+    }
+   },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-281",
@@ -31494,7 +31614,22 @@
    "label": "Confirmed",
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
-   "photo": null,
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/vida-guerra.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "avatarLocked": true
+   },
    "handles": {
     "instagram": {
      "handle": "vidaguerra",
@@ -31502,7 +31637,7 @@
     }
    },
    "addedAt": "2026-12-29",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-2210",
