@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.30-cast-sources-still-be-friends-imdb",
- "generatedAt": "2026-12-30T06:22:47.354798Z",
+ "version": "2026.12.30-cecilia-lion-imdb",
+ "generatedAt": "2026-12-30T06:27:21.900069Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -8773,39 +8773,6 @@
    "updatedAt": "2026-12-26"
   },
   {
-   "id": "mod-76",
-   "slug": "cecelia-lion",
-   "name": "Cecelia Lion",
-   "initials": "CL",
-   "label": "Confirmed",
-   "claimed": false,
-   "primaryCategory": "Hip-Hop & R&B",
-   "photo": {
-    "url": "https://vimods-app.github.io/vimods-data/models/cecelia-lion.svg",
-    "verified": true,
-    "zoom": 1,
-    "horizontal": 50,
-    "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
-    "focalPoint": "50% 50%",
-    "portraitZoom": 1,
-    "portraitX": 50,
-    "portraitY": 50,
-    "portraitLocked": true,
-    "avatarLocked": true
-   },
-   "handles": {
-    "instagram": {
-     "handle": "cecilialion.official",
-     "verified": true
-    }
-   },
-   "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-29"
-  },
-  {
    "id": "mod-29",
    "slug": "cecilia-armendarez",
    "name": "Cecilia Armendarez",
@@ -8837,6 +8804,39 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-29"
+  },
+  {
+   "id": "mod-76",
+   "slug": "cecelia-lion",
+   "name": "Cecilia Lion",
+   "initials": "CL",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/cecelia-lion.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "cecilialion.official",
+     "verified": true
+    }
+   },
+   "addedAt": "2026-12-22",
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-275",
@@ -38900,7 +38900,9 @@
     {
      "modelId": "mod-76",
      "role": "Featured",
-     "label": "Confirmed"
+     "label": "Confirmed",
+     "sourceUrl": "https://www.imdb.com/name/nm9023326/",
+     "sourceName": "IMDb"
     },
     {
      "modelId": "mod-80",
