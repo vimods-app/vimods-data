@@ -1,6 +1,6 @@
 {
- "version": "2026.12.30-larissa-castillo-photo",
- "updatedAt": "2026-12-30T23:05:00Z",
+ "version": "2026.12.30-framing-zq",
+ "updatedAt": "2026-12-30T23:25:00Z",
  "counts": {
   "videos": 743,
   "models": 925,
@@ -10,8 +10,8 @@
  },
  "files": {
   "catalogue.json": {
-   "bytes": 995520,
-   "sha256": "c68bac697e9d5c2ee42744d026e236f793b79ed8bd139a65d662f8ccf2147953"
+   "bytes": 1306850,
+   "sha256": "69d644d2492155e3a0a353c2d8a73b72191f09ea72457b43073177372c767b24"
   },
   "viral.json": {
    "bytes": 109907,
