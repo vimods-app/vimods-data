@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29-viral-97-leyla-johnson-ig",
-  "updatedAt": "2026-12-30T01:54:22Z",
+  "version": "2026.12.29-viral-97-ig-handles-batch4",
+  "updatedAt": "2026-12-30T01:59:32Z",
   "counts": {
     "videos": 743,
     "models": 920,
@@ -14,8 +14,8 @@
       "sha256": "9e5b15755a89ab6369e43a8aa209190e485e3e13b89c0d7c7a0ec06134e4346a"
     },
     "viral.json": {
-      "bytes": 109183,
-      "sha256": "a7632978e06cb40a3df45fef9a4949e698097ce0316e709161f58fea9665f93e"
+      "bytes": 109175,
+      "sha256": "e4fe695ec3412599f12eb6a9d079a8f1be1fac3d6963b88635597ecdb47ce1f3"
     },
     "requested.json": {
       "bytes": 578,
