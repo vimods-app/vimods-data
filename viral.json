@@ -1,5 +1,5 @@
 {
- "version": "2026.12.30-viral-99-valeria-paez",
+ "version": "2026.12.30-viral-102-alica-rayna-dovile",
  "videos": [
   {
    "cast": [
@@ -2018,6 +2018,67 @@
    "creditUrl": "https://www.instagram.com/valeria_paez_/",
    "removalUrl": "https://vimods.app/opt-out",
    "addedAt": "2026-12-30T07:14:44Z"
+  },
+  {
+   "addedAt": "2026-12-30T07:15:51Z",
+   "cast": [
+    {
+     "instagram": "alicasmd",
+     "name": "Alica Schmidt"
+    }
+   ],
+   "category": "Athlete",
+   "creditName": "Alica Schmidt (@alicasmd)",
+   "creditUrl": "https://www.instagram.com/alicasmd/",
+   "event": "Viral on Instagram",
+   "id": "instagram-C_VpUr-siHu",
+   "note": "Marzan supplied IG share ELoz7mUQe. Uploader Alica Schmidt @alicasmd, caption Racing tomorrow at ISTAF Berlin once again, Aug 31 2024, 411270 likes, 2209 comments. Adult verified born Nov 8 1998, German Olympian. Highest source yt-dlp DASH 1080x1920 vp9, 1279k video, 72k audio, 10.8 seconds. Hosted h264 720x1280 HD, 30fps, 2330k video, 63k audio, 3.23MB, downscaled from 1080 for hosted push size, no upscale. Checked frames adult athlete at ISTAF in competition kit with Schmidt 2023 bib, crowd background no minor prominent, no nudity or sexual act, not explicit, real footage, no AI label or obvious AI signs. Credit IG first, hidden until Reveal, removal link supplied.",
+   "platform": "Instagram",
+   "removalUrl": "https://vimods.app/opt-out",
+   "sourceUrl": "https://www.instagram.com/reel/C_VpUr-siHu/",
+   "title": "Alica Schmidt",
+   "videoUrl": "https://vimods.app/api/viral-video/alica-schmidt.mp4"
+  },
+  {
+   "addedAt": "2026-12-30T07:17:16Z",
+   "cast": [
+    {
+     "instagram": "raynavallandingham",
+     "name": "Rayna Vallandingham"
+    }
+   ],
+   "category": "Athlete",
+   "creditName": "Rayna Vallandingham (@raynavallandingham)",
+   "creditUrl": "https://www.instagram.com/raynavallandingham/",
+   "event": "Viral on Instagram",
+   "id": "instagram-Cwnds9-Rer7",
+   "note": "Marzan supplied IG share Ks0UA3vH5. Own post by @raynavallandingham, caption power kick$, Aug 31 2023, 172321 likes, 1265 comments. Adult verified born Jan 18 2003, martial artist and actress, 13x Tae Kwon Do world champion. Highest source yt-dlp DASH 720x1280 h264, 30fps, 3297k video, 102k audio, 9.84 seconds. Hosted h264 720x1280 HD, 30fps, 2870k video, 80k audio, 3.64MB. Checked frames adult athlete in sports top and martial arts pants training kicks on bag, no nudity or sexual act, not explicit, no minor prominent, real footage, no AI label or obvious AI signs. Credit IG first, hidden until Reveal, removal link supplied.",
+   "platform": "Instagram",
+   "removalUrl": "https://vimods.app/opt-out",
+   "sourceUrl": "https://www.instagram.com/reel/Cwnds9-Rer7/",
+   "title": "Rayna Vallandingham",
+   "videoUrl": "https://vimods.app/api/viral-video/rayna-vallandingham.mp4"
+  },
+  {
+   "id": "instagram-CwX-FxcquHX",
+   "title": "Dovilė Kilty",
+   "event": "Viral on Instagram",
+   "category": "Athlete",
+   "sourceUrl": "https://www.instagram.com/reel/CwX-FxcquHX/",
+   "platform": "Instagram",
+   "cast": [
+    {
+     "name": "Dovilė Kilty",
+     "instagram": "doviidovii"
+    }
+   ],
+   "note": "Marzan supplied IG share GPlmmdsF0, accepted 576 exception Dec 30, 2026. Uploader Viking Queens @viking.queens, caption Lithuanian triple jumper, credit @doviidovii, Aug 25, 2023. Identity verified Dovilė Kilty, Lithuanian triple jumper, born Jul 14, 1993, adult, bib KILTY Minsk 2019 on screen. Highest reachable source 576x1024 h264 30fps, 1066k video, 87k audio, 14.5 seconds, 2.07MB, same file from yt-dlp DASH, IG embed and download tool, no upscale. Checked frames adult athlete in competition kit, no nudity or sexual act, not explicit, no minor prominent, real 2019 broadcast footage, no AI label or obvious AI signs. Credit hidden until Reveal, removal link supplied.",
+   "videoUrl": "https://vimods.app/api/viral-video/dovile-kilty.mp4",
+   "creditName": "Dovilė Kilty (@doviidovii)",
+   "creditUrl": "https://www.instagram.com/doviidovii/",
+   "removalUrl": "https://vimods.app/opt-out",
+   "addedAt": "2026-12-30T07:10:18Z",
+   "publishedAt": "2023-08-25T00:00:00Z"
   }
  ]
 }
