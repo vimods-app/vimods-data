@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29-viral-97-ig-handles-batch7",
-  "updatedAt": "2026-12-30T02:06:10Z",
+  "version": "2026.12.29-viral-97-emilly-x-credit",
+  "updatedAt": "2026-12-30T02:08:44Z",
   "counts": {
     "videos": 743,
     "models": 920,
@@ -14,8 +14,8 @@
       "sha256": "9e5b15755a89ab6369e43a8aa209190e485e3e13b89c0d7c7a0ec06134e4346a"
     },
     "viral.json": {
-      "bytes": 109174,
-      "sha256": "943fe487d2d03ea121acfbcde1506d8ac4b5ce8d2785801edcab559b70ae5da1"
+      "bytes": 109247,
+      "sha256": "d9d98932826e48cddf24fd5e60e64d4ae2cdec5ee03345fe17cc292c02702245"
     },
     "requested.json": {
       "bytes": 578,
