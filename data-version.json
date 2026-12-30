@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29-viral-96-kwon-eunbi-ig",
-  "updatedAt": "2026-12-30T02:22:21Z",
+  "version": "2026.12.29-viral-96-nabila-tiktok",
+  "updatedAt": "2026-12-30T02:23:09Z",
   "counts": {
     "videos": 743,
     "models": 920,
@@ -14,8 +14,8 @@
       "sha256": "9e5b15755a89ab6369e43a8aa209190e485e3e13b89c0d7c7a0ec06134e4346a"
     },
     "viral.json": {
-      "bytes": 108435,
-      "sha256": "ebd144b7c65e0385cb30f4296333913ffb8f4208c56a5cd9a024cba24ec628fc"
+      "bytes": 108504,
+      "sha256": "c9afe7f60482c9d6caac8704bd8fe7b08c5802323df6bd52f57f3b85f9bddc5c"
     },
     "requested.json": {
       "bytes": 578,
