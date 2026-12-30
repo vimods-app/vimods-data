@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.30-framing-head-hip-metadata",
+ "version": "2026.12.30-trending-head-hip-approved",
  "generatedAt": "2026-12-30T07:01:17.404Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
@@ -7186,7 +7186,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-bhumi-pednekar",
@@ -10033,7 +10033,7 @@
     }
    },
    "addedAt": "2026-12-26",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-daphne-joy",
@@ -20229,7 +20229,7 @@
     }
    },
    "addedAt": "2026-12-27",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-2421",
@@ -22554,9 +22554,9 @@
     "portraitZoom": 1,
     "portraitX": 50,
     "portraitY": 50,
-    "avatarX": 48,
-    "avatarY": 55,
-    "avatarZoom": 1.2,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
     "portraitLocked": true,
     "avatarLocked": true
    },
@@ -22567,7 +22567,7 @@
     }
    },
    "addedAt": "2026-12-29",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-naomi-campbell",
