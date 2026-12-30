@@ -1,6 +1,6 @@
 {
- "version": "2026.12.30-viral-97-giulia-miserendino",
- "updatedAt": "2026-12-30T07:06:42Z",
+ "version": "2026.12.30-viral-97-fatima-diame",
+ "updatedAt": "2026-12-30T07:06:58.387777Z",
  "counts": {
   "videos": 743,
   "models": 925,
@@ -14,8 +14,8 @@
    "sha256": "b9c9c051fdd3c9ed53224799adcc77523cfe3f734349dddc7194bda3506113d0"
   },
   "viral.json": {
-   "bytes": 103610,
-   "sha256": "289df215fbcc26b15e4c0e0e3b25f8644fdb83c028b0f2690160ba5ea410caec"
+   "bytes": 103372,
+   "sha256": "2641d3607541c9f40b6a1b697728f36f2473a6dd49e331cc508b388646934e45"
   },
   "requested.json": {
    "bytes": 578,
