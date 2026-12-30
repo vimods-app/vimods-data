@@ -1,5 +1,5 @@
 {
- "version": "2026.12.30-viral-97-fatima-diame",
+ "version": "2026.12.30-viral-98-dovile-kilty",
  "videos": [
   {
    "id": "x-2130391624585023777",
@@ -1978,6 +1978,27 @@
    "creditUrl": "https://www.instagram.com/fatimadiame/",
    "removalUrl": "https://vimods.app/opt-out",
    "addedAt": "2026-12-30T07:06:58Z"
+  },
+  {
+   "id": "instagram-CwX-FxcquHX",
+   "title": "Dovilė Kilty",
+   "event": "Viral on Instagram",
+   "category": "Athlete",
+   "sourceUrl": "https://www.instagram.com/reel/CwX-FxcquHX/",
+   "platform": "Instagram",
+   "cast": [
+    {
+     "name": "Dovilė Kilty",
+     "instagram": "doviidovii"
+    }
+   ],
+   "note": "Marzan supplied IG share GPlmmdsF0, accepted 576 exception Dec 30, 2026. Uploader Viking Queens @viking.queens, caption Lithuanian triple jumper, credit @doviidovii, Aug 25, 2023. Identity verified Dovilė Kilty, Lithuanian triple jumper, born Jul 14, 1993, adult, bib KILTY Minsk 2019 on screen. Highest reachable source 576x1024 h264 30fps, 1066k video, 87k audio, 14.5 seconds, 2.07MB, same file from yt-dlp DASH, IG embed and download tool, no upscale. Checked frames adult athlete in competition kit, no nudity or sexual act, not explicit, no minor prominent, real 2019 broadcast footage, no AI label or obvious AI signs. Credit hidden until Reveal, removal link supplied.",
+   "videoUrl": "https://vimods.app/api/viral-video/dovile-kilty.mp4",
+   "creditName": "Dovilė Kilty (@doviidovii)",
+   "creditUrl": "https://www.instagram.com/doviidovii/",
+   "removalUrl": "https://vimods.app/opt-out",
+   "addedAt": "2026-12-30T07:10:18Z",
+   "publishedAt": "2023-08-25T00:00:00Z"
   }
  ]
 }
