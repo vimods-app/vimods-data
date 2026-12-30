@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29-viral-96-batch-8",
+  "version": "2026.12.29-viral-97-angshumati-ray",
   "videos": [
     {
       "id": "x-2130391624585023777",
@@ -1959,6 +1959,26 @@
       "sourceUrl": "https://www.instagram.com/reel/C69AwpIu3Re/",
       "title": "Nanu",
       "videoUrl": "https://vimods.app/api/viral-video/nanu-creations.mp4"
+    },
+    {
+      "addedAt": "2026-12-30T01:04:57Z",
+      "cast": [
+        {
+          "instagram": "frostiebbyx",
+          "name": "Angshumati Ray D"
+        }
+      ],
+      "category": "Influencer",
+      "creditName": "Angshumati Ray D (@frostiebbyx)",
+      "creditUrl": "https://www.instagram.com/frostiebbyx/",
+      "event": "Viral on Instagram",
+      "id": "instagram-DezmZx3STXZ",
+      "note": "Marzan supplied IG share F_hKiHY2l, own page exception. Uploader Angshumati Ray D @frostiebbyx verified from yt-dlp metadata, caption guess who is back with bengali hashtag, Oct 22 2026, 50655 likes, 1802 comments. Public listing 101.5K followers, adult creator apparent, exact birth date not stated. Highest source yt-dlp DASH 1440x2560 vp9, 60fps, 6341k video, 17.5 seconds. Hosted h264 720x1280 HD, 30fps, 1433k video, 64k audio, 3.30MB, downscaled from 1440 only for hosted push size. Checked frames adult woman indoors in clothed saree with maroon blouse, suggestive cleavage, no nudity or sexual act, not explicit, no minor in frame, real footage, no AI label or obvious AI signs. Credit and removal link supplied. Prepared for batch push, not pushed alone.",
+      "platform": "Instagram",
+      "removalUrl": "https://vimods.app/opt-out",
+      "sourceUrl": "https://www.instagram.com/reel/DezmZx3STXZ/",
+      "title": "Angshumati Ray D",
+      "videoUrl": "https://vimods.app/api/viral-video/angshumati-ray.mp4"
     }
   ]
 }

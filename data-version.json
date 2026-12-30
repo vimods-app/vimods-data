@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.29-viral-96-batch-8",
-  "updatedAt": "2026-12-29T23:47:22Z",
+  "version": "2026.12.29-viral-97-angshumati-ray",
+  "updatedAt": "2026-12-30T01:04:57Z",
   "counts": {
     "videos": 743,
     "models": 920,
     "artists": 395,
-    "viral": 96,
+    "viral": 97,
     "requested": 2
   },
   "files": {
@@ -14,8 +14,8 @@
       "sha256": "9e5b15755a89ab6369e43a8aa209190e485e3e13b89c0d7c7a0ec06134e4346a"
     },
     "viral.json": {
-      "bytes": 104307,
-      "sha256": "cad9da884fb57dfdb6e9fd2cfec81a30425c2738a933b1426a9ace7c07308d94"
+      "bytes": 105747,
+      "sha256": "cb818ee00dee96f8dc6e2fb548d87c4c282f98c998a5b8a2c34b56aec398bf07"
     },
     "requested.json": {
       "bytes": 578,
