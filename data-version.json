@@ -1,6 +1,6 @@
 {
- "version": "2026.12.31-forehead-centre-diana-pretti-deepika",
- "updatedAt": "2026-12-31T17:36:00Z",
+ "version": "2026.12.31-reframe-adjust-diana-pretti-deepika",
+ "updatedAt": "2026-12-31T17:45:00Z",
  "counts": {
   "videos": 743,
   "models": 925,
@@ -10,8 +10,8 @@
  },
  "files": {
   "catalogue.json": {
-   "bytes": 1307054,
-   "sha256": "3ec918539d6997f961efcf47b393f37c2b266c72ec0e88c828eeb6f4fbe0c4a8"
+   "bytes": 1307048,
+   "sha256": "cef066420a29a3ae0a07be623eeeca6ac5ecea22e1bb58d9fe31f84d806fbfa1"
   },
   "viral.json": {
    "bytes": 109907,
