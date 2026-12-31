@@ -1,6 +1,6 @@
 {
- "version": "2026.12.31-reframe-diana-pretti-deepika",
- "updatedAt": "2026-12-31T17:12:10Z",
+ "version": "2026.12.31-florexer-nayla-confirmed",
+ "updatedAt": "2026-12-31T17:14:22Z",
  "counts": {
   "videos": 743,
   "models": 925,
@@ -10,8 +10,8 @@
  },
  "files": {
   "catalogue.json": {
-   "bytes": 1306940,
-   "sha256": "b06cd949ec25ec31209bde16db4d009d90e3c6777949c7bd9ca75b2bc9c00a43"
+   "bytes": 1307037,
+   "sha256": "615879ddabfa87cd66173f062ad1f309d927c89ddf3474bac645d45d01fb4fcb"
   },
   "viral.json": {
    "bytes": 109907,

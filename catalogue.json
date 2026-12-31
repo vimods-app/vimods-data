@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.31-reframe-diana-pretti-deepika",
- "generatedAt": "2026-12-31T17:12:10Z",
+ "version": "2026.12.31-florexer-nayla-confirmed",
+ "generatedAt": "2026-12-31T17:14:22Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -23090,7 +23090,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "mod-3",
@@ -46318,8 +46318,10 @@
    "cast": [
     {
      "modelId": "mod-2275",
-     "role": "Possible Lead",
-     "label": "Confirmed"
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.instagram.com/p/DgsdJ-ZJfxb/",
+     "sourceName": "Nayla Pérez on Instagram"
     }
    ],
    "isThrowback": false
