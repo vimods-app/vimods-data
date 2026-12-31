@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.30-framing-zq-head20",
- "generatedAt": "2026-12-30T23:26:32Z",
+ "version": "2026.12.30-framing-zq-redo-approved",
+ "generatedAt": "2026-12-30T23:55:00Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -26035,18 +26035,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/523880_v9_aa.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/ryan-keely.svg",
     "verified": true,
-    "zoom": 1.0,
+    "zoom": 1,
     "horizontal": 50,
     "vertical": 50,
-    "avatarX": 50,
-    "avatarY": 28,
-    "avatarZoom": 1.34,
     "focalPoint": "50% 50%",
-    "portraitZoom": 1.0,
+    "portraitZoom": 1,
     "portraitX": 50,
-    "portraitY": 50
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -28192,22 +28194,24 @@
    "claimed": false,
    "primaryCategory": "Hindi",
    "photo": {
-    "url": "https://vimods.app/vimods/models/mod-2394.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/simran-kaur.svg",
     "verified": true,
-    "zoom": 1.0,
-    "horizontal": 40.9,
-    "vertical": 50.0,
-    "avatarX": 43.3,
-    "avatarY": 99.7,
-    "avatarZoom": 1.52,
-    "focalPoint": "40.9% 50.0%",
-    "portraitZoom": 1.0,
-    "portraitX": 40.9,
-    "portraitY": 50.0
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
    },
    "handles": {},
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2026-12-30"
   },
   {
    "id": "mod-55",

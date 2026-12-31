@@ -1,6 +1,6 @@
 {
- "version": "2026.12.30-framing-zq-head20",
- "updatedAt": "2026-12-30T23:26:32Z",
+ "version": "2026.12.30-framing-zq-redo-approved",
+ "updatedAt": "2026-12-30T23:55:00Z",
  "counts": {
   "videos": 743,
   "models": 925,
@@ -10,8 +10,8 @@
  },
  "files": {
   "catalogue.json": {
-   "bytes": 1306861,
-   "sha256": "e41b87fe36c0b0089331455882044404627c21f5d82021c4cdd2fca168876278"
+   "bytes": 1306943,
+   "sha256": "efeae2bc2eea735025ee576bdf983fae878493303cb7e34bf0027033195191e7"
   },
   "viral.json": {
    "bytes": 109907,
