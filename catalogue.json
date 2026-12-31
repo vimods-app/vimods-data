@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.30-framing-zq-redo-approved",
- "generatedAt": "2026-12-30T23:55:00Z",
+ "version": "2026.12.31-reframe-diana-pretti-deepika",
+ "generatedAt": "2026-12-31T17:12:10Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -10145,17 +10145,17 @@
    "photo": {
     "url": "https://vimods-app.github.io/vimods-data/models/deepika-padukone.svg",
     "verified": true,
-    "zoom": 1,
-    "horizontal": 50,
-    "vertical": 50,
-    "focalPoint": "50% 50%",
-    "portraitZoom": 1,
-    "portraitX": 50,
-    "portraitY": 50,
+    "zoom": 1.2,
+    "horizontal": 10,
+    "vertical": 0,
+    "focalPoint": "10% 0%",
+    "portraitZoom": 1.2,
+    "portraitX": 10,
+    "portraitY": 0,
     "portraitLocked": true,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
+    "avatarX": 20,
+    "avatarY": 16,
+    "avatarZoom": 1.2,
     "avatarLocked": true
    },
    "handles": {
@@ -10165,7 +10165,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-30"
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "mod-373",
@@ -10663,17 +10663,17 @@
    "photo": {
     "url": "https://vimods-app.github.io/vimods-data/models/diana-levy.svg",
     "verified": true,
-    "zoom": 1,
-    "horizontal": 50,
-    "vertical": 50,
-    "focalPoint": "50% 50%",
-    "portraitZoom": 1.25,
-    "portraitX": 50,
-    "portraitY": 28,
+    "zoom": 1.4,
+    "horizontal": 0,
+    "vertical": 17,
+    "focalPoint": "0% 17%",
+    "portraitZoom": 1.4,
+    "portraitX": 0,
+    "portraitY": 17,
     "portraitLocked": true,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
+    "avatarX": 0,
+    "avatarY": 19,
+    "avatarZoom": 1.2,
     "avatarLocked": true
    },
    "handles": {
@@ -10683,7 +10683,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "mod-428",
@@ -24565,17 +24565,17 @@
    "photo": {
     "url": "https://vimods-app.github.io/vimods-data/models/pretti-sicily.svg",
     "verified": true,
-    "zoom": 1,
-    "horizontal": 50,
-    "vertical": 50,
-    "focalPoint": "50% 50%",
-    "portraitZoom": 1.25,
-    "portraitX": 50,
-    "portraitY": 28,
+    "zoom": 1.3,
+    "horizontal": 0,
+    "vertical": 0,
+    "focalPoint": "0% 0%",
+    "portraitZoom": 1.3,
+    "portraitX": 0,
+    "portraitY": 0,
     "portraitLocked": true,
-    "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
+    "avatarX": 36,
+    "avatarY": 15,
+    "avatarZoom": 1.2,
     "avatarLocked": true
    },
    "handles": {
@@ -24585,7 +24585,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2026-12-31"
   },
   {
    "id": "mod-71",

@@ -1,6 +1,6 @@
 {
- "version": "2026.12.30-framing-zq-redo-approved",
- "updatedAt": "2026-12-30T23:55:00Z",
+ "version": "2026.12.31-reframe-diana-pretti-deepika",
+ "updatedAt": "2026-12-31T17:12:10Z",
  "counts": {
   "videos": 743,
   "models": 925,
@@ -10,8 +10,8 @@
  },
  "files": {
   "catalogue.json": {
-   "bytes": 1306943,
-   "sha256": "efeae2bc2eea735025ee576bdf983fae878493303cb7e34bf0027033195191e7"
+   "bytes": 1306940,
+   "sha256": "b06cd949ec25ec31209bde16db4d009d90e3c6777949c7bd9ca75b2bc9c00a43"
   },
   "viral.json": {
    "bytes": 109907,
