@@ -1,25 +1,25 @@
 {
- "version": "2027.01.01-viral-categories-112",
- "updatedAt": "2027-01-01T20:25:13Z",
- "counts": {
-  "videos": 745,
-  "models": 927,
-  "artists": 397,
-  "viral": 112,
-  "requested": 2
- },
- "files": {
-  "catalogue.json": {
-   "bytes": 1310380,
-   "sha256": "2d769d11903aee0df09710ff0bd8589e8b06cdba98abc8bf840030f2ab860afc"
+  "version": "2027.01.01-viral-beyonce-music",
+  "updatedAt": "2027-01-01T20:43:10Z",
+  "counts": {
+    "videos": 745,
+    "models": 927,
+    "artists": 397,
+    "viral": 112,
+    "requested": 2
   },
-  "viral.json": {
-   "bytes": 127157,
-   "sha256": "f7287061b63e093c19c5efb1367a6742a29eaa7acdc0667b14dfb022f4598363"
-  },
-  "requested.json": {
-   "bytes": 578,
-   "sha256": "5b491c0ef3f0a8507c8d1547cc63228ea31ee8251785a11ce13987992e40b778"
+  "files": {
+    "catalogue.json": {
+      "bytes": 1310380,
+      "sha256": "2d769d11903aee0df09710ff0bd8589e8b06cdba98abc8bf840030f2ab860afc"
+    },
+    "viral.json": {
+      "bytes": 134551,
+      "sha256": "2065094427e2072bf24a74ff664852fd322fd684495c8c49af0fe2c07232d6d4"
+    },
+    "requested.json": {
+      "bytes": 578,
+      "sha256": "5b491c0ef3f0a8507c8d1547cc63228ea31ee8251785a11ce13987992e40b778"
+    }
   }
- }
 }
