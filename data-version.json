@@ -1,11 +1,11 @@
 {
- "version": "2027.01.01-daily-adds",
- "updatedAt": "2027-01-01T19:05:59Z",
+ "version": "2027.01.01-viral-categories-112",
+ "updatedAt": "2027-01-01T20:25:13Z",
  "counts": {
   "videos": 745,
   "models": 927,
   "artists": 397,
-  "viral": 104,
+  "viral": 112,
   "requested": 2
  },
  "files": {
@@ -14,8 +14,8 @@
    "sha256": "2d769d11903aee0df09710ff0bd8589e8b06cdba98abc8bf840030f2ab860afc"
   },
   "viral.json": {
-   "bytes": 112865,
-   "sha256": "86f03283ee0cf01b4be994b6d40a33192b89099b4d89d2652c1dfd6eb7499138"
+   "bytes": 127157,
+   "sha256": "f7287061b63e093c19c5efb1367a6742a29eaa7acdc0667b14dfb022f4598363"
   },
   "requested.json": {
    "bytes": 578,
