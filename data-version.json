@@ -1,17 +1,17 @@
 {
- "version": "2026.12.31-viral-quality-batch",
- "updatedAt": "2026-12-31T20:00:00Z",
+ "version": "2027.01.01-daily-adds",
+ "updatedAt": "2027-01-01T19:05:59Z",
  "counts": {
-  "videos": 743,
-  "models": 925,
-  "artists": 395,
+  "videos": 745,
+  "models": 927,
+  "artists": 397,
   "viral": 104,
   "requested": 2
  },
  "files": {
   "catalogue.json": {
-   "bytes": 1307048,
-   "sha256": "cef066420a29a3ae0a07be623eeeca6ac5ecea22e1bb58d9fe31f84d806fbfa1"
+   "bytes": 1310380,
+   "sha256": "2d769d11903aee0df09710ff0bd8589e8b06cdba98abc8bf840030f2ab860afc"
   },
   "viral.json": {
    "bytes": 112865,

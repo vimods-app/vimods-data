@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2026.12.31-reframe-adjust-diana-pretti-deepika",
- "generatedAt": "2026-12-31T17:45:00Z",
+ "version": "2027.01.01-daily-adds",
+ "generatedAt": "2027-01-01T19:05:59Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -2765,6 +2765,20 @@
    "name": "Ed Sheeran",
    "primaryCategory": "Hindi",
    "addedAt": "2026-12-29"
+  },
+  {
+   "id": "art-sai",
+   "slug": "sai",
+   "name": "SAI",
+   "primaryCategory": "Latin",
+   "addedAt": "2027-01-01"
+  },
+  {
+   "id": "art-starboy-loc",
+   "slug": "starboy-loc",
+   "name": "Starboy LOC",
+   "primaryCategory": "Hindi",
+   "addedAt": "2027-01-01"
   }
  ],
  "models": [
@@ -8698,6 +8712,39 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-carolina-picorios",
+   "slug": "carolina-picorios",
+   "name": "Carolina Picorios",
+   "initials": "CP",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Latin",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/carolina-picorios.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "portraitLocked": true,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "carolinapicorios",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-01",
+   "updatedAt": "2027-01-01"
+  },
+  {
    "id": "mod-133",
    "slug": "cassandra-j",
    "name": "Cassandra J",
@@ -14500,6 +14547,39 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-26"
+  },
+  {
+   "id": "mod-jaskeerat-kaur-dhillon",
+   "slug": "jaskeerat-kaur-dhillon",
+   "name": "Jaskeerat Kaur Dhillon",
+   "initials": "JD",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hindi",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/jaskeerat-kaur-dhillon.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "avatarX": 50,
+    "avatarY": 22,
+    "avatarZoom": 1.4,
+    "portraitLocked": true,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "jaskeeratt_kaurr",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-01",
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "mod-2408",
@@ -58454,6 +58534,70 @@
      "label": "Confirmed",
      "sourceUrl": "https://rnbsoulsa.com/2026/10/26/victonys-slick-remix-gets-its-close-up-summer-walker/",
      "sourceName": "Rnbsoulsa"
+    }
+   ],
+   "isThrowback": false
+  },
+  {
+   "id": "vid-sai-si-como-baila-qlea",
+   "slug": "sai-si-como-baila-qlea",
+   "title": "Si Como Baila Qlea",
+   "youtubeId": "gmySJ6Fbv4k",
+   "category": "Latin",
+   "artistIds": [
+    "art-sai"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2026-12-03",
+   "addedAt": "2027-01-01",
+   "duration": "2:12",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/gmySJ6Fbv4k/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-carolina-picorios",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://farandula.co/lleva-la-parla-rola-al-reggaeton-en-si-como-baila-qlea/",
+     "sourceName": "Farandula.CO"
+    }
+   ],
+   "isThrowback": false
+  },
+  {
+   "id": "vid-millind-gaba-laal-hai",
+   "slug": "millind-gaba-laal-hai",
+   "title": "Laal Hai",
+   "youtubeId": "LnFEGtrR6N8",
+   "category": "Hindi",
+   "artistIds": [
+    "art-354"
+   ],
+   "featuredArtistIds": [
+    "art-starboy-loc"
+   ],
+   "releaseDate": "2026-12-23",
+   "addedAt": "2027-01-01",
+   "duration": "2:29",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/LnFEGtrR6N8/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-jaskeerat-kaur-dhillon",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.monoscoops.com/story/millind-gaba-starboy-loc-laal-hai-86f6cf67/",
+     "sourceName": "MonoScoops"
     }
    ],
    "isThrowback": false
