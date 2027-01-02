@@ -1,17 +1,17 @@
 {
-  "version": "2027.01.01-dionna-photo",
-  "updatedAt": "2027-01-02T03:44:06Z",
+  "version": "2027.01.02-90s-english",
+  "updatedAt": "2027-01-02T07:30:00Z",
   "counts": {
-    "videos": 745,
-    "models": 927,
-    "artists": 397,
+    "videos": 757,
+    "models": 945,
+    "artists": 410,
     "viral": 112,
     "requested": 2
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1310455,
-      "sha256": "d5f67165a107c9299fa95e9332d32115f9d00029aed774a51ec76228168222c0"
+      "bytes": 1019719,
+      "sha256": "ea763cd473a7765c05038275e1925dab2a58c0789f342421e62e672fe7341ae0"
     },
     "viral.json": {
       "bytes": 134551,
