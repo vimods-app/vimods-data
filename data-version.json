@@ -1,17 +1,17 @@
 {
-  "version": "2027.01.02-2000s-english",
-  "updatedAt": "2027-01-02T07:59:51Z",
+  "version": "2027.01.02-throwback-90s-2000s-batch",
+  "updatedAt": "2027-01-02T09:01:16Z",
   "counts": {
-    "videos": 788,
-    "models": 960,
-    "artists": 442,
+    "videos": 876,
+    "models": 985,
+    "artists": 510,
     "viral": 112,
     "requested": 2
   },
   "files": {
     "catalogue.json": {
-      "bytes": 1378137,
-      "sha256": "03efb61dad6e6d03cefc5a2bed43aff7fce63c5306439fa8436b7af5ba428917"
+      "bytes": 1474899,
+      "sha256": "009bd22bbe643db3b8930c595703d0a2a35563e591a50f52c09541142edb412f"
     },
     "viral.json": {
       "bytes": 134551,

@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2027.01.02-2000s-english",
- "generatedAt": "2027-01-02T07:59:51Z",
+ "version": "2027.01.02-throwback-90s-2000s-batch",
+ "generatedAt": "2027-01-02T09:01:16Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -3094,9 +3094,513 @@
    "name": "The-Dream",
    "primaryCategory": "Hip-Hop & R&B",
    "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-ghostface-killah",
+   "slug": "ghostface-killah",
+   "name": "Ghostface Killah",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-u-god",
+   "slug": "u-god",
+   "name": "U-God",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-mystikal",
+   "slug": "mystikal",
+   "name": "Mystikal",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-nivea",
+   "slug": "nivea",
+   "name": "Nivea",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-big-pun",
+   "slug": "big-pun",
+   "name": "Big Pun",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-chico-debarge",
+   "slug": "chico-debarge",
+   "name": "Chico DeBarge",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-jadakiss",
+   "slug": "jadakiss",
+   "name": "Jadakiss",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-jon-b",
+   "slug": "jon-b",
+   "name": "Jon B",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-fat-joe",
+   "slug": "fat-joe",
+   "name": "Fat Joe",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-ashanti",
+   "slug": "ashanti",
+   "name": "Ashanti",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-rl",
+   "slug": "rl",
+   "name": "RL",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-erick-sermon",
+   "slug": "erick-sermon",
+   "name": "Erick Sermon",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-the-roots",
+   "slug": "the-roots",
+   "name": "The Roots",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-musiq-soulchild",
+   "slug": "musiq-soulchild",
+   "name": "Musiq Soulchild",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-alicia-keys",
+   "slug": "alicia-keys",
+   "name": "Alicia Keys",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-shawnna",
+   "slug": "shawnna",
+   "name": "Shawnna",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-outkast",
+   "slug": "outkast",
+   "name": "Outkast",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-sleepy-brown",
+   "slug": "sleepy-brown",
+   "name": "Sleepy Brown",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-ginuwine",
+   "slug": "ginuwine",
+   "name": "Ginuwine",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-lloyd-banks",
+   "slug": "lloyd-banks",
+   "name": "Lloyd Banks",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-avant",
+   "slug": "avant",
+   "name": "Avant",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-mario-winans",
+   "slug": "mario-winans",
+   "name": "Mario Winans",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-anthony-hamilton",
+   "slug": "anthony-hamilton",
+   "name": "Anthony Hamilton",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-n-e-r-d",
+   "slug": "n-e-r-d",
+   "name": "N.E.R.D",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-frankie-j",
+   "slug": "frankie-j",
+   "name": "Frankie J",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-baby-bash",
+   "slug": "baby-bash",
+   "name": "Baby Bash",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-tony-yayo",
+   "slug": "tony-yayo",
+   "name": "Tony Yayo",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-charlie-wilson",
+   "slug": "charlie-wilson",
+   "name": "Charlie Wilson",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-twista",
+   "slug": "twista",
+   "name": "Twista",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-gwen-stefani",
+   "slug": "gwen-stefani",
+   "name": "Gwen Stefani",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-clipse",
+   "slug": "clipse",
+   "name": "Clipse",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-chingy",
+   "slug": "chingy",
+   "name": "Chingy",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-t-pain",
+   "slug": "t-pain",
+   "name": "T-Pain",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-bow-wow",
+   "slug": "bow-wow",
+   "name": "Bow Wow",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-omarion",
+   "slug": "omarion",
+   "name": "Omarion",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-matthew-santos",
+   "slug": "matthew-santos",
+   "name": "Matthew Santos",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-jamie-foxx",
+   "slug": "jamie-foxx",
+   "name": "Jamie Foxx",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-young-money",
+   "slug": "young-money",
+   "name": "Young Money",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-lloyd",
+   "slug": "lloyd",
+   "name": "Lloyd",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-timbaland",
+   "slug": "timbaland",
+   "name": "Timbaland",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-mc-hammer",
+   "slug": "mc-hammer",
+   "name": "MC Hammer",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-kwame",
+   "slug": "kwame",
+   "name": "Kwamé",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-tasha-lambert",
+   "slug": "tasha-lambert",
+   "name": "Tasha Lambert",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-father-mc",
+   "slug": "father-mc",
+   "name": "Father MC",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-chubb-rock",
+   "slug": "chubb-rock",
+   "name": "Chubb Rock",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-prince-and-the-new-power-generation",
+   "slug": "prince-and-the-new-power-generation",
+   "name": "Prince and the New Power Generation",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-black-sheep",
+   "slug": "black-sheep",
+   "name": "Black Sheep",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-michael-jackson",
+   "slug": "michael-jackson",
+   "name": "Michael Jackson",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-public-announcement",
+   "slug": "public-announcement",
+   "name": "Public Announcement",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-vanessa-williams",
+   "slug": "vanessa-williams",
+   "name": "Vanessa Williams",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-dres",
+   "slug": "dres",
+   "name": "Dres",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-janet-jackson",
+   "slug": "janet-jackson",
+   "name": "Janet Jackson",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-2pac",
+   "slug": "2pac",
+   "name": "2Pac",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-dj-jazzy-jeff-and-the-fresh-prince",
+   "slug": "dj-jazzy-jeff-and-the-fresh-prince",
+   "name": "DJ Jazzy Jeff & The Fresh Prince",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-dangelo",
+   "slug": "dangelo",
+   "name": "D'Angelo",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-calvin-richardson",
+   "slug": "calvin-richardson",
+   "name": "Calvin Richardson",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-harlem-world",
+   "slug": "harlem-world",
+   "name": "Harlem World",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-kelly-price",
+   "slug": "kelly-price",
+   "name": "Kelly Price",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-marc-nelson",
+   "slug": "marc-nelson",
+   "name": "Marc Nelson",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-violator",
+   "slug": "violator",
+   "name": "Violator",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-montell-jordan",
+   "slug": "montell-jordan",
+   "name": "Montell Jordan",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-wu-tang-clan",
+   "slug": "wu-tang-clan",
+   "name": "Wu-Tang Clan",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-lil-kim",
+   "slug": "lil-kim",
+   "name": "Lil' Kim",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-lil-cease",
+   "slug": "lil-cease",
+   "name": "Lil' Cease",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-naughty-by-nature",
+   "slug": "naughty-by-nature",
+   "name": "Naughty by Nature",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-phiness",
+   "slug": "phiness",
+   "name": "Phiness",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-k-ci",
+   "slug": "k-ci",
+   "name": "K-Ci",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-camron",
+   "slug": "camron",
+   "name": "Cam'ron",
+   "primaryCategory": "Hip-Hop & R&B",
+   "addedAt": "2027-01-02"
   }
  ],
  "models": [
+  {
+   "id": "mod-aaliyah",
+   "slug": "aaliyah",
+   "name": "Aaliyah",
+   "initials": "A",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/aaliyah.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
   {
    "id": "mod-aanvi-khaira",
    "slug": "aanvi-khaira",
@@ -5494,6 +5998,39 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-28"
+  },
+  {
+   "id": "mod-angela-yee",
+   "slug": "angela-yee",
+   "name": "Angela Yee",
+   "initials": "AY",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/angela-yee.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "angelayee",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-196",
@@ -8491,6 +9028,39 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-buffie-carruth",
+   "slug": "buffie-carruth",
+   "name": "Buffie Carruth",
+   "initials": "BC",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/buffie-carruth.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "brickbuiltapparel",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-2227",
    "slug": "barbara-ramirez",
    "name": "Bárbara Ramírez",
@@ -9372,6 +9942,34 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-26"
+  },
+  {
+   "id": "mod-charli-baltimore",
+   "slug": "charli-baltimore",
+   "name": "Charli Baltimore",
+   "initials": "CB",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/charli-baltimore.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-2013",
@@ -10558,6 +11156,34 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-davina",
+   "slug": "davina",
+   "name": "Davina",
+   "initials": "D",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/davina.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-179",
    "slug": "dede-damati",
    "name": "Dede Damati",
@@ -11337,6 +11963,39 @@
    "updatedAt": "2026-12-26"
   },
   {
+   "id": "mod-dollicia-bryan",
+   "slug": "dollicia-bryan",
+   "name": "Dollicia Bryan",
+   "initials": "DB",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/dollicia-bryan.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "dolliciab",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-283",
    "slug": "dominique-lobito",
    "name": "Dominique Lobito",
@@ -11778,6 +12437,34 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-29"
+  },
+  {
+   "id": "mod-elise-neal",
+   "slug": "elise-neal",
+   "name": "Elise Neal",
+   "initials": "EN",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/elise-neal.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-elizabeth-lejonhjarta",
@@ -13807,6 +14494,34 @@
    "updatedAt": "2026-12-26"
   },
   {
+   "id": "mod-halle-berry",
+   "slug": "halle-berry",
+   "name": "Halle Berry",
+   "initials": "HB",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/halle-berry.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-114",
    "slug": "hana-gomorrah",
    "name": "Hana Gomorrah",
@@ -14294,6 +15009,34 @@
    },
    "addedAt": "2026-12-26",
    "updatedAt": "2026-12-29"
+  },
+  {
+   "id": "mod-iman",
+   "slug": "iman",
+   "name": "Iman",
+   "initials": "I",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/iman.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-417",
@@ -15036,6 +15779,34 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-jada-pinkett-smith",
+   "slug": "jada-pinkett-smith",
+   "name": "Jada Pinkett Smith",
+   "initials": "JP",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/jada-pinkett-smith.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-2181",
    "slug": "jailyne-ojeda",
    "name": "Jailyne Ojeda",
@@ -15460,6 +16231,34 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-jasmine-guy",
+   "slug": "jasmine-guy",
+   "name": "Jasmine Guy",
+   "initials": "JG",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/jasmine-guy.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-2286",
    "slug": "jasmine-jobson",
    "name": "Jasmine Jobson",
@@ -15774,6 +16573,34 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-29"
+  },
+  {
+   "id": "mod-jeannette-chaves",
+   "slug": "jeannette-chaves",
+   "name": "Jeannette Chaves",
+   "initials": "JC",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/jeannette-chaves.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-48",
@@ -16172,6 +16999,39 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-26"
+  },
+  {
+   "id": "mod-jessica-clark",
+   "slug": "jessica-clark",
+   "name": "Jessica Clark",
+   "initials": "JC",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/jessica-clark.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "thejessicaroseclark",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-352",
@@ -18438,6 +19298,39 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-keyshia-kaoir",
+   "slug": "keyshia-kaoir",
+   "name": "Keyshia Ka'oir",
+   "initials": "KK",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/keyshia-kaoir.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "keyshiakaoir",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-370",
    "slug": "khadijah-niyyah",
    "name": "Khadijah Niyyah",
@@ -18500,6 +19393,34 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-29"
+  },
+  {
+   "id": "mod-ki-toy-johnson",
+   "slug": "ki-toy-johnson",
+   "name": "Ki Toy Johnson",
+   "initials": "KT",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/ki-toy-johnson.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-97",
@@ -19777,6 +20698,39 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-leila-arcieri",
+   "slug": "leila-arcieri",
+   "name": "Leila Arcieri",
+   "initials": "LA",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/leila-arcieri.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "leilaland",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-2108",
    "slug": "lele-pons",
    "name": "Lele Pons",
@@ -20207,6 +21161,34 @@
    "updatedAt": "2027-01-02"
   },
   {
+   "id": "mod-lisa-joann-thompson",
+   "slug": "lisa-joann-thompson",
+   "name": "Lisa Joann Thompson",
+   "initials": "LJ",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/lisa-joann-thompson.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-138",
    "slug": "lisa-kitana",
    "name": "Lisa Kitana",
@@ -20428,6 +21410,39 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-29"
+  },
+  {
+   "id": "mod-lola-monroe",
+   "slug": "lola-monroe",
+   "name": "LoLa Monroe",
+   "initials": "LM",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/lola-monroe.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "iamlolamonroe",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-66",
@@ -24514,6 +25529,34 @@
    "updatedAt": "2026-12-29"
   },
   {
+   "id": "mod-nicole-narain",
+   "slug": "nicole-narain",
+   "name": "Nicole Narain",
+   "initials": "NN",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/nicole-narain.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-445",
    "slug": "nicole-williams",
    "name": "Nicole Williams",
@@ -26641,6 +27684,34 @@
    "updatedAt": "2026-12-30"
   },
   {
+   "id": "mod-robia-lamorte",
+   "slug": "robia-lamorte",
+   "name": "Robia LaMorte",
+   "initials": "RL",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/robia-lamorte.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-rocio-sanchez-del-rio",
    "slug": "rocio-sanchez-del-rio",
    "name": "Rocío Sánchez del Río",
@@ -27782,6 +28853,39 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-30"
+  },
+  {
+   "id": "mod-sanaa-lathan",
+   "slug": "sanaa-lathan",
+   "name": "Sanaa Lathan",
+   "initials": "SL",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/sanaa-lathan.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "sanaalathan",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-2262",
@@ -30809,6 +31913,34 @@
    "updatedAt": "2026-12-30"
   },
   {
+   "id": "mod-t-boz",
+   "slug": "t-boz",
+   "name": "T-Boz",
+   "initials": "T",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/t-boz.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
+  },
+  {
    "id": "mod-2280",
    "slug": "tabitha-green",
    "name": "Tabitha Green",
@@ -30899,6 +32031,34 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-26"
+  },
+  {
+   "id": "mod-tamala-jones",
+   "slug": "tamala-jones",
+   "name": "Tamala Jones",
+   "initials": "TJ",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/tamala-jones.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-2359",
@@ -32152,6 +33312,34 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-30"
+  },
+  {
+   "id": "mod-tyeshia-robinson",
+   "slug": "tyeshia-robinson",
+   "name": "Tyeshia Robinson",
+   "initials": "TR",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/tyeshia-robinson.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-203",
@@ -33655,6 +34843,34 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-30"
+  },
+  {
+   "id": "mod-yasmin-le-bon",
+   "slug": "yasmin-le-bon",
+   "name": "Yasmin Le Bon",
+   "initials": "YL",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hip-Hop & R&B",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/yasmin-le-bon.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "portraitLocked": true,
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
+   },
+   "handles": {},
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-2284",
@@ -61467,6 +62683,2910 @@
      "label": "Confirmed",
      "sourceUrl": "https://en.wikipedia.org/wiki/Throw_It_in_the_Bag",
      "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-ghostface-killah-cherchez-laghost",
+   "slug": "ghostface-killah-cherchez-laghost",
+   "title": "Cherchez LaGhost",
+   "youtubeId": "eIdPfbwNV3w",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-ghostface-killah"
+   ],
+   "featuredArtistIds": [
+    "art-u-god"
+   ],
+   "releaseDate": "2000-02-28",
+   "addedAt": "2027-01-02",
+   "duration": "3:12",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/eIdPfbwNV3w/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2163",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Melyssa_Ford",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-mystikal-shake-ya-ass",
+   "slug": "mystikal-shake-ya-ass",
+   "title": "Shake Ya Ass",
+   "youtubeId": "Ic28JniSYY4",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-mystikal"
+   ],
+   "featuredArtistIds": [
+    "art-pharrell-williams"
+   ],
+   "releaseDate": "2000-07-18",
+   "addedAt": "2027-01-02",
+   "duration": "4:19",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/Ic28JniSYY4/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2163",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Melyssa_Ford",
+     "sourceName": "Wikipedia"
+    },
+    {
+     "modelId": "mod-2185",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.laweekly.com/top-10-sexiest-hip-hop-video-vixens/",
+     "sourceName": "LA Weekly"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-mystikal-danger-been-so-long",
+   "slug": "mystikal-danger-been-so-long",
+   "title": "Danger (Been So Long)",
+   "youtubeId": "ZHrV51GOPkE",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-mystikal"
+   ],
+   "featuredArtistIds": [
+    "art-nivea"
+   ],
+   "releaseDate": "2000-12-12",
+   "addedAt": "2027-01-02",
+   "duration": "3:36",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/ZHrV51GOPkE/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2185",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/15-iconic-video-vixens",
+     "sourceName": "REVOLT"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-big-pun-it-s-so-hard",
+   "slug": "big-pun-it-s-so-hard",
+   "title": "It's So Hard",
+   "youtubeId": "eMIzWh1yhCA",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-big-pun"
+   ],
+   "featuredArtistIds": [
+    "art-donell-jones"
+   ],
+   "releaseDate": "2000-03-14",
+   "addedAt": "2027-01-02",
+   "duration": "4:27",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/eMIzWh1yhCA/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-liris-crosse",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.theffias.com/2025-honorees",
+     "sourceName": "The FFIAs"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-chico-debarge-listen-to-your-man",
+   "slug": "chico-debarge-listen-to-your-man",
+   "title": "Listen to Your Man",
+   "youtubeId": "r0wSLP5u3SE",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-chico-debarge"
+   ],
+   "featuredArtistIds": [
+    "art-joe"
+   ],
+   "releaseDate": "2000-02-19",
+   "addedAt": "2027-01-02",
+   "duration": "4:05",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/r0wSLP5u3SE/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-claudia-jordan",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://madamenoire.com/535038/claudia-jordan-videos-music/6/",
+     "sourceName": "MadameNoire"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-jadakiss-knock-yourself-out",
+   "slug": "jadakiss-knock-yourself-out",
+   "title": "Knock Yourself Out",
+   "youtubeId": "9899coNG-0o",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-jadakiss"
+   ],
+   "featuredArtistIds": [
+    "art-pharrell-williams"
+   ],
+   "releaseDate": "2001-08-07",
+   "addedAt": "2027-01-02",
+   "duration": "4:12",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/9899coNG-0o/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2163",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Melyssa_Ford",
+     "sourceName": "Wikipedia"
+    },
+    {
+     "modelId": "mod-2162",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.clashmusic.com/columns/2000s-icons-video-vixens/",
+     "sourceName": "CLASH"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-jon-b-don-t-talk",
+   "slug": "jon-b-don-t-talk",
+   "title": "Don't Talk",
+   "youtubeId": "hDM-XA0-8g4",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-jon-b"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2001-03-13",
+   "addedAt": "2027-01-02",
+   "duration": "4:15",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/hDM-XA0-8g4/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2004",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/LaNisha_Cole",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-fat-joe-what-s-luv",
+   "slug": "fat-joe-what-s-luv",
+   "title": "What's Luv?",
+   "youtubeId": "VpvyG2NrS1Y",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-fat-joe"
+   ],
+   "featuredArtistIds": [
+    "art-ashanti"
+   ],
+   "releaseDate": "2002-02-04",
+   "addedAt": "2027-01-02",
+   "duration": "3:51",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/VpvyG2NrS1Y/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2162",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.clashmusic.com/columns/2000s-icons-video-vixens/",
+     "sourceName": "CLASH"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-rl-got-me-a-model",
+   "slug": "rl-got-me-a-model",
+   "title": "Got Me a Model",
+   "youtubeId": "izznUkCROgQ",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-rl"
+   ],
+   "featuredArtistIds": [
+    "art-erick-sermon"
+   ],
+   "releaseDate": "2002-01-14",
+   "addedAt": "2027-01-02",
+   "duration": "4:14",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/izznUkCROgQ/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-nicole-narain",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Nicole_Narain",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-ll-cool-j-luv-u-better",
+   "slug": "ll-cool-j-luv-u-better",
+   "title": "Luv U Better",
+   "youtubeId": "udEN8EdJT9k",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-ll-cool-j"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2002-08-13",
+   "addedAt": "2027-01-02",
+   "duration": "4:04",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/udEN8EdJT9k/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-nicole-narain",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Luv_U_Better",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-the-roots-break-you-off",
+   "slug": "the-roots-break-you-off",
+   "title": "Break You Off",
+   "youtubeId": "GB5m_Zu4igY",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-the-roots"
+   ],
+   "featuredArtistIds": [
+    "art-musiq-soulchild"
+   ],
+   "releaseDate": "2002-11-16",
+   "addedAt": "2027-01-02",
+   "duration": "3:59",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/GB5m_Zu4igY/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2004",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/LaNisha_Cole",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-alicia-keys-you-don-t-know-my-name",
+   "slug": "alicia-keys-you-don-t-know-my-name",
+   "title": "You Don't Know My Name",
+   "youtubeId": "_ST6ZRbhGiA",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-alicia-keys"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2003-11-10",
+   "addedAt": "2027-01-02",
+   "duration": "6:08",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/_ST6ZRbhGiA/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2163",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Melyssa_Ford",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-jay-z-excuse-me-miss",
+   "slug": "jay-z-excuse-me-miss",
+   "title": "Excuse Me Miss",
+   "youtubeId": "tnDh0JhmaFw",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-221"
+   ],
+   "featuredArtistIds": [
+    "art-pharrell-williams"
+   ],
+   "releaseDate": "2003-01-27",
+   "addedAt": "2027-01-02",
+   "duration": "4:29",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/tnDh0JhmaFw/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-jeannette-chaves",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Excuse_Me_Miss",
+     "sourceName": "Wikipedia"
+    },
+    {
+     "modelId": "mod-liris-crosse",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Excuse_Me_Miss",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-ludacris-stand-up",
+   "slug": "ludacris-stand-up",
+   "title": "Stand Up",
+   "youtubeId": "pZG7IK99OvI",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-28"
+   ],
+   "featuredArtistIds": [
+    "art-shawnna"
+   ],
+   "releaseDate": "2003-09-02",
+   "addedAt": "2027-01-02",
+   "duration": "3:35",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/pZG7IK99OvI/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2171",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "http://ethnicelebs.com/vanessa-veasley",
+     "sourceName": "EthniCelebs"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-pharrell-williams-frontin",
+   "slug": "pharrell-williams-frontin",
+   "title": "Frontin'",
+   "youtubeId": "LOtkH5amC7s",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-pharrell-williams"
+   ],
+   "featuredArtistIds": [
+    "art-221"
+   ],
+   "releaseDate": "2003-06-03",
+   "addedAt": "2027-01-02",
+   "duration": "4:10",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/LOtkH5amC7s/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2004",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/LaNisha_Cole",
+     "sourceName": "Wikipedia"
+    },
+    {
+     "modelId": "mod-2026",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Frontin'",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-outkast-the-way-you-move",
+   "slug": "outkast-the-way-you-move",
+   "title": "The Way You Move",
+   "youtubeId": "xI5NQ-0Ubfs",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-outkast"
+   ],
+   "featuredArtistIds": [
+    "art-sleepy-brown"
+   ],
+   "releaseDate": "2003-08-25",
+   "addedAt": "2027-01-02",
+   "duration": "4:51",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/xI5NQ-0Ubfs/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-ki-toy-johnson",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/15-iconic-video-vixens",
+     "sourceName": "REVOLT"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-ginuwine-in-those-jeans",
+   "slug": "ginuwine-in-those-jeans",
+   "title": "In Those Jeans",
+   "youtubeId": "53JQz0ON--o",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-ginuwine"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2003-05-10",
+   "addedAt": "2027-01-02",
+   "duration": "4:50",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/53JQz0ON--o/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-tyeshia-robinson",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/In_Those_Jeans",
+     "sourceName": "Wikipedia"
+    },
+    {
+     "modelId": "mod-2004",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/LaNisha_Cole",
+     "sourceName": "Wikipedia"
+    },
+    {
+     "modelId": "mod-kimora-lee-simmons",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/In_Those_Jeans",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-nelly-flap-your-wings",
+   "slug": "nelly-flap-your-wings",
+   "title": "Flap Your Wings",
+   "youtubeId": "_f8L6OYHZFo",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-224"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2004-07-03",
+   "addedAt": "2027-01-02",
+   "duration": "4:38",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/_f8L6OYHZFo/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-jeannette-chaves",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Excuse_Me_Miss",
+     "sourceName": "Wikipedia"
+    },
+    {
+     "modelId": "mod-tyeshia-robinson",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Flap_Your_Wings_(song)",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-nelly-my-place",
+   "slug": "nelly-my-place",
+   "title": "My Place",
+   "youtubeId": "Vh2I2HabjEM",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-224"
+   ],
+   "featuredArtistIds": [
+    "art-212"
+   ],
+   "releaseDate": "2004-07-19",
+   "addedAt": "2027-01-02",
+   "duration": "4:52",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/Vh2I2HabjEM/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-tyeshia-robinson",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/My_Place_(song)",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-lloyd-banks-karma",
+   "slug": "lloyd-banks-karma",
+   "title": "Karma",
+   "youtubeId": "nraQqhQqRx4",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-lloyd-banks"
+   ],
+   "featuredArtistIds": [
+    "art-avant"
+   ],
+   "releaseDate": "2004-10-19",
+   "addedAt": "2027-01-02",
+   "duration": "5:16",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/nraQqhQqRx4/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2001",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/15-iconic-video-vixens",
+     "sourceName": "REVOLT"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-ludacris-splash-waterfalls",
+   "slug": "ludacris-splash-waterfalls",
+   "title": "Splash Waterfalls",
+   "youtubeId": "w_sTTvyiiPo",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-28"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2004-02-17",
+   "addedAt": "2027-01-02",
+   "duration": "4:08",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/w_sTTvyiiPo/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-claudia-jordan",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://videohighlight.com/v/8WzIUZNPUkg?language=en",
+     "sourceName": "Video Highlight"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-mario-winans-i-don-t-wanna-know",
+   "slug": "mario-winans-i-don-t-wanna-know",
+   "title": "I Don't Wanna Know",
+   "youtubeId": "KCHgxoXv4g4",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-mario-winans"
+   ],
+   "featuredArtistIds": [
+    "art-232"
+   ],
+   "releaseDate": "2004-02-17",
+   "addedAt": "2027-01-02",
+   "duration": "4:17",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/KCHgxoXv4g4/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-nicole-narain",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Nicole_Narain",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-anthony-hamilton-charlene",
+   "slug": "anthony-hamilton-charlene",
+   "title": "Charlene",
+   "youtubeId": "QUmxh7H8vok",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-anthony-hamilton"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2004-08-03",
+   "addedAt": "2027-01-02",
+   "duration": "4:16",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/QUmxh7H8vok/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2004",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/LaNisha_Cole",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-n-e-r-d-maybe",
+   "slug": "n-e-r-d-maybe",
+   "title": "Maybe",
+   "youtubeId": "UE07GZAJuaM",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-n-e-r-d"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2004-06-14",
+   "addedAt": "2027-01-02",
+   "duration": "3:39",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/UE07GZAJuaM/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2004",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/LaNisha_Cole",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-usher-burn",
+   "slug": "usher-burn",
+   "title": "Burn",
+   "youtubeId": "t5XNWFw5HVw",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-usher"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2004-03-21",
+   "addedAt": "2027-01-02",
+   "duration": "4:28",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/t5XNWFw5HVw/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-jessica-clark",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Burn_(Usher_song)",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-frankie-j-obsession-no-es-amor",
+   "slug": "frankie-j-obsession-no-es-amor",
+   "title": "Obsession (No Es Amor)",
+   "youtubeId": "hY73MQOpg-0",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-frankie-j"
+   ],
+   "featuredArtistIds": [
+    "art-baby-bash"
+   ],
+   "releaseDate": "2005-01-10",
+   "addedAt": "2027-01-02",
+   "duration": "3:45",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/hY73MQOpg-0/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-vida-guerra",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://allhiphop.com/alternatives/frankie-j-muy-calient%c3%a9/",
+     "sourceName": "AllHipHop"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-tony-yayo-so-seductive",
+   "slug": "tony-yayo-so-seductive",
+   "title": "So Seductive",
+   "youtubeId": "wqEncKFd7M8",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-tony-yayo"
+   ],
+   "featuredArtistIds": [
+    "art-29"
+   ],
+   "releaseDate": "2005-05-17",
+   "addedAt": "2027-01-02",
+   "duration": "3:47",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/wqEncKFd7M8/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-buffie-carruth",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://blackdoctor.com/buffie-the-body-fitness-tips/",
+     "sourceName": "BlackDoctor"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-charlie-wilson-charlie-last-name-wilson",
+   "slug": "charlie-wilson-charlie-last-name-wilson",
+   "title": "Charlie, Last Name, Wilson",
+   "youtubeId": "wa4wR4G-5eE",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-charlie-wilson"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2005-08-23",
+   "addedAt": "2027-01-02",
+   "duration": "3:42",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/wa4wR4G-5eE/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-claudia-jordan",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://priceisright.fandom.com/wiki/Claudia_Jordan",
+     "sourceName": "Price Is Right Wiki"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-twista-girl-tonite",
+   "slug": "twista-girl-tonite",
+   "title": "Girl Tonite",
+   "youtubeId": "y6j4BYmSgaE",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-twista"
+   ],
+   "featuredArtistIds": [
+    "art-64"
+   ],
+   "releaseDate": "2005-09-20",
+   "addedAt": "2027-01-02",
+   "duration": "3:31",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/y6j4BYmSgaE/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2007",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/og-sunday-bria-myles/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-pharrell-williams-can-i-have-it-like-that",
+   "slug": "pharrell-williams-can-i-have-it-like-that",
+   "title": "Can I Have It Like That",
+   "youtubeId": "IDC5yOSuCv0",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-pharrell-williams"
+   ],
+   "featuredArtistIds": [
+    "art-gwen-stefani"
+   ],
+   "releaseDate": "2005-10-10",
+   "addedAt": "2027-01-02",
+   "duration": "4:01",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/IDC5yOSuCv0/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2007",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/og-sunday-bria-myles/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-juelz-santana-oh-yes-clockwork",
+   "slug": "juelz-santana-oh-yes-clockwork",
+   "title": "Oh Yes/Clockwork",
+   "youtubeId": "Ie99CDG-X2o",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-215"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2006-01-05",
+   "addedAt": "2027-01-02",
+   "duration": "3:52",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/Ie99CDG-X2o/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2005",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://bikinirangerscelebrity.fandom.com/wiki/Esther_Baxter",
+     "sourceName": "Bikini Rangers Celebrity Wiki"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-clipse-mr-me-too",
+   "slug": "clipse-mr-me-too",
+   "title": "Mr. Me Too",
+   "youtubeId": "TdJjqApa3e0",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-clipse"
+   ],
+   "featuredArtistIds": [
+    "art-pharrell-williams"
+   ],
+   "releaseDate": "2006-05-23",
+   "addedAt": "2027-01-02",
+   "duration": "3:48",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/TdJjqApa3e0/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2007",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/og-sunday-bria-myles/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-chingy-dem-jeans",
+   "slug": "chingy-dem-jeans",
+   "title": "Dem Jeans",
+   "youtubeId": "MT06ni48T3k",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-chingy"
+   ],
+   "featuredArtistIds": [
+    "art-222"
+   ],
+   "releaseDate": "2006-08-22",
+   "addedAt": "2027-01-02",
+   "duration": "3:35",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/MT06ni48T3k/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2007",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://en-academic.com/dic.nsf/enwiki/10367326/",
+     "sourceName": "Academic Dictionaries"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-pharrell-williams-that-girl",
+   "slug": "pharrell-williams-that-girl",
+   "title": "That Girl",
+   "youtubeId": "tbXdtepeFzI",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-pharrell-williams"
+   ],
+   "featuredArtistIds": [
+    "art-225",
+    "art-charlie-wilson"
+   ],
+   "releaseDate": "2006-10-13",
+   "addedAt": "2027-01-02",
+   "duration": "4:19",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/tbXdtepeFzI/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2026",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en-academic.com/dic.nsf/enwiki/3933931",
+     "sourceName": "Academic Dictionaries"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-trey-songz-wonder-woman",
+   "slug": "trey-songz-wonder-woman",
+   "title": "Wonder Woman",
+   "youtubeId": "Eb5qxty7AQg",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-64"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2007-04-04",
+   "addedAt": "2027-01-02",
+   "duration": "4:02",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/Eb5qxty7AQg/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-lola-monroe",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Wonder_Woman_(Trey_Songz_song)",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-twista-give-it-up",
+   "slug": "twista-give-it-up",
+   "title": "Give It Up",
+   "youtubeId": "dmDOqDsxUSY",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-twista"
+   ],
+   "featuredArtistIds": [
+    "art-pharrell-williams"
+   ],
+   "releaseDate": "2007-07-10",
+   "addedAt": "2027-01-02",
+   "duration": "3:18",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/dmDOqDsxUSY/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-lola-monroe",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.upandcomingmagazine.com/lola-monroe-a-triple-threat-thats-going-to-go-far.html",
+     "sourceName": "Up and Coming Magazine"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-50-cent-i-get-money",
+   "slug": "50-cent-i-get-money",
+   "title": "I Get Money",
+   "youtubeId": "GO22Z0T3qPE",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-29"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2007-07-13",
+   "addedAt": "2027-01-02",
+   "duration": "3:54",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/GO22Z0T3qPE/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-lola-monroe",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://sheenmagazine.com/lola-monroe-talks-touring-w-wiz-khalifa-recording-a-whole-tape-w-boosie/",
+     "sourceName": "Sheen Magazine"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-joe-if-i-was-your-man",
+   "slug": "joe-if-i-was-your-man",
+   "title": "If I Was Your Man",
+   "youtubeId": "6ar-7XfCUMo",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-joe"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2007-07-13",
+   "addedAt": "2027-01-02",
+   "duration": "3:52",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/6ar-7XfCUMo/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-dollicia-bryan",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://madamenoire.com/241042/talk-about-a-come-up-12-models-who-turned-rap-video-appearances-into-acting-careers-and-more/8/",
+     "sourceName": "MadameNoire"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-kanye-west-good-life",
+   "slug": "kanye-west-good-life",
+   "title": "Good Life",
+   "youtubeId": "FEKEjpTzB0Q",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-223"
+   ],
+   "featuredArtistIds": [
+    "art-t-pain"
+   ],
+   "releaseDate": "2007-09-11",
+   "addedAt": "2027-01-02",
+   "duration": "3:50",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/FEKEjpTzB0Q/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-lola-monroe",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Good_Life_(Kanye_West_song)",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-bow-wow-omarion-girlfriend",
+   "slug": "bow-wow-omarion-girlfriend",
+   "title": "Girlfriend",
+   "youtubeId": "smEqfB3LJdg",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-bow-wow",
+    "art-omarion"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2007-10-12",
+   "addedAt": "2027-01-02",
+   "duration": "4:35",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/smEqfB3LJdg/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-dollicia-bryan",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/14-super-sexy-photos-of-model-dollicia-bryan/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-lupe-fiasco-superstar",
+   "slug": "lupe-fiasco-superstar",
+   "title": "Superstar",
+   "youtubeId": "hVkBlsgthLg",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-lupe-fiasco"
+   ],
+   "featuredArtistIds": [
+    "art-matthew-santos"
+   ],
+   "releaseDate": "2007-11-05",
+   "addedAt": "2027-01-02",
+   "duration": "4:19",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/hVkBlsgthLg/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-dollicia-bryan",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/14-super-sexy-photos-of-model-dollicia-bryan/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-chris-brown-with-you",
+   "slug": "chris-brown-with-you",
+   "title": "With You",
+   "youtubeId": "nmjdaBaZe8Y",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-77"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2007-11-25",
+   "addedAt": "2027-01-02",
+   "duration": "4:16",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/nmjdaBaZe8Y/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-dollicia-bryan",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/14-super-sexy-photos-of-model-dollicia-bryan/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-colby-odonis-what-you-got",
+   "slug": "colby-odonis-what-you-got",
+   "title": "What You Got",
+   "youtubeId": "Lbtyif6s9ZA",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-colby-odonis"
+   ],
+   "featuredArtistIds": [
+    "art-akon"
+   ],
+   "releaseDate": "2008-02-26",
+   "addedAt": "2027-01-02",
+   "duration": "4:17",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/Lbtyif6s9ZA/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-daphne-joy",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.famousbirthdays.com/people/daphne-joy.html",
+     "sourceName": "Famous Birthdays"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-ne-yo-she-got-her-own",
+   "slug": "ne-yo-she-got-her-own",
+   "title": "She Got Her Own",
+   "youtubeId": "LKj5MWHTInY",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-ne-yo"
+   ],
+   "featuredArtistIds": [
+    "art-jamie-foxx",
+    "art-18"
+   ],
+   "releaseDate": "2008-09-22",
+   "addedAt": "2027-01-02",
+   "duration": "4:41",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/LKj5MWHTInY/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2001",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/15-iconic-video-vixens",
+     "sourceName": "REVOLT"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-ludacris-one-more-drink",
+   "slug": "ludacris-one-more-drink",
+   "title": "One More Drink",
+   "youtubeId": "tzZFE-9gb7Q",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-28"
+   ],
+   "featuredArtistIds": [
+    "art-t-pain"
+   ],
+   "releaseDate": "2008-10-28",
+   "addedAt": "2027-01-02",
+   "duration": "4:42",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/tzZFE-9gb7Q/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-lola-monroe",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/LoLa_Monroe",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-akon-im-so-paid",
+   "slug": "akon-im-so-paid",
+   "title": "I'm So Paid",
+   "youtubeId": "tnAbKuGss4Y",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-akon"
+   ],
+   "featuredArtistIds": [
+    "art-61",
+    "art-228"
+   ],
+   "releaseDate": "2008-10-30",
+   "addedAt": "2027-01-02",
+   "duration": "4:31",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/tnAbKuGss4Y/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2147",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Erica_Mena",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-jamie-foxx-blame-it",
+   "slug": "jamie-foxx-blame-it",
+   "title": "Blame It",
+   "youtubeId": "rfjtpp90lu8",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-jamie-foxx"
+   ],
+   "featuredArtistIds": [
+    "art-t-pain"
+   ],
+   "releaseDate": "2009-02-25",
+   "addedAt": "2027-01-02",
+   "duration": "4:49",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/rfjtpp90lu8/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2002",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/eye-candy-rosa-acosta-on-to-the-next-one/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-50-cent-ok-youre-right",
+   "slug": "50-cent-ok-youre-right",
+   "title": "OK, You're Right",
+   "youtubeId": "h3rdQnZ_mV8",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-29"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2009-07-01",
+   "addedAt": "2027-01-02",
+   "duration": "4:26",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/h3rdQnZ_mV8/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2002",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/eye-candy-rosa-acosta-on-to-the-next-one/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-birdman-money-to-blow",
+   "slug": "birdman-money-to-blow",
+   "title": "Money to Blow",
+   "youtubeId": "NjNBC4mC5y4",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-34"
+   ],
+   "featuredArtistIds": [
+    "art-61",
+    "art-71"
+   ],
+   "releaseDate": "2009-09-25",
+   "addedAt": "2027-01-02",
+   "duration": "4:19",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/NjNBC4mC5y4/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2006",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/vote-for-xxls-2009-eye-candy-of-the-year/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-chris-brown-crawl",
+   "slug": "chris-brown-crawl",
+   "title": "Crawl",
+   "youtubeId": "3eLRpf6kwHs",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-77"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2009-11-13",
+   "addedAt": "2027-01-02",
+   "duration": "3:57",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/3eLRpf6kwHs/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-cassie-ventura",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://imvdb.com/video/chris-brown/crawl",
+     "sourceName": "IMVDb"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-young-money-bed-rock",
+   "slug": "young-money-bed-rock",
+   "title": "Bed Rock",
+   "youtubeId": "Ha80ZaecGkQ",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-young-money"
+   ],
+   "featuredArtistIds": [
+    "art-lloyd"
+   ],
+   "releaseDate": "2009-12-07",
+   "addedAt": "2027-01-02",
+   "duration": "4:52",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/Ha80ZaecGkQ/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2006",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://hiphopfirstclass.com/hip-hop-honey-tammy-torres-has-a-purpose/",
+     "sourceName": "Hip Hop First Class"
+    },
+    {
+     "modelId": "mod-keyshia-kaoir",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/keyshia-dior-the-music-video-muse-eye-candy-of-the-year/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-timbaland-say-something",
+   "slug": "timbaland-say-something",
+   "title": "Say Something",
+   "youtubeId": "NJ9pYU-fa18",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-timbaland"
+   ],
+   "featuredArtistIds": [
+    "art-71"
+   ],
+   "releaseDate": "2009-12-21",
+   "addedAt": "2027-01-02",
+   "duration": "4:30",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/NJ9pYU-fa18/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-keyshia-kaoir",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.xxlmag.com/keyshia-dior-the-music-video-muse-eye-candy-of-the-year/",
+     "sourceName": "XXL"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-mc-hammer-u-cant-touch-this",
+   "slug": "mc-hammer-u-cant-touch-this",
+   "title": "U Can't Touch This",
+   "youtubeId": "otCpCn0l4Wo",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-mc-hammer"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1990-04-01",
+   "addedAt": "2027-01-02",
+   "duration": "4:33",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/otCpCn0l4Wo/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-lisa-joann-thompson",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Lisa_Joann_Thompson",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-kwame-ownlee-eue",
+   "slug": "kwame-ownlee-eue",
+   "title": "Ownlee Eue",
+   "youtubeId": "h-4TgMv4aIw",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-kwame"
+   ],
+   "featuredArtistIds": [
+    "art-tasha-lambert"
+   ],
+   "releaseDate": "1990-04-19",
+   "addedAt": "2027-01-02",
+   "duration": "4:28",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/h-4TgMv4aIw/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-elise-neal",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Elise_Neal",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-mc-hammer-pray",
+   "slug": "mc-hammer-pray",
+   "title": "Pray",
+   "youtubeId": "mJT5_Y_H4_E",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-mc-hammer"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1990-08-21",
+   "addedAt": "2027-01-02",
+   "duration": "5:13",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/mJT5_Y_H4_E/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-lisa-joann-thompson",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Lisa_Joann_Thompson",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-father-mc-lisa-baby",
+   "slug": "father-mc-lisa-baby",
+   "title": "Lisa Baby",
+   "youtubeId": "NkZE6YrdnXs",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-father-mc"
+   ],
+   "featuredArtistIds": [
+    "art-jodeci"
+   ],
+   "releaseDate": "1991-01-18",
+   "addedAt": "2027-01-02",
+   "duration": "4:07",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/NkZE6YrdnXs/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-elise-neal",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Elise_Neal",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-chubb-rock-just-the-two-of-us",
+   "slug": "chubb-rock-just-the-two-of-us",
+   "title": "Just the Two of Us",
+   "youtubeId": "T4drErSpA-k",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-chubb-rock"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1991-05-10",
+   "addedAt": "2027-01-02",
+   "duration": "3:38",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/T4drErSpA-k/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-elise-neal",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Elise_Neal",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-prince-and-the-new-power-generation-cream",
+   "slug": "prince-and-the-new-power-generation-cream",
+   "title": "Cream",
+   "youtubeId": "rrbFQEcpJ3A",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-prince-and-the-new-power-generation"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1991-09-09",
+   "addedAt": "2027-01-02",
+   "duration": "6:04",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/rrbFQEcpJ3A/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-robia-lamorte",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Diamonds_and_Pearls",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-black-sheep-strobelite-honey",
+   "slug": "black-sheep-strobelite-honey",
+   "title": "Strobelite Honey",
+   "youtubeId": "A_JtkSmw808",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-black-sheep"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1991-12-01",
+   "addedAt": "2027-01-02",
+   "duration": "4:00",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/A_JtkSmw808/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-elise-neal",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Elise_Neal",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-michael-jackson-remember-the-time",
+   "slug": "michael-jackson-remember-the-time",
+   "title": "Remember the Time",
+   "youtubeId": "LeiFF0gvqcc",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-michael-jackson"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1992-01-14",
+   "addedAt": "2027-01-02",
+   "duration": "9:18",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/LeiFF0gvqcc/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-iman",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.revolt.tv/article/best-music-videos-starring-supermodels",
+     "sourceName": "Revolt"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-r-kelly-honey-love",
+   "slug": "r-kelly-honey-love",
+   "title": "Honey Love",
+   "youtubeId": "q3gHsFVgWSw",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-236",
+    "art-public-announcement"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1992-04-01",
+   "addedAt": "2027-01-02",
+   "duration": "4:27",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/q3gHsFVgWSw/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-halle-berry",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://madamenoire.com/219123/is-boris-kodjoe-licking-t-bozs-foot-10-celebrities-who-got-their-video-vixen-on-before-making-it-big/8/",
+     "sourceName": "MadameNoire"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-michael-jackson-in-the-closet",
+   "slug": "michael-jackson-in-the-closet",
+   "title": "In the Closet",
+   "youtubeId": "4qLY0vbrT8Q",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-michael-jackson"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1992-04-23",
+   "addedAt": "2027-01-02",
+   "duration": "6:07",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/4qLY0vbrT8Q/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-naomi-campbell",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.essence.com/galleries/black-music-month-models-music-videos/",
+     "sourceName": "Essence"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-michael-jackson-who-is-it",
+   "slug": "michael-jackson-who-is-it",
+   "title": "Who Is It",
+   "youtubeId": "PfrV_6yWbEg",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-michael-jackson"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1992-07-13",
+   "addedAt": "2027-01-02",
+   "duration": "6:36",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/PfrV_6yWbEg/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-yasmin-le-bon",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Who_Is_It_(Michael_Jackson_song)",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-vanessa-williams-work-to-do",
+   "slug": "vanessa-williams-work-to-do",
+   "title": "Work to Do",
+   "youtubeId": "vwtLGFTrwLE",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-vanessa-williams"
+   ],
+   "featuredArtistIds": [
+    "art-dres"
+   ],
+   "releaseDate": "1992-07-21",
+   "addedAt": "2027-01-02",
+   "duration": "4:00",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/vwtLGFTrwLE/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-elise-neal",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Elise_Neal",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-janet-jackson-thats-the-way-love-goes",
+   "slug": "janet-jackson-thats-the-way-love-goes",
+   "title": "That's the Way Love Goes",
+   "youtubeId": "2b_KfAGiglc",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-janet-jackson"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1993-04-14",
+   "addedAt": "2027-01-02",
+   "duration": "5:22",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/2b_KfAGiglc/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-jennifer-lopez",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/That's_the_Way_Love_Goes_(Janet_Jackson_song)",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-heavy-d-and-the-boyz-truthful",
+   "slug": "heavy-d-and-the-boyz-truthful",
+   "title": "Truthful",
+   "youtubeId": "GkPwn6jgBQE",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-heavy-d-and-the-boyz"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1993-04-20",
+   "addedAt": "2027-01-02",
+   "duration": "4:45",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/GkPwn6jgBQE/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-kim-porter",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://thesource.com/2019/03/25/kim-porter-an-angel-in-disguise/",
+     "sourceName": "The Source"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-2pac-keep-ya-head-up",
+   "slug": "2pac-keep-ya-head-up",
+   "title": "Keep Ya Head Up",
+   "youtubeId": "SHVzWMFMH6Y",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-2pac"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1993-10-28",
+   "addedAt": "2027-01-02",
+   "duration": "4:28",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/SHVzWMFMH6Y/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-jada-pinkett-smith",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Keep_Ya_Head_Up",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-dj-jazzy-jeff-and-the-fresh-prince-im-looking-for-the-one",
+   "slug": "dj-jazzy-jeff-and-the-fresh-prince-im-looking-for-the-one",
+   "title": "I'm Looking for the One (To Be with Me)",
+   "youtubeId": "6JsgY2PXWAg",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-dj-jazzy-jeff-and-the-fresh-prince"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1993-11-08",
+   "addedAt": "2027-01-02",
+   "duration": "4:21",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/6JsgY2PXWAg/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-tamala-jones",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Tamala_Jones",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-2pac-temptations",
+   "slug": "2pac-temptations",
+   "title": "Temptations",
+   "youtubeId": "hfuEhG3iRBk",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-2pac"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1995-08-29",
+   "addedAt": "2027-01-02",
+   "duration": "5:00",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/hfuEhG3iRBk/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-jada-pinkett-smith",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Temptations_(song)",
+     "sourceName": "Wikipedia"
+    },
+    {
+     "modelId": "mod-2165",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Temptations_(song)",
+     "sourceName": "Wikipedia"
+    },
+    {
+     "modelId": "mod-jasmine-guy",
+     "role": "Featured",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Temptations_(song)",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-jodeci-love-u-4-life",
+   "slug": "jodeci-love-u-4-life",
+   "title": "Love U 4 Life",
+   "youtubeId": "PSlvL-rUwRE",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-jodeci"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1995-10-31",
+   "addedAt": "2027-01-02",
+   "duration": "4:51",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/PSlvL-rUwRE/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-t-boz",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Love_U_4_Life",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-dangelo-me-and-those-dreamin-eyes-of-mine",
+   "slug": "dangelo-me-and-those-dreamin-eyes-of-mine",
+   "title": "Me and Those Dreamin' Eyes of Mine",
+   "youtubeId": "h3y2aP0B4Ic",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-dangelo"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1996-07-01",
+   "addedAt": "2027-01-02",
+   "duration": "4:37",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/h3y2aP0B4Ic/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-claudia-jordan",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://madamenoire.com/535038/claudia-jordan-videos-music/",
+     "sourceName": "MadameNoire"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-ginuwine-only-when-ur-lonely",
+   "slug": "ginuwine-only-when-ur-lonely",
+   "title": "Only When Ur Lonely",
+   "youtubeId": "07w3_rFqXmk",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-ginuwine"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1997-05-01",
+   "addedAt": "2027-01-02",
+   "duration": "3:51",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/07w3_rFqXmk/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-claudia-jordan",
+     "role": "Love Interest",
+     "label": "Confirmed",
+     "sourceUrl": "https://madamenoire.com/535038/claudia-jordan-videos-music/",
+     "sourceName": "MadameNoire"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-dru-hill-5-steps",
+   "slug": "dru-hill-5-steps",
+   "title": "5 Steps",
+   "youtubeId": "7BTlDtxFuBg",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-dru-hill"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1997-12-02",
+   "addedAt": "2027-01-02",
+   "duration": "4:55",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/7BTlDtxFuBg/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-claudia-jordan",
+     "role": "Love Interest",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Claudia_Jordan",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-ja-rule-holla-holla",
+   "slug": "ja-rule-holla-holla",
+   "title": "Holla Holla",
+   "youtubeId": "2_2b1Ijhvu4",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-235"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1999-03-02",
+   "addedAt": "2027-01-02",
+   "duration": "4:25",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/2_2b1Ijhvu4/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2162",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.clipland.com/Summary/701008593/",
+     "sourceName": "Clipland"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-calvin-richardson-true-love",
+   "slug": "calvin-richardson-true-love",
+   "title": "True Love",
+   "youtubeId": "4X8DvX8t8Rg",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-calvin-richardson"
+   ],
+   "featuredArtistIds": [
+    "art-chico-debarge"
+   ],
+   "releaseDate": "1999-08-24",
+   "addedAt": "2027-01-02",
+   "duration": "3:53",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/4X8DvX8t8Rg/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2169",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/LisaRaye_McCoy",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-harlem-world-i-really-like-it",
+   "slug": "harlem-world-i-really-like-it",
+   "title": "I Really Like It",
+   "youtubeId": "ZQ-bvgJS22o",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-harlem-world"
+   ],
+   "featuredArtistIds": [
+    "art-mase",
+    "art-kelly-price"
+   ],
+   "releaseDate": "1999-03-09",
+   "addedAt": "2027-01-02",
+   "duration": "4:32",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/ZQ-bvgJS22o/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2166",
+     "role": "Cameo",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Traci_Bingham",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-marc-nelson-15-minutes",
+   "slug": "marc-nelson-15-minutes",
+   "title": "15 Minutes",
+   "youtubeId": "krlzU5cTy4w",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-marc-nelson"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1999-08-31",
+   "addedAt": "2027-01-02",
+   "duration": "3:45",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/krlzU5cTy4w/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-gabrielle-union",
+     "role": "Love Interest",
+     "label": "Confirmed",
+     "sourceUrl": "https://thisisrnb.com/2014/07/throwback-tuesday-marc-nelson-15-minutes/",
+     "sourceName": "ThisisRnB"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-jon-b-dont-say",
+   "slug": "jon-b-dont-say",
+   "title": "Don't Say",
+   "youtubeId": "qeiLZuPI9-s",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-jon-b"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1997-08-12",
+   "addedAt": "2027-01-02",
+   "duration": "4:51",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/qeiLZuPI9-s/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-sanaa-lathan",
+     "role": "Love Interest",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Don%27t_Say_(Jon_B._song)",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-tyrese-lately",
+   "slug": "tyrese-lately",
+   "title": "Lately",
+   "youtubeId": "OG_l40pdPEA",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-tyrese"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1999-03-23",
+   "addedAt": "2027-01-02",
+   "duration": "4:14",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/OG_l40pdPEA/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-maia-campbell",
+     "role": "Love Interest",
+     "label": "Confirmed",
+     "sourceUrl": "https://bestnewhiphop.com/song/lately",
+     "sourceName": "BestNewHipHop"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-q-tip-vivrant-thing",
+   "slug": "q-tip-vivrant-thing",
+   "title": "Vivrant Thing",
+   "youtubeId": "hYTjBhplTGY",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-q-tip"
+   ],
+   "featuredArtistIds": [
+    "art-violator"
+   ],
+   "releaseDate": "1999-10-05",
+   "addedAt": "2027-01-02",
+   "duration": "3:24",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/hYTjBhplTGY/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-leila-arcieri",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Leila_Arcieri",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-montell-jordan-get-it-on-tonite",
+   "slug": "montell-jordan-get-it-on-tonite",
+   "title": "Get It On Tonite",
+   "youtubeId": "k_C_nhzdNFI",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-montell-jordan"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1999-09-28",
+   "addedAt": "2027-01-02",
+   "duration": "4:50",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/k_C_nhzdNFI/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-leila-arcieri",
+     "role": "Model",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Leila_Arcieri",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-puff-daddy-satisfy-you",
+   "slug": "puff-daddy-satisfy-you",
+   "title": "Satisfy You",
+   "youtubeId": "vP5x3sOicl4",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-232"
+   ],
+   "featuredArtistIds": [
+    "art-236"
+   ],
+   "releaseDate": "1999-08-31",
+   "addedAt": "2027-01-02",
+   "duration": "5:00",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/vP5x3sOicl4/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-leila-arcieri",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Leila_Arcieri",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-wu-tang-clan-reunited",
+   "slug": "wu-tang-clan-reunited",
+   "title": "Reunited",
+   "youtubeId": "40a5UNO5T44",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-wu-tang-clan"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "1997-11-24",
+   "addedAt": "2027-01-02",
+   "duration": "4:02",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/40a5UNO5T44/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-angela-yee",
+     "role": "Cameo",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Angela_Yee",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-lil-kim-crush-on-you",
+   "slug": "lil-kim-crush-on-you",
+   "title": "Crush on You",
+   "youtubeId": "G6yC4KXGixE",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-lil-kim"
+   ],
+   "featuredArtistIds": [
+    "art-lil-cease"
+   ],
+   "releaseDate": "1997-06-10",
+   "addedAt": "2027-01-02",
+   "duration": "3:51",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/G6yC4KXGixE/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-aaliyah",
+     "role": "Cameo",
+     "label": "Confirmed",
+     "sourceUrl": "https://hiphophero.com/top-5-the-five-best-lil-kim-songs-of-all-time/",
+     "sourceName": "HipHopHero"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-naughty-by-nature-holiday",
+   "slug": "naughty-by-nature-holiday",
+   "title": "Holiday",
+   "youtubeId": "TSZtWI8h-tk",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-naughty-by-nature"
+   ],
+   "featuredArtistIds": [
+    "art-phiness"
+   ],
+   "releaseDate": "1999-10-05",
+   "addedAt": "2027-01-02",
+   "duration": "4:47",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/TSZtWI8h-tk/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-aaliyah",
+     "role": "Cameo",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.legacy.aaliyaharchives.com/search/label/Cameos",
+     "sourceName": "Aaliyah Archives"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-will-smith-will-2k",
+   "slug": "will-smith-will-2k",
+   "title": "Will 2K",
+   "youtubeId": "VT_GG7q3vhs",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-will-smith"
+   ],
+   "featuredArtistIds": [
+    "art-k-ci"
+   ],
+   "releaseDate": "1999-11-08",
+   "addedAt": "2027-01-02",
+   "duration": "5:02",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/VT_GG7q3vhs/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-tisha-campbell",
+     "role": "Cameo",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Will_2K",
+     "sourceName": "Wikipedia"
+    },
+    {
+     "modelId": "mod-eve",
+     "role": "Cameo",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Will_2K",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-big-pun-still-not-a-player",
+   "slug": "big-pun-still-not-a-player",
+   "title": "Still Not a Player",
+   "youtubeId": "7Xue-dOOLiY",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-big-pun"
+   ],
+   "featuredArtistIds": [
+    "art-joe"
+   ],
+   "releaseDate": "1998-03-28",
+   "addedAt": "2027-01-02",
+   "duration": "4:37",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/7Xue-dOOLiY/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-davina",
+     "role": "Cameo",
+     "label": "Confirmed",
+     "sourceUrl": "https://en.wikipedia.org/wiki/Still_Not_a_Player",
+     "sourceName": "Wikipedia"
+    }
+   ],
+   "isThrowback": true
+  },
+  {
+   "id": "vid-camron-horse-and-carriage",
+   "slug": "camron-horse-and-carriage",
+   "title": "Horse & Carriage",
+   "youtubeId": "uzH2OI8BEtM",
+   "category": "Hip-Hop & R&B",
+   "artistIds": [
+    "art-camron"
+   ],
+   "featuredArtistIds": [
+    "art-mase"
+   ],
+   "releaseDate": "1998-04-13",
+   "addedAt": "2027-01-02",
+   "duration": "4:21",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/uzH2OI8BEtM/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-charli-baltimore",
+     "role": "Cameo",
+     "label": "Confirmed",
+     "sourceUrl": "https://theboombox.com/camron-horse-carriage-throwback-video/",
+     "sourceName": "The Boombox"
     }
    ],
    "isThrowback": true
