@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2027.01.01-delianna-urena-photo",
- "generatedAt": "2027-01-02T03:30:00Z",
+ "version": "2027.01.01-dionna-photo",
+ "generatedAt": "2027-01-02T03:44:00Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -10774,19 +10774,20 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://vimods.app/vimods/models/mod-58.jpg",
+    "url": "https://vimods-app.github.io/vimods-data/models/dionna.svg?v=2027.01.01-dionna",
     "verified": true,
-    "zoom": 2.0,
-    "horizontal": 58,
-    "vertical": 24,
-    "focalPoint": "58% 24%",
-    "portraitZoom": 2.0,
-    "portraitX": 58,
-    "portraitY": 24,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
     "portraitLocked": true,
-    "avatarX": 44.4,
-    "avatarY": 20.0,
-    "avatarZoom": 2.16
+    "avatarX": 50,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
+    "avatarLocked": true
    },
    "handles": {
     "instagram": {
@@ -10795,7 +10796,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-26"
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "mod-2017",
