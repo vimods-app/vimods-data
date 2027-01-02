@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2027.01.02-throwback-90s-2000s-batch",
- "generatedAt": "2027-01-02T09:01:16Z",
+ "version": "2027.01.02-daily-adds",
+ "generatedAt": "2027-01-02T19:09:39Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -3570,6 +3570,20 @@
    "name": "Cam'ron",
    "primaryCategory": "Hip-Hop & R&B",
    "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-shail-hada",
+   "slug": "shail-hada",
+   "name": "Shail Hada",
+   "primaryCategory": "Hindi",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "art-sonu-nigam",
+   "slug": "sonu-nigam",
+   "name": "Sonu Nigam",
+   "primaryCategory": "Hindi",
+   "addedAt": "2027-01-02"
   }
  ],
  "models": [
@@ -4655,6 +4669,39 @@
    },
    "addedAt": "2026-12-22",
    "updatedAt": "2026-12-26"
+  },
+  {
+   "id": "mod-alia-bhatt",
+   "slug": "alia-bhatt",
+   "name": "Alia Bhatt",
+   "initials": "AB",
+   "label": "Confirmed",
+   "claimed": false,
+   "primaryCategory": "Hindi",
+   "photo": {
+    "url": "https://vimods-app.github.io/vimods-data/models/alia-bhatt.svg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50,
+    "focalPoint": "50% 50%",
+    "portraitZoom": 1,
+    "portraitX": 50,
+    "portraitY": 50,
+    "avatarX": 54,
+    "avatarY": 20,
+    "avatarZoom": 1.6,
+    "portraitLocked": true,
+    "avatarLocked": true
+   },
+   "handles": {
+    "instagram": {
+     "handle": "aliaabhatt",
+     "verified": true
+    }
+   },
+   "addedAt": "2027-01-02",
+   "updatedAt": "2027-01-02"
   },
   {
    "id": "mod-292",
@@ -65590,6 +65637,70 @@
     }
    ],
    "isThrowback": true
+  },
+  {
+   "id": "vid-sunidhi-chauhan-do-you-love-me-like-a-dog",
+   "slug": "sunidhi-chauhan-do-you-love-me-like-a-dog",
+   "title": "Do You Love Me Like A Dog",
+   "youtubeId": "QP9H4xAa4ro",
+   "category": "Hindi",
+   "artistIds": [
+    "art-340",
+    "art-shail-hada"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2027-01-02",
+   "addedAt": "2027-01-02",
+   "duration": "3:23",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/QP9H4xAa4ro/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-alia-bhatt",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=QP9H4xAa4ro",
+     "sourceName": "Saregama Music official credits"
+    }
+   ],
+   "isThrowback": false
+  },
+  {
+   "id": "vid-sonu-nigam-tere-bina-piya",
+   "slug": "sonu-nigam-tere-bina-piya",
+   "title": "Tere Bina Piya",
+   "youtubeId": "EJD51neM5Ko",
+   "category": "Hindi",
+   "artistIds": [
+    "art-sonu-nigam",
+    "art-shreya-ghoshal"
+   ],
+   "featuredArtistIds": [],
+   "releaseDate": "2026-12-30",
+   "addedAt": "2027-01-02",
+   "duration": "2:08",
+   "thumbnail": {
+    "url": "https://i.ytimg.com/vi/EJD51neM5Ko/maxresdefault.jpg",
+    "verified": true,
+    "zoom": 1,
+    "horizontal": 50,
+    "vertical": 50
+   },
+   "cast": [
+    {
+     "modelId": "mod-2356",
+     "role": "Lead",
+     "label": "Confirmed",
+     "sourceUrl": "https://www.youtube.com/watch?v=EJD51neM5Ko",
+     "sourceName": "T-Series official credits"
+    }
+   ],
+   "isThrowback": false
   }
  ]
 }
