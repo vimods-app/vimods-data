@@ -1,7 +1,7 @@
 {
  "schemaVersion": "1.0.0",
- "version": "2027.01.01-daily-adds",
- "generatedAt": "2027-01-01T19:05:59Z",
+ "version": "2027.01.01-delianna-urena-photo",
+ "generatedAt": "2027-01-02T03:30:00Z",
  "isSampleDataset": false,
  "datasetNote": "Real VIMODS catalogue imported from live catalogue export plus verified Dec 26 adds.",
  "artists": [
@@ -10417,7 +10417,7 @@
    "claimed": false,
    "primaryCategory": "Hip-Hop & R&B",
    "photo": {
-    "url": "https://vimods-app.github.io/vimods-data/models/delianna-urena.svg",
+    "url": "https://vimods-app.github.io/vimods-data/models/delianna-urena.svg?v=2027.01.01-delianna",
     "verified": true,
     "zoom": 1,
     "horizontal": 50,
@@ -10428,8 +10428,8 @@
     "portraitY": 50,
     "portraitLocked": true,
     "avatarX": 50,
-    "avatarY": 22,
-    "avatarZoom": 1.4,
+    "avatarY": 20,
+    "avatarZoom": 1.2,
     "avatarLocked": true
    },
    "handles": {
@@ -10439,7 +10439,7 @@
     }
    },
    "addedAt": "2026-12-22",
-   "updatedAt": "2026-12-29"
+   "updatedAt": "2027-01-01"
   },
   {
    "id": "mod-290",
